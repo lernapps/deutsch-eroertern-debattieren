@@ -4,3 +4,9 @@ summary: Beide Seiten der Waage bleiben im Text, am Ende wägst du ab.
 pages:
   - muster
   - abwaegen-schreiben
+selfAssessment:
+  pages:
+    - exercises:
+        - /dialektisch/muster/#mu-gl-sanduhr
+        - /dialektisch/muster/#mu-reiss
+        - /dialektisch/abwaegen-schreiben/#ab-start

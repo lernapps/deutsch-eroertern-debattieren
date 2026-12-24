@@ -71,7 +71,7 @@ und Zahlen sind erfunden und auf der Seite als erfunden gekennzeichnet. Echte Ta
 ## Adding a chapter or round
 
 1. Baustein aus der Karte wählen. 2. Ordner unter `src/` mit `chapter.yaml` und Seiten; in `src/app.yaml` eintragen.
-3. Daten in `src/data/`, Meldungen der Komponenten dort. 4. `npx --no -- lernapps check`. 5. Commit.
+3. Daten in `src/data/`, Meldungen der Komponenten dort. 4. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. 5. `npx --no -- lernapps check`. 6. Commit.
 
 ## Rules learned from mistakes
 

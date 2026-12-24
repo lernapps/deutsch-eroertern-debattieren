@@ -5,3 +5,9 @@ pages:
   - das-brauchst-du
   - diskussionsleitung
   - debatte
+selfAssessment:
+  pages:
+    - exercises:
+        - /leiten/diskussionsleitung/#dl-finden
+        - /leiten/diskussionsleitung/#dl-weiter
+        - /leiten/debatte/#de-regeln

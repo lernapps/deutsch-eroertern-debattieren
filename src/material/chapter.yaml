@@ -5,3 +5,9 @@ pages:
   - das-brauchst-du
   - sichten
   - aus-material-schreiben
+selfAssessment:
+  pages:
+    - exercises:
+        - /material/sichten/#si-pro
+        - /material/sichten/#si-traegt
+        - /material/aus-material-schreiben/#am-urteil

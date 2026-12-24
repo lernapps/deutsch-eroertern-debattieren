@@ -6,3 +6,9 @@ pages:
   - gliederung
   - einleitung-schluss
   - lineare-schreiben
+selfAssessment:
+  pages:
+    - exercises:
+        - /gliedern/gliederung/#gl-regel
+        - /gliedern/gliederung/#gl-schaetzen
+        - /gliedern/einleitung-schluss/#es-ueberleitung

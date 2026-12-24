@@ -6,3 +6,9 @@ pages:
   - zerlegen
   - absicht
   - analyse-schreiben
+selfAssessment:
+  pages:
+    - exercises:
+        - /untersuchen/zerlegen/#ze-zerlegen
+        - /untersuchen/absicht/#abs-arten
+        - /untersuchen/analyse-schreiben/#an-praesens

@@ -5,3 +5,9 @@ pages:
   - das-brauchst-du
   - kommentar
   - rezension
+selfAssessment:
+  pages:
+    - exercises:
+        - /urteilen/kommentar/#ko-nachricht
+        - /urteilen/rezension/#re-begruendet
+        - /urteilen/rezension/#re-kriterien
