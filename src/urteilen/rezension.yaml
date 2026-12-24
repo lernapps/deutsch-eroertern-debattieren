@@ -127,7 +127,7 @@ blocks:
         text: Welches Urteil ist begründet?
         explanation: Ohne „weil“ und Beispiel bleibt es Schwärmen.
         options:
-          - text: Spannend, weil vorn im Buch eine Karte der kleinen Insel abgedruckt ist.
+          - text: Spannend, weil vorn im Buch eine sehr genaue Karte der ganzen kleinen Insel abgedruckt ist.
             correct: false
             info: Die Karte gehört zur Gestaltung, sie macht nicht spannend.
           - text: Ich habe es in zwei Tagen gelesen, mehr sage ich nicht.

@@ -193,7 +193,7 @@ blocks:
           - text: Ich ziehe das Argument in den Hauptteil und schreibe einen neuen Schlusssatz.
             correct: true
             info: So bleibt das Argument erhalten und der Schluss frei.
-          - text: Ich lasse es am Schluss, weil ein Kommentar stark enden soll.
+          - text: Ich lasse das Argument am Schluss stehen, weil ein Kommentar immer besonders stark enden soll.
             correct: false
             info: Ein neues Argument spitzt nichts zu.
           - text: Ich streiche den Kommentar bis auf diesen Satz, weil er der beste ist.

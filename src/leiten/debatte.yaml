@@ -110,7 +110,7 @@ blocks:
           - text: Ich sammle Gründe für Ja, weil ich die in der Debatte am besten vertreten kann.
             correct: false
             info: Die zugeloste Seite zählt, nicht die eigene Meinung.
-          - text: Ich lerne eine lange Rede für Nein auswendig und lese sie in jeder Runde vor.
+          - text: Ich lerne für Nein eine lange Rede auswendig und lese sie in jeder Runde wieder vor.
             correct: false
             info: Dann kann man an nichts anknüpfen.
       - type: single-choice
@@ -138,7 +138,7 @@ blocks:
           - text: Welches Argument deiner Seite die Aussprache am besten überstanden hat.
             correct: true
             info: Sie wägt ab und bleibt bei der Seite.
-          - text: Alle Argumente beider Seiten noch einmal der Reihe nach.
+          - text: Alle Argumente beider Seiten noch einmal ausführlich der Reihe nach und ohne Wertung.
             correct: false
             info: Das wiederholt nur und wägt nicht.
   - type: section

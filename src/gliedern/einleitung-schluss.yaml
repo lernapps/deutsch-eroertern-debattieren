@@ -17,7 +17,7 @@ blocks:
         text: "Frage: Warum ist ein Schulgarten sinnvoll? Welche Einleitung führt am besten zur Frage hin?"
         explanation: Die Einleitung nennt einen Anlass und endet mit der Frage. Das Urteil kommt erst am Schluss.
         options:
-          - text: Ein Schulgarten wäre für unsere Schule ein großer Gewinn. Was spricht dafür?
+          - text: Ein Schulgarten wäre für unsere ganze Schule ein großer Gewinn. Was spricht wohl dafür?
             correct: false
             info: Die Frage ist da, aber davor steht schon das Urteil.
           - text: Hinter unserer Turnhalle liegt eine Fläche brach. Was spricht für einen Garten dort?

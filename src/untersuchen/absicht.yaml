@@ -163,7 +163,7 @@ blocks:
         text: Welche Deutung der Wir-Form in Z. 2 passt?
         explanation: Wir-Form macht die Leser zu Beteiligten.
         options:
-          - text: „Wir alle“ beweist, dass wirklich jede Person so denkt.
+          - text: „Wir alle“ beweist als Beleg, dass wirklich jede einzelne Person im Haus so denkt.
             correct: false
             info: Die Form beweist nichts, sie wirkt nur.
           - text: „Wir alle“ holt die Leser ins Boot, als ginge es sie alle an.

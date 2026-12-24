@@ -174,7 +174,7 @@ blocks:
           - text: Ich nenne These und Begründung der Autorin mit Zeile und streiche meine Meinung.
             correct: true
             info: So wird aus Zustimmung eine Untersuchung.
-          - text: Ich ergänze noch zwei eigene Gründe, warum Rollos im Sommer nützen.
+          - text: Ich ergänze noch zwei eigene Gründe, warum Rollos im Sommer in jedem Klassenraum nützen.
             correct: false
             info: Dann streitest du mit, statt zu untersuchen.
           - text: Ich ersetze „findet gut“ durch „liebt“, damit die Haltung deutlicher wird.

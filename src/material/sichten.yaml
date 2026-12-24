@@ -113,7 +113,7 @@ blocks:
           - text: Laut M1 fehlt 82 von 200 Befragten die Zeit zum Essen.
             correct: false
             info: Richtig zitiert, aber es geht nicht ums Training.
-          - text: Viele Vereine sind dann nachmittags leer, heißt es in M3.
+          - text: In M3 heißt es, dass dann nachmittags alle Vereine der Stadt leer bleiben.
             correct: false
             info: Das steht so nicht in M3.
           - text: Ein Vater schreibt, dass dann für viele das Training wegfalle (M3).
