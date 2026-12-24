@@ -116,7 +116,7 @@ blocks:
           - text: Im Schluss taucht ein neues Argument auf.
             correct: true
             info: Schmetterlinge wurden vorher nicht genannt und werden nicht begründet.
-          - text: Der Schluss ist als Frage geschrieben.
+          - text: Der Schluss ist als Frage an die Leser geschrieben.
             correct: false
             info: Er besteht aus zwei Aussagesätzen.
   - type: section

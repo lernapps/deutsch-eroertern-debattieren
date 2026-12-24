@@ -18,7 +18,7 @@ blocks:
         text: Über den **Antrag** wird debattiert. Welcher Antrag taugt?
         explanation: Der Antrag ist eine Ja-Nein-Frage über etwas, das man ändern kann.
         options:
-          - text: „Wie findet ihr unsere Mittagspause?“
+          - text: „Wie findet ihr unsere jetzige Mittagspause?“
             correct: false
             info: Darauf gibt es keine zwei Seiten.
           - text: „Soll die Mittagspause länger werden?“

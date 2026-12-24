@@ -24,7 +24,7 @@ blocks:
           - text: Es lobt die Zahl und macht aus der Meldung eine Wertung.
             correct: true
             info: Ohne das Wort bliebe nur die Tatsache.
-          - text: Es fordert die Leser auf, selbst Spielplätze zu nutzen.
+          - text: Es fordert die Leser auf, die neuen Spielplätze zu nutzen.
             correct: false
             info: Eine Aufforderung steht nicht da.
   - type: section
@@ -135,7 +135,7 @@ blocks:
           - text: Er will, dass die Leser zur Sitzung kommen und für das Sofa stimmen.
             correct: true
             info: „Kommt“ und „stimmt“ sind Aufforderungen.
-          - text: Er will nur berichten, dass es in der Halle harte Bänke gibt.
+          - text: Er will nur darüber berichten, dass es in der Halle harte Bänke gibt.
             correct: false
             info: Er fordert deutlich etwas.
           - text: Er will prüfen, ob Sofas für die Halle überhaupt taugen.

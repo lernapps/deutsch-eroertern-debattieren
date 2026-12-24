@@ -64,12 +64,12 @@ blocks:
             - Führt die Einleitung zur Frage hin?
             - Hat jedes Argument Begründung und Beispiel oder Beleg?
             - Steigt das Gewicht?
-            - Verbinden Überleitungen die Argumente?
+            - Verbinden passende Überleitungen die Argumente miteinander?
             - Beantwortet der Schluss die Frage?
         nojs:
           "Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schreiben, 4 Überarbeiten mit fünf Fragen:
           Führt die Einleitung zur Frage hin? Hat jedes Argument Begründung und Beispiel oder Beleg? Steigt das Gewicht?
-          Verbinden Überleitungen die Argumente? Beantwortet der Schluss die Frage?"
+          Verbinden passende Überleitungen die Argumente miteinander? Beantwortet der Schluss die Frage?"
       - type: example
         title: So kann ein Absatz aussehen
         blocks:
@@ -140,7 +140,7 @@ blocks:
           - text: Hat jedes Argument Begründung und Beispiel oder Beleg?
             correct: true
             info: Keiner der drei Sätze sagt, warum, oder zeigt es.
-          - text: Verbinden Überleitungen die Argumente?
+          - text: Verbinden passende Überleitungen die Argumente miteinander?
             correct: false
             info: „Außerdem“ und „Vor allem“ sind da.
           - text: Führt die Einleitung zur Frage hin?
@@ -153,7 +153,7 @@ blocks:
           Was ist falsch?"
         explanation: In der linearen Erörterung antworten alle Argumente in dieselbe Richtung.
         options:
-          - text: „Vor allem aber“ darf nie vor einem Argument stehen.
+          - text: „Vor allem aber“ darf in einer Erörterung nie vor einem Argument stehen.
             correct: false
             info: Vor dem stärksten Argument ist es richtig.
           - text: Das zweite Argument spricht dagegen und gehört nicht hinein.

@@ -22,7 +22,7 @@ blocks:
         explanation: Am Ende steht das stärkste Argument. Schwer wiegt, was viele betrifft, ernste Folgen hat und belegt
           ist.
         options:
-          - text: 90 von 100 Befragten fänden den Hof dann schöner.
+          - text: 90 von 100 Befragten fänden den Schulhof dann viel schöner.
             correct: false
             info: Eine große Zahl, aber die Folge ist klein.
           - text: Acht Klassen würden dort jede Woche Biologie lernen.

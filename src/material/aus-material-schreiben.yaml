@@ -155,7 +155,7 @@ blocks:
         text: "Ein Text reiht nur Wiedergaben aneinander: „Laut M1 … Laut M2 … Laut M3 …“. Was fehlt?"
         explanation: Material stützt Argumente, das Urteil kommt von dir.
         options:
-          - text: Noch mehr Material, damit es länger wird.
+          - text: Noch mehr Material, damit der Text länger und dichter wird.
             correct: false
             info: Mehr Material ersetzt kein Urteil.
           - text: Ein eigenes Urteil, das die Materialien abwägt.
