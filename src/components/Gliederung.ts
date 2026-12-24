@@ -43,6 +43,7 @@ export interface Texte {
   unbeantwortet: string;
   falschDoppelt: string;
   falschAllein: string;
+  falschLuecke: string;
   falschEinleitung: string;
   falschSchluss: string;
   falschHauptteil: string;
@@ -119,7 +120,8 @@ export function generate(seed: number, props: Props): Task {
     { id: "schluss", art: "schluss", text: thema.schluss },
     ...args.map((a): Teil => ({ ...a, art: "argument" })),
   ];
-  const nummern = ["1", "2", ...args.map((_, i) => `2.${i + 1}`), "3"];
+  // eine Nummer mehr als nötig, damit die Zahl der Felder die Form nicht verrät
+  const nummern = ["1", "2", ...args.map((_, i) => `2.${i + 1}`), `2.${args.length + 1}`, "3", "4"];
   return { muster: props.muster, frage: thema.frage, seite, teile: mischen(teile, next), nummern };
 }
 
@@ -145,6 +147,8 @@ export function fehler(task: Task, answer: Answer): Fehler | undefined {
   const args = argumenteVon(task);
   const nichtUnter = args.find((a) => !(answer[a.id] ?? "").startsWith("2."));
   if (nichtUnter !== undefined) return { schluessel: "falschArgument", werte: { text: ohnePunkt(nichtUnter.text) } };
+  const soll = args.map((_, i) => `2.${i + 1}`);
+  if (!soll.every((n) => unter.includes(n))) return { schluessel: "falschLuecke", werte: {} };
   const reihe = [...args].sort((a, b) => Number(answer[a.id]!.slice(2)) - Number(answer[b.id]!.slice(2)));
   const b = bruch(reihe, task.muster, task.seite);
   if (b === undefined) return undefined;

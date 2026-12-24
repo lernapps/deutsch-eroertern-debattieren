@@ -13,6 +13,7 @@
   unbeantwortet: "Gib jedem Baustein eine Nummer."
   falschDoppelt: "Die Nummer {nummer} hast du zweimal vergeben. Jeder Baustein braucht seine eigene Nummer."
   falschAllein: "{nummer} steht allein. Ein Punkt wird nur geteilt, wenn es mindestens zwei Unterpunkte gibt."
+  falschLuecke: "Die Unterpunkte zählst du ohne Lücke: Nach 2.1 kommt 2.2."
   falschEinleitung: "Die Einleitung steht ganz am Anfang. Sie bekommt die erste Nummer."
   falschSchluss: "Der Schluss steht ganz am Ende. Er bekommt die letzte Nummer, ohne Unterpunkt."
   falschHauptteil: "Der Hauptteil ist ein eigener Punkt: Er steht zwischen Einleitung und Schluss und fasst die Argumente unter sich zusammen."

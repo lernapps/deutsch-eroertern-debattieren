@@ -2,6 +2,9 @@
 title: Das brauchst du hier
 description: "Kurz wiederholt: Argumente ordnen und der Schreibplan."
 recap: [deutsch/argumente-ordnen, deutsch/schreibplan]
+recapTitles:
+  deutsch/argumente-ordnen: Argumente ordnen
+  deutsch/schreibplan: Schreibplan
 scope: |
   Kurze Wiederholung: Argumente wiegen verschieden schwer, in einem Text steigert man sie von leicht nach schwer.
   Vor dem Schreiben macht man einen Plan.
@@ -29,4 +32,4 @@ blocks:
         info: Das stärkste Argument bleibt am längsten im Kopf.
       - text: In der Reihenfolge, in der sie dir einfallen
         correct: false
-        info: Ein Plan ordnet sie vor dem Schreiben.
+        info: Dann steht das stärkste Argument irgendwo. Ein Plan ordnet vorher von leicht nach schwer.

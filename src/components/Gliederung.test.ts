@@ -41,6 +41,13 @@ describe("Gliederung", () => {
     expect(reason(task, vertauscht, props("linear"))).toContain("falschSteigt");
   });
 
+  it("eine Lücke in den Unterpunkten fällt auf", () => {
+    const task = generate(1, props("linear"));
+    const gut = solution(task);
+    const letzter = Object.entries(gut).find(([, n]) => n === "2.3")!;
+    expect(reason(task, { ...gut, [letzter[0]]: "2.4" }, props("linear"))).toContain("falschLuecke");
+  });
+
   it("die Gegenseite in der falschen Hälfte fällt auf", () => {
     const task = generate(2, props("sanduhr"));
     const gut = solution(task);

@@ -40,10 +40,10 @@
   schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
   argumente:
     - id: beginn-p1
-      text: Viele könnten etwas gemütlicher frühstücken.
+      text: Einige könnten etwas gemütlicher frühstücken.
       seite: pro
       gewicht: 1
-      warum: Es betrifft viele, ist aber nur angenehm.
+      warum: Es betrifft nur einige und ist bloß angenehm.
     - id: beginn-p2
       text: Viele Busse wären leerer, weil nicht alle gleichzeitig fahren.
       seite: pro

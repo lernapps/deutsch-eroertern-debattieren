@@ -23,59 +23,64 @@ blocks:
           - text: Drei Biologielehrkräfte wollen dort jede Woche mit acht Klassen arbeiten.
             correct: true
             info: Viele Klassen sind betroffen, ihr Unterricht ändert sich, und die Lehrkräfte sagen es selbst.
-          - text: Ein Schulgarten ist wirklich ganz unbedingt und dringend für uns nötig!
+          - text: Die Schule käme damit in die Zeitung, und alle in der Stadt würden staunen.
             correct: false
-            info: Laute Worte machen ein Argument nicht schwerer. Es nennt keinen Grund.
-          - text: Alle sagen doch, dass ein Garten an jeder Schule eine gute Sache ist.
+            info: Das klingt groß, hat aber kaum Folgen für die Menschen an der Schule.
+          - text: Die Hausmeisterin liebt Blumen und hat selbst zu Hause einen schönen Garten.
             correct: false
-            info: Dass es „alle sagen“, ist kein Grund. Wen betrifft es und was folgt daraus?
+            info: Eine Person zu kennen ist kein Grund. Wen an der Schule betrifft es?
   - type: section
     id: prinzip
     title: So sieht eine Gliederung aus
     blocks:
       - type: text
         text: |
-          Eine **numerische Gliederung** ist ein Plan, der jedem Teil eine Nummer gibt. Bei der linearen Erörterung
-          sprechen alle Argumente für dieselbe Seite. Deshalb genügt eine Waagschale: Du steigerst von leicht nach
-          schwer.
+          Eine **numerische Gliederung** ist ein Plan, der jedem Teil eine Nummer gibt. Du schreibst sie in Stichworten,
+          also in kurzen Wortgruppen. Hier übst du die **lineare** Erörterung: Alle Argumente sprechen für dieselbe
+          Seite, und du gehst nur in eine Richtung, von leicht nach schwer. Pro und Contra zusammen kommen im nächsten
+          Kapitel.
+
+          Ein Argument wiegt schwer, wenn es viele betrifft und ernste Folgen hat, etwa für Gesundheit, Sicherheit,
+          Geld oder gleiche Chancen. Ein Beleg, also eine Zählung, Befragung oder Fachperson, macht es noch stärker.
       - type: figure
         image: images/gliederung.svg
-        alt: "Gliederung: 1 Einleitung. 2 Hauptteil mit 2.1 leichtem, 2.2 mittlerem und 2.3 schwerem Argument, die Balken werden länger. 3 Schluss."
-        caption: Die Unterpunkte von Punkt 2 werden nach unten hin schwerer.
+        alt: "Gliederung: 1 Einleitung. 2 Hauptteil mit 2.1 leichtem, 2.2 mittlerem und 2.3 schwerem Argument. 2.3 ist in 2.3.1 und 2.3.2 geteilt. Die Balken neben den Argumenten werden länger. 3 Schluss."
+        caption: Je länger der Balken, desto schwerer wiegt das Argument.
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: note
-        title: Drei Regeln
+        title: Regeln für die Nummern
         blocks:
           - type: text
             text: |
-              - 1 ist die Einleitung, 2 der Hauptteil, 3 der Schluss.
-              - Die Argumente stehen als 2.1, 2.2, 2.3 im Hauptteil, das stärkste zuletzt.
-              - Ein Punkt wird nur geteilt, wenn er **mindestens zwei** Unterpunkte hat. 2.1 allein geht nicht.
+              - **1 Einleitung:** der Anlass (warum die Frage gerade aufkommt) und die Frage.
+              - **2 Hauptteil:** die Argumente als 2.1, 2.2, 2.3, ohne Lücke, das stärkste zuletzt.
+              - **3 Schluss:** Fazit (deine Antwort) und Ausblick (was nun geschehen soll).
+              - Teilst du einen Punkt, braucht er **mindestens zwei** Unterpunkte: 2.3.1 und 2.3.2.
       - type: single-choice
         id: gl-regel
         text: Die Argumente sind schon steigernd geordnet. Welche Nummerierung hält die Regeln ein?
-        explanation: Ein geteilter Punkt braucht mindestens zwei Unterpunkte, und jeder Unterpunkt steht unter seinem Punkt.
+        explanation: Die Nummern laufen ohne Lücke, und kein Unterpunkt steht allein.
         options:
-          - text: "1, 2, 2.1, 2.2, 2.2.1, 3"
+          - text: "1, 2, 2.1, 2.2, 2.3, 3, 3.1"
             correct: false
-            info: Unter 2.2 steht nur 2.2.1. Ein Punkt wird nur geteilt, wenn es zwei Unterpunkte gibt.
-          - text: "1, 2, 2.1, 2.2, 2.2.1, 2.2.2, 3"
+            info: 3.1 steht allein. Ein Punkt wird nur geteilt, wenn es zwei Unterpunkte gibt.
+          - text: "1, 1.1, 1.2, 2, 2.1, 2.3, 3"
+            correct: false
+            info: Unter 2 fehlt 2.2. Die Nummern laufen ohne Lücke.
+          - text: "1, 1.1, 1.2, 2, 2.1, 2.2, 3"
             correct: true
-            info: Jeder geteilte Punkt hat zwei Unterpunkte.
-          - text: "1, 2.1, 2.2, 2.3, 2.4, 3"
-            correct: false
-            info: Es fehlt der Punkt 2. Unterpunkte stehen immer unter ihrem Punkt.
+            info: Jeder geteilte Punkt hat zwei Unterpunkte, und keine Nummer fehlt.
   - type: section
     id: ueben
     title: Selbst gliedern
     blocks:
       - type: vue-component
-        id: gl-sichtbar
+        id: gl-zwei
         component: Gliederung
         props:
           muster: linear
-          gewichtZeigen: true
+          anzahl: 2
           themen: { data: gliederungen }
           texte: { data: gliederung-texte }
         examples:
@@ -84,14 +89,7 @@ blocks:
               {
                 "seed": 1,
                 "answer":
-                  {
-                    "einleitung": "1",
-                    "hauptteil": "2",
-                    "schluss": "3",
-                    "kleidung-c1": "2.1",
-                    "kleidung-c2": "2.2",
-                    "kleidung-c3": "2.3",
-                  },
+                  { "einleitung": "1", "hauptteil": "2", "schluss": "3", "kleidung-c1": "2.1", "kleidung-c2": "2.2" },
               },
             ]
           rejected:
@@ -99,34 +97,26 @@ blocks:
               {
                 "seed": 1,
                 "answer":
-                  {
-                    "einleitung": "3",
-                    "hauptteil": "2",
-                    "schluss": "1",
-                    "kleidung-c1": "2.1",
-                    "kleidung-c2": "2.2",
-                    "kleidung-c3": "2.3",
-                  },
+                  { "einleitung": "3", "hauptteil": "2", "schluss": "1", "kleidung-c1": "2.1", "kleidung-c2": "2.2" },
               },
             ]
       - type: single-choice
         id: gl-fehler
-        text: "Frage: Soll die Schule einen Wasserspender bekommen? Gliederung: 1 Anlass und Frage, 2 Argumente, 2.1 Viele trinken dann mehr, laut Schulärztin hilft das beim Lernen, 2.2 Die Ecke sieht netter aus, 3 Fazit. Was ist falsch?"
+        text: "Frage: Soll die Schule einen Wasserspender bekommen? Gliederung: 1 Anlass und Frage, 2 Argumente, 2.1 Laut Befragung hat jede zweite Person Kopfweh, weil sie zu wenig trinkt, 2.2 Viele mögen Sprudel lieber, 3 Fazit und Ausblick. Was ist falsch?"
         explanation: Im Hauptteil steigt das Gewicht. Das Argument mit Folge und Beleg gehört ans Ende.
         options:
-          - text: Das schwerste Argument steht zuerst statt zuletzt.
+          - text: Im Hauptteil steht das schwerere Argument zuerst.
             correct: true
-            info: Gesundheit und Beleg wiegen schwerer als das Aussehen.
+            info: Gesundheit und Befragung wiegen schwerer als ein Geschmack.
           - text: Unter Punkt 2 steht ein Unterpunkt ganz allein.
             correct: false
             info: Unter 2 stehen zwei Unterpunkte. Diese Regel ist eingehalten.
-          - text: Das Fazit hat keine eigenen Unterpunkte.
+          - text: Vor dem Hauptteil fehlt die Einleitung mit Frage.
             correct: false
-            info: Ein Punkt muss nicht geteilt werden.
+            info: Punkt 1 nennt Anlass und Frage. Die Einleitung ist da.
       - type: text
         text: |
-          Jetzt steht das Gewicht nicht mehr dabei. Frag bei jedem Argument: Wie viele betrifft es? Wie schwer wiegt
-          die Folge? Ist es belegt?
+          Jetzt drei Argumente. Frag bei jedem: Wie viele betrifft es? Wie ernst ist die Folge? Ist es belegt?
       - type: vue-component
         id: gl-schaetzen
         component: Gliederung
@@ -178,7 +168,7 @@ blocks:
             source: /gliedern/gliederung/#prinzip
           - text: Kein Unterpunkt steht allein.
             source: /gliedern/gliederung/#prinzip
-          - text: Die Punkte stehen in Stichworten, nur die Begründung am Schluss ist ein Satz.
+          - text: Die Punkte stehen in Stichworten, nur die Begründung darunter ist ein Satz.
             kind: form
         solution: |
           **1** Anlass: Bibliothek mittags zu. Frage: Soll sie öffnen?

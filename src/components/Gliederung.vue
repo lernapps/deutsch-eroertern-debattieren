@@ -42,6 +42,7 @@ const props = defineProps<{
     unbeantwortet: string;
     falschDoppelt: string;
     falschAllein: string;
+    falschLuecke: string;
     falschEinleitung: string;
     falschSchluss: string;
     falschHauptteil: string;
