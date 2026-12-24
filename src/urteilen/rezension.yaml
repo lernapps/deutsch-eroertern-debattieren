@@ -50,14 +50,30 @@ blocks:
     title: Kriterien, Begründung, Beispiel
     blocks:
       - type: table
+        caption: So ist eine Rezension aufgebaut
+        header:
+          - Teil
+          - Was drinsteht
+        rowHeaders: true
+        rows:
+          - - Angaben
+            - Titel, wer das Werk gemacht hat, Gattung
+          - - Inhalt
+            - knapp, ohne das Ende
+          - - Urteil
+            - nach Kriterien, mit Begründung und Beispiel
+          - - Empfehlung
+            - für wen, oder warum nicht
+      - type: text
+        text: Kriterien sind Figuren, Spannung, Sprache und Gestaltung (Bild, Karte, Schrift). Bei einem Film zählen
+          auch Kamera und Ton.
+      - type: table
         caption: Ein Urteil hat drei Teile
         header:
           - Teil
           - Frage und Beispiel
         rowHeaders: true
         rows:
-          - - Vier Kriterien
-            - Figuren · Spannung · Sprache · Gestaltung (Bild, Karte, Schrift)
           - - Kriterium
             - Worauf schaust du? · Sprache
           - - Begründung
@@ -111,54 +127,78 @@ blocks:
         text: Welches Urteil ist begründet?
         explanation: Ohne „weil“ und Beispiel bleibt es Schwärmen.
         options:
-          - text: Spannend, weil die Sätze so kurz sind, etwa auf der ersten Seite.
+          - text: Spannend, weil vorn im Buch eine Karte der kleinen Insel abgedruckt ist.
             correct: false
-            info: Kurze Sätze begründen die Sprache, nicht die Spannung.
+            info: Die Karte gehört zur Gestaltung, sie macht nicht spannend.
           - text: Ich habe es in zwei Tagen gelesen, mehr sage ich nicht.
             correct: false
             info: Das Tempo begründet nichts.
-          - text: Spannend, weil man lange nicht weiß, wer die Briefe schreibt.
+          - text: Spannend, weil man lange nicht weiß, wer die Briefe schreibt, etwa beim dritten.
             correct: true
-            info: Kriterium, Grund und Stelle sind da.
+            info: Kriterium, Grund und Stelle.
       - type: matching
         id: re-kriterien
         text: Zu welchem Kriterium gehört der Satz?
         explanation: Frag, worüber der Satz spricht.
         pairs:
-          - left: „Mira macht Fehler und lernt daraus.“
+          - left: „Dass Mira auch einmal ungerecht ist, macht sie glaubwürdig.“
             right: Figuren
-          - left: „Man will wissen, wer die Briefe schickt.“
+          - left: „Bis zuletzt rätselt man mit.“
             right: Spannung
-          - left: „Die Sätze klingen wie Wellen.“
+          - left: „Kein Wort ist zu viel.“
             right: Sprache
-          - left: „Vorn zeigt eine Karte die Insel.“
+          - left: „Dank der Zeichnung vorn findet man sich zurecht.“
             right: Gestaltung
       - type: single-choice
         id: re-ende
         text: Welcher Satz verrät das Ende?
         explanation: Eine Rezension hört vor der Auflösung auf.
         options:
-          - text: Lange weiß Mira nicht, wer die Briefe schickt.
-            correct: false
-            info: Das baut Spannung auf, ohne zu lösen.
-          - text: Mira lebt am äußersten Rand der kleinen Insel.
-            correct: false
-            info: Das gehört zur Ausgangslage.
-          - text: Am Schluss stellt sich heraus, dass Miras Großvater die Briefe schrieb.
+          - text: Mira erkennt die Handschrift ihres Großvaters.
             correct: true
-            info: Das ist die Auflösung.
+            info: Damit ist das Rätsel gelöst.
+          - text: Am Ende der Insel steht der alte Leuchtturm.
+            correct: false
+            info: „Am Ende“ meint hier den Ort.
+          - text: Bald will Mira wissen, wer die Briefe schickt.
+            correct: false
+            info: Die Frage bleibt offen.
+      - type: ordering
+        id: re-aufbau
+        text: Bring die Sätze einer kurzen Rezension in die richtige Reihenfolge.
+        explanation: Angaben, Inhalt, Urteil, Empfehlung.
+        items:
+          - „Die letzte Fähre“ ist ein Jugendroman von S. Brandt (erfunden).
+          - Er erzählt von zwei Geschwistern, die auf dem Festland festsitzen.
+          - Überzeugend sind die knappen Dialoge, weil man den Streit fast hört.
+          - Wer Familiengeschichten mag, sollte zugreifen.
+      - type: single-choice
+        id: re-vergleich
+        text: "Rezension A: „Mega Film, ich habe so gelacht, unbedingt ansehen!“ Rezension B: „Komisch ist der Film
+          durch sein Tempo, etwa wenn alle dieselbe Tür nehmen.“ Was macht B besser?"
+        explanation: Ein Urteil überzeugt, wenn andere es prüfen können.
+        options:
+          - text: B nennt ein Kriterium, einen Grund und eine Szene.
+            correct: true
+            info: So kann man das Urteil prüfen.
+          - text: B ist sachlicher, weil darin gar nicht gewertet wird.
+            correct: false
+            info: "B wertet durchaus: „Komisch“."
+          - text: B verrät mehr vom Ende und hilft so beim Wählen.
+            correct: false
+            info: Eine Szene ist nicht das Ende.
       - type: vue-component
-        id: re-fahrplan
-        component: Schreibfahrplan
+        component: SchreibfahrplanAnzeige
         props:
-          schreibformen:
-            data: schreibformen-rezension
-          anzahl: 5
+          auftrag:
+            anlass: Die Schülerzeitung sucht Lesetipps.
+            adressat: andere in deinem Alter
+            schreibform: Rezension
           texte:
-            aufgabe: An welche Station gehört jede Karte?
             anlass: Anlass
             adressat: Adressat
             schreibform: Schreibform
+            duBistHier: Du bist hier
             stationen:
               - nr: 1
                 name: Ziel und Adressat
@@ -172,30 +212,33 @@ blocks:
               - nr: 4
                 name: Überarbeiten
                 frage: Erfüllt mein Text jede Frage der Checkliste?
-            vorrat: Schritte
-            station: "Station {nr}, {name}, Karten: {n}"
-            leer: Noch keine Karte
-            gelegt: liegt an Station {nr}
-            zurueck: Zurücklegen
-            unbeantwortet: Lege jede Karte an eine Station.
-            falsch: "„{karte}“ gehört nicht an Station {gewaehltNr} ({gewaehltName}). Dort fragst du: {gewaehltFrage}"
-        examples:
-          accepted:
-            - seed: 1
-              answer:
-                kriterien: 2
-                beispiele: 2
-                wer: 1
-                tipp: 4
-                urteil: 3
-          rejected:
-            - seed: 1
-              answer:
-                kriterien: 1
-                beispiele: 2
-                wer: 1
-                tipp: 4
-                urteil: 3
+          station: 2
+          planHinweis: Plane zuerst, dann schreib.
+          checkliste:
+            - Stehen Titel und Autorin oder Autor oder Werkangaben da?
+            - Ist der Inhalt ohne das Ende wiedergegeben?
+            - Ist jede Wertung nach einem Kriterium begründet?
+            - Gibt es ein Beispiel zu jeder Wertung?
+            - Steht am Schluss eine klare Empfehlung?
+        nojs:
+          "Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeiten. Prüffragen: Stehen Titel und Autorin
+          oder Autor oder Werkangaben da? Ist der Inhalt ohne das Ende wiedergegeben? Ist jede Wertung nach einem Kriterium
+          begründet? Gibt es ein Beispiel zu jeder Wertung? Steht am Schluss eine klare Empfehlung?"
+      - type: single-choice
+        id: re-revision
+        text: "Ein Entwurf: „Das Buch ist gut. Am Schluss rettet Mira den Wärter. Ich gebe fünf Sterne.“ Was fehlt,
+          und was muss weg?"
+        explanation: Begründetes Urteil statt Ende.
+        options:
+          - text: Ein Grund mit Beispiel fehlt, und die Rettung am Schluss muss weg.
+            correct: true
+            info: Urteil begründen, Ende schützen.
+          - text: Die Sterne fehlen oben, und der erste Satz muss ganz nach hinten.
+            correct: false
+            info: Die Reihenfolge ist nicht das Problem.
+          - text: Mehr Handlung fehlt, und die Bewertung mit Sternen muss weg.
+            correct: false
+            info: Mehr Handlung begründet nichts.
   - type: section
     id: schreiben
     title: Deine Rezension
@@ -214,8 +257,8 @@ blocks:
           - text: Am Schluss steht eine klare Empfehlung.
             source: /urteilen/rezension/#prinzip
         solution: |-
-          Der Roman „Der Leuchtturm der leisen Wörter“ von N. Kaya (erfunden) erzählt von Mira, die in einem alten Leuchtturm Briefe ohne Absender findet.
+          Der Film „Die letzte Straßenbahn“ (erfunden, Regie: M. Sommer) ist eine Komödie über eine Nachtfahrt. Der Fahrer Emil muss fünf sehr verschiedene Fahrgäste ans Ziel bringen, während die Strecke gesperrt wird.
 
-          Gelungen ist die Sprache: Die kurzen Sätze klingen wie Wellen, etwa beim ersten Brief. Auch Mira überzeugt, weil sie Fehler macht und daraus lernt. Schwächer ist die Mitte, in der drei Kapitel lang wenig passiert.
+          Die Figuren überzeugen, weil jede ein eigenes Ziel hat: Die Studentin etwa will nur schlafen und wird doch zur Vermittlerin. Die Kamera macht die Enge spürbar, weil sie fast nie den Wagen verlässt, zum Beispiel im langen Streit an der Haltestelle, den man nur durch die Scheibe sieht. Schwächer ist der Ton, denn die Musik erklärt jedes Gefühl, besonders beim Abschied des alten Ehepaars.
 
-          Ich empfehle das Buch allen, die stille Geschichten mögen.
+          Ich empfehle den Film allen, die leise Komik mögen und keine Verfolgungsjagd erwarten.

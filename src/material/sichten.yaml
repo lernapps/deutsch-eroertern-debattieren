@@ -28,6 +28,8 @@ blocks:
             - „Kommen die Kinder später heim, fällt für viele das Training im Verein weg.“
           - - M4 Fahrplan der Linie 7 (erfunden)
             - Der letzte Schulbus fährt um 15.45 Uhr. Bei längerer Pause würde der Unterricht erst um 15.55 Uhr enden.
+          - - M5 Aushang der Mensa (erfunden)
+            - Die Mensa verkauft von 11.30 bis 13.30 Uhr warme Gerichte.
       - type: single-choice
         id: si-start
         text: Welches Material spricht gegen eine längere Mittagspause, weil der Heimweg schwierig würde?
@@ -49,7 +51,7 @@ blocks:
       - type: text
         text: "Geh bei jedem Material drei Schritte: Worum geht es? Spricht es für Ja oder Nein? Stützt es wirklich
           die Begründung, oder klingt es nur ähnlich? Schreib zu jedem Beleg die Quelle, etwa „M2“. Ohne Quelle kann
-          niemand nachsehen."
+          niemand nachsehen. Eine Umfrage zählt viele Antworten, ein Leserbrief ist nur eine Stimme."
       - type: example
         title: Stützt oder klingt nur ähnlich?
         blocks:
@@ -70,13 +72,15 @@ blocks:
         explanation: "Lies, was wirklich dasteht, und frag: für Ja, für Nein oder gar nicht?"
         pairs:
           - left: M1 Umfrage
-            right: "stützt Ja: Zeit zum Essen"
+            right: "für Ja: Vielen reicht die Zeit nicht."
           - left: M2 Schulärztin
-            right: "stützt Ja: Konzentration"
+            right: "für Ja: Danach lernt es sich leichter."
           - left: M3 Leserbrief
-            right: "stützt Nein: Vereine"
+            right: "für Nein: Termine am Nachmittag leiden."
           - left: M4 Fahrplan
-            right: "stützt Nein: Heimweg"
+            right: "für Nein: Nicht alle kommen heim."
+          - left: M5 Aushang
+            right: passt zum Thema, stützt keine Seite
       - type: vue-component
         id: si-pro
         component: Argumentbaukasten
@@ -103,15 +107,15 @@ blocks:
                 beispiel: p1
       - type: single-choice
         id: si-traegt
-        text: "Begründung: „Manche verpassen ihr Training.“ Welcher Beleg trägt?"
+        text: "Begründung: „Manche könnten ihr Training verpassen.“ Welcher Beleg trägt?"
         explanation: Ein Beleg muss zur Begründung passen und seine Quelle nennen.
         options:
-          - text: Laut M2 hilft Bewegung am Mittag beim Konzentrieren.
+          - text: Laut M1 fehlt 82 von 200 Befragten die Zeit zum Essen.
             correct: false
-            info: Es geht um Bewegung, nicht um verpasstes Training.
-          - text: Ganz viele Vereine sind dann nachmittags leer.
+            info: Richtig zitiert, aber es geht nicht ums Training.
+          - text: Viele Vereine sind dann nachmittags leer, heißt es in M3.
             correct: false
-            info: Keine Quelle und übertrieben.
+            info: Das steht so nicht in M3.
           - text: Ein Vater schreibt, dass dann für viele das Training wegfalle (M3).
             correct: true
             info: Er nennt genau das Training und die Quelle.

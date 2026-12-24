@@ -27,6 +27,8 @@ blocks:
             - „Kommen die Kinder später heim, fällt für viele das Training im Verein weg.“
           - - M4 Fahrplan der Linie 7 (erfunden)
             - Der letzte Schulbus fährt um 15.45 Uhr. Bei längerer Pause würde der Unterricht erst um 15.55 Uhr enden.
+          - - M5 Aushang der Mensa (erfunden)
+            - Die Mensa verkauft von 11.30 bis 13.30 Uhr warme Gerichte.
       - type: single-choice
         id: am-start
         text: Welcher Satz gibt M2 sinngemäß und richtig wieder?
@@ -38,9 +40,9 @@ blocks:
           - text: Wer sich mittags bewegt, kann sich danach besser konzentrieren.
             correct: false
             info: Das ist wörtlich übernommen, ohne Zeichen und Quelle.
-          - text: Laut M2 wird man durch Bewegung viel klüger als alle anderen.
+          - text: Laut M2 konzentriert sich jeder besser, der eine längere Pause hat.
             correct: false
-            info: Das sagt M2 nicht. Die Aussage ist aufgeblasen.
+            info: Die Bedingung „rausgeht und sich bewegt“ fehlt.
   - type: section
     id: prinzip
     title: Zitat, Wiedergabe, eigenes Urteil
@@ -89,9 +91,23 @@ blocks:
           - text: Das Training im Verein fällt dann für viele Kinder weg.
             correct: false
             info: Aus M3 übernommen, aber keine Quelle.
-          - text: „Wer sich bewegt, ist besser“, das ist doch klar.
+          - text: Laut M2 „kann sich jeder danach besser konzentrieren“.
             correct: false
-            info: Zitat ohne Quelle, und der Wortlaut stimmt nicht.
+            info: "So steht es nicht in M2: Ein Zitat muss wörtlich sein."
+      - type: single-choice
+        id: am-konj
+        text: "Der Vater schreibt: „Für viele fällt das Training weg.“ Welcher Satz gibt das in indirekter Rede wieder?"
+        explanation: "Indirekte Rede: angekündigt und im Konjunktiv I."
+        options:
+          - text: Der Vater schreibt, für viele falle das Training weg (M3).
+            correct: true
+            info: "„falle“ zeigt: Das sagt der Vater, nicht du."
+          - text: Der Vater schreibt, für viele fällt das Training weg.
+            correct: false
+            info: Ohne Konjunktiv und Quelle klingt es wie deine Aussage.
+          - text: Für viele fällt das Training weg, schreibt man so (M3).
+            correct: false
+            info: Weder Konjunktiv noch die Person ist klar.
       - type: ordering
         id: am-absatz
         text: Bring den Absatz aus Material in die richtige Reihenfolge.
@@ -102,17 +118,17 @@ blocks:
           - Das wiegt schwer, weil Kinder sonst festsitzen.
           - Deshalb müsste zuerst der Fahrplan geändert werden.
       - type: vue-component
-        id: am-fahrplan
-        component: Schreibfahrplan
+        component: SchreibfahrplanAnzeige
         props:
-          schreibformen:
-            data: schreibformen-material
-          anzahl: 5
+          auftrag:
+            anlass: Die Schulkonferenz entscheidet über die Mittagspause.
+            adressat: die Schulkonferenz
+            schreibform: materialgestützter Text
           texte:
-            aufgabe: An welche Station gehört jede Karte?
             anlass: Anlass
             adressat: Adressat
             schreibform: Schreibform
+            duBistHier: Du bist hier
             stationen:
               - nr: 1
                 name: Ziel und Adressat
@@ -126,30 +142,32 @@ blocks:
               - nr: 4
                 name: Überarbeiten
                 frage: Erfüllt mein Text jede Frage der Checkliste?
-            vorrat: Schritte
-            station: "Station {nr}, {name}, Karten: {n}"
-            leer: Noch keine Karte
-            gelegt: liegt an Station {nr}
-            zurueck: Zurücklegen
-            unbeantwortet: Lege jede Karte an eine Station.
-            falsch: "„{karte}“ gehört nicht an Station {gewaehltNr} ({gewaehltName}). Dort fragst du: {gewaehltFrage}"
-        examples:
-          accepted:
-            - seed: 1
-              answer:
-                sichten: 2
-                gliedern: 2
-                wer: 1
-                urteil: 4
-                wieder: 3
-          rejected:
-            - seed: 1
-              answer:
-                sichten: 1
-                gliedern: 2
-                wer: 1
-                urteil: 4
-                wieder: 3
+          station: 2
+          planHinweis: Plane zuerst, dann schreib.
+          checkliste:
+            - Stützt jedes Material ein Argument?
+            - Ist jede Übernahme als Zitat oder Wiedergabe gekennzeichnet?
+            - Steht bei jedem Beleg die Quelle?
+            - Bleibt dein eigenes Urteil erkennbar?
+        nojs: "Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeiten. Prüffragen: Stützt jedes Material
+          ein Argument? Ist jede Übernahme als Zitat oder Wiedergabe gekennzeichnet? Steht bei jedem Beleg die Quelle?
+          Bleibt dein eigenes Urteil erkennbar?"
+      - type: single-choice
+        id: am-revision
+        text:
+          "Ein Entwurf: „82 von 200 haben keine Zeit zum Essen. Deshalb muss die Pause länger werden.“ Welche Prüffrage
+          verneint er, und wie hilfst du?"
+        explanation: Eine Zahl braucht ihre Quelle.
+        options:
+          - text: "Die Quelle fehlt: Ich ergänze „(M1)“ und sage, wer gefragt wurde."
+            correct: true
+            info: Jetzt kann man nachsehen.
+          - text: "Das Zitat fehlt: Ich setze die Zahl 82 in Anführungszeichen."
+            correct: false
+            info: Eine Zahl in eigenen Worten ist kein Zitat.
+          - text: "Das Urteil fehlt: Ich streiche den Satz mit „Deshalb“."
+            correct: false
+            info: Der Satz mit „Deshalb“ ist gerade das Urteil.
       - type: single-choice
         id: am-urteil
         text: "Ein Text reiht nur Wiedergaben aneinander: „Laut M1 … Laut M2 … Laut M3 …“. Was fehlt?"
@@ -161,18 +179,48 @@ blocks:
           - text: Ein eigenes Urteil, das die Materialien abwägt.
             correct: true
             info: Ohne Urteil ist der Text nur eine Sammlung.
-          - text: Ein Wort wie „total“ vor jedem Argument.
+          - text: Eine Zusammenfassung, die alle Materialien noch einmal nennt.
             correct: false
-            info: Verstärker sind kein Urteil.
+            info: Das wiederholt nur und wägt nicht.
   - type: section
     id: schreiben
     title: Dein Text aus Material
     blocks:
+      - type: table
+        caption: "Neues Materialpaket: Soll die Schule einen Wasserspender aufstellen? (alles erfunden)"
+        header:
+          - Quelle
+          - Inhalt
+        rowHeaders: true
+        rows:
+          - - N1 Zählung der Klasse 10
+            - Von 120 Kindern haben in der Pause 45 nichts zu trinken dabei, 30 ein Süßgetränk, 45 Wasser oder Tee.
+          - - N2 Hausmeister Roth, Gespräch
+            - „Ein Spender muss jede Woche gereinigt werden, sonst wird er unhygienisch.“
+          - - N3 Angebot einer Firma
+            - Miete und Wartung kosten 40 Euro im Monat.
+          - - N4 Schulärztin Dr. Aydın, Gespräch
+            - „Wer zu wenig trinkt, bekommt leichter Kopfschmerzen und passt schlechter auf.“
+          - - N5 Aushang des Kiosks
+            - Eine Flasche Wasser kostet 80 Cent.
+      - type: table
+        caption: "N1 als Zahlen: Was haben 120 Kinder in der Pause zu trinken? (erfunden)"
+        header:
+          - Getränk
+          - Kinder
+        rowHeaders: true
+        rows:
+          - - nichts
+            - "45"
+          - - Süßgetränk
+            - "30"
+          - - Wasser oder Tee
+            - "45"
       - type: open-task
         id: am-offen
-        task:
-          Schreib einen argumentierenden Text zur Frage „Soll die Mittagspause länger werden?“ für die Schulkonferenz.
-          Nutze mindestens drei Materialien, eines für jede Seite, und entscheide am Schluss.
+        task: "Schreib zum neuen Materialpaket einen argumentierenden Text an die Schulkonferenz: „Soll die Schule einen
+          Wasserspender aufstellen?“ Nutze mindestens drei Materialien, eines davon die Zahlen aus N1 und eines gegen
+          deine Meinung. Entscheide am Schluss."
         points:
           - text: Jedes genutzte Material stützt ein Argument.
             source: /material/sichten/#prinzip
@@ -183,10 +231,10 @@ blocks:
           - text: Dein eigenes Urteil ist am Schluss erkennbar und begründet.
             source: /material/aus-material-schreiben/#prinzip
         solution: |-
-          Seit Wochen wird über eine längere Mittagspause gestritten. Soll sie kommen?
+          Soll unsere Schule einen Wasserspender aufstellen? Die Schulkonferenz muss dabei an Gesundheit, Geld und Pflege denken.
 
-          Dagegen spricht der Heimweg: Der letzte Schulbus fährt um 15.45 Uhr, bei längerer Pause würde der Unterricht erst um 15.55 Uhr enden (M4). Außerdem schreibt ein Vater, für viele falle das Training weg (M3).
+          Zunächst kostet ein Spender Geld und Arbeit: Laut Angebot sind es 40 Euro im Monat (N3). Hausmeister Roth warnt außerdem, ohne wöchentliche Reinigung werde das Gerät „unhygienisch“ (N2).
 
-          Dem steht entgegen, dass laut Umfrage 82 von 200 Befragten die Zeit zum Essen fehlt (M1). Die Schulärztin meint, man könne sich nach Bewegung „danach besser konzentrieren“ (M2).
+          Dem steht entgegen, dass viele zu wenig oder das Falsche trinken: In der Zählung der Klasse 10 hatten 45 von 120 Kindern nichts dabei und 30 ein Süßgetränk (N1). Das sind zusammen mehr als die Hälfte. Die Schulärztin erklärt, wer zu wenig trinke, bekomme leichter Kopfschmerzen und passe schlechter auf (N4).
 
-          Schwerer wiegt für mich das Lernen. Die Pause sollte länger werden, wenn der Bus zehn Minuten später fährt.
+          Schwerer wiegt für mich die Gesundheit, weil sie das Lernen jeden Tag betrifft, während sich die Reinigung einteilen lässt. Der Spender sollte kommen, wenn vorher feststeht, wer ihn jede Woche putzt.

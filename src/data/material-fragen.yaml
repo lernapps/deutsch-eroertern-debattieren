@@ -32,12 +32,12 @@
       argumentId: konz
       quelle: M2, Dr. Aydın in der Schülerzeitung
     - id: p2o
-      text: Bewegung macht alle um 30 Prozent schlauer.
+      text: Bewegung hilft bekanntlich jedem Menschen beim Lernen.
       typ: beleg
       seite: pro
       argumentId: konz
     - id: c1
-      text: Viele verpassen dann ihr Training im Verein.
+      text: Manche könnten dann ihr Training verpassen.
       typ: begruendung
       seite: contra
       argumentId: verein
@@ -48,7 +48,7 @@
       argumentId: verein
       quelle: M3, Leserbrief
     - id: c1o
-      text: Ganz viele Vereine sind dann leer.
+      text: Für viele Vereine wird es dann sicher eng.
       typ: beleg
       seite: contra
       argumentId: verein
@@ -64,7 +64,7 @@
       argumentId: bus
       quelle: M4, Fahrplan der Linie 7
     - id: c2o
-      text: Die Busse fahren sowieso nie pünktlich.
+      text: Die Busse passen dann bestimmt nicht mehr zum Unterricht.
       typ: beleg
       seite: contra
       argumentId: bus

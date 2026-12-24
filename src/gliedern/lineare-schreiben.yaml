@@ -26,9 +26,9 @@ blocks:
           - text: Die Rechtschreibung des ganzen Textes prüfen.
             correct: false
             info: Geprüft wird, was schon dasteht.
-          - text: Einen schönen Schlusssatz auswendig lernen.
+          - text: Den ersten Absatz schreiben und die Ordnung dabei finden.
             correct: false
-            info: Der Schluss entsteht aus deinen Argumenten.
+            info: Ohne Plan steigt das Gewicht selten.
   - type: section
     id: prinzip
     title: Der Schreibfahrplan
@@ -140,7 +140,7 @@ blocks:
           - text: Hat jedes Argument Begründung und Beispiel oder Beleg?
             correct: true
             info: Keiner der drei Sätze sagt, warum, oder zeigt es.
-          - text: Verbinden passende Überleitungen die Argumente miteinander?
+          - text: Verbinden Überleitungen die Argumente?
             correct: false
             info: „Außerdem“ und „Vor allem“ sind da.
           - text: Führt die Einleitung zur Frage hin?
@@ -167,6 +167,20 @@ blocks:
     title: Deine Erörterung
     blocks:
       - type: open-task
+        id: ls-absatz
+        task: "Mach aus dem Gliederungspunkt „2.2 Lernen in der Pause“ (Frage: Warum sollte die Schulbibliothek mittags
+          öffnen?) einen Absatz mit drei bis vier Sätzen."
+        points:
+          - text: Der Absatz beginnt mit einer Überleitung.
+            source: /gliedern/einleitung-schluss/#prinzip
+          - text: Eine Begründung sagt, warum.
+            source: /gliedern/lineare-schreiben/#prinzip
+          - text: Ein Beispiel oder Beleg zeigt, dass es stimmt.
+            source: /gliedern/lineare-schreiben/#prinzip
+        solution: "[Überleitung] Außerdem [Argument] könnten viele die Pause zum Lernen nutzen, [Begründung] weil es
+          dort ruhig ist und Nachschlagewerke bereitstehen. [Beispiel] Wer nachmittags Training hat, erledigt so schon
+          mittags die Vokabeln."
+      - type: open-task
         id: ls-offen
         task: Schreib eine lineare Erörterung zur Frage „Welche Vorteile hätte eine Bücherecke in der Pausenhalle?“
           mit Einleitung, drei Argumenten und Schluss. Überarbeite sie beim Vergleichen mit den Prüfpunkten.
@@ -180,10 +194,12 @@ blocks:
           - text: Der Schluss beantwortet die Frage und gibt einen Ausblick.
             source: /gliedern/einleitung-schluss/#prinzip
         solution: |-
-          In unserer Pausenhalle stehen nur Bänke. Deshalb wird über eine Bücherecke gesprochen. Welche Vorteile hätte sie?
+          [Einleitung] Seit dem Sommer bleibt unsere Schulbibliothek in der Mittagspause zu. Warum sollte sie öffnen?
 
-          Zunächst sähe die Halle gemütlicher aus, weil ein Regal und zwei Sitzsäcke den kahlen Raum füllen. Außerdem könnten viele in der Pause in Ruhe lesen, denn die Bibliothek ist mittags geschlossen. So könnte man ein angefangenes Kapitel gleich zu Ende lesen.
+          [2.1] Zunächst hätten alle einen weiteren Ort für die Pause, weil der Hof oft voll ist. An Regentagen drängen sich zum Beispiel ganze Klassen in den Fluren.
 
-          Vor allem aber kämen Kinder an Bücher, die zu Hause keine haben. Eine Befragung an unserer Schule zeigt, dass jede fünfte Person daheim weniger als zehn Bücher hat.
+          [2.2] Außerdem ließe sich die Pause zum Lernen nutzen, weil es dort ruhig ist. Wer nachmittags Training hat, erledigt so schon mittags die Vokabeln.
 
-          Eine Bücherecke lohnt sich also besonders für diese Kinder. Ein Tauschregal wäre ein günstiger Anfang.
+          [2.3] Vor allem aber kämen auch Kinder an Bücher und Rechner, die zu Hause keine haben, und das gibt allen gleiche Chancen. In einer Befragung unserer Klasse gaben 6 von 28 an, zu Hause keinen ruhigen Platz zum Arbeiten zu haben.
+
+          [Schluss] Die Bibliothek sollte mittags öffnen, vor allem wegen der gleichen Chancen. Die Schule könnte es zunächst an zwei Tagen erproben.

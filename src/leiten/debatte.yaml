@@ -48,10 +48,20 @@ blocks:
         title: Regeln
         blocks:
           - type: text
+            text: |-
+              - Die Seiten werden zugelost, und du bleibst bei deiner.
+              - Beide Seiten reden gleich lang. Ist die Zeit um, klingelt eine Glocke.
+              - Du sprichst nur, wenn du das Wort hast.
+              - Du greifst Argumente an, nicht Menschen.
+              - Nach der Schlussrunde wird abgestimmt.
+      - type: example
+        title: Eine Eröffnung
+        blocks:
+          - type: text
             text:
-              Beide Seiten reden gleich lang. Du sprichst nur, wenn du das Wort hast. Du bleibst bei deiner zugelosten
-              Seite. Du greifst Argumente an, nicht Menschen. Die Seiten werden zugelost. Ist die Zeit um, klingelt eine
-              Glocke. Nach der Schlussrunde wird abgestimmt.
+              "„Unser Antrag: Die Pause soll länger werden. **Wir sagen Ja**, weil man dann in Ruhe essen kann (Begründung).
+              Wer in der Schlange steht, hat heute oft nur fünf Minuten am Tisch (Beispiel). Darum bitten wir um eure
+              Stimme.“"
   - type: section
     id: ueben
     title: Üben
@@ -83,11 +93,26 @@ blocks:
         text: Bring die Debatte in die richtige Reihenfolge.
         explanation: Eröffnen, austauschen, bilanzieren.
         items:
-          - Der Antrag wird genannt und die Seiten werden zugelost.
-          - Jede Person eröffnet in zwei Minuten.
-          - Es folgt die freie Aussprache.
+          - Die Seiten werden zugelost.
+          - Jede Person stellt ihre Seite in zwei Minuten vor.
+          - Kurze Beiträge knüpfen aneinander an.
           - Jede Person bilanziert in einer Minute.
-          - Am Ende wird über den Antrag abgestimmt.
+          - Über den Antrag wird abgestimmt.
+      - type: single-choice
+        id: de-vorbereiten
+        text: Dir wird die Nein-Seite zum Antrag „Handys sollen in der Pause verboten werden“ zugelost, obwohl du dafür
+          bist. Wie bereitest du dich vor?
+        explanation: Wer die stärksten Einwände kennt, kann antworten.
+        options:
+          - text: Ich sammle Gründe für Nein und überlege Antworten auf die stärksten Gründe für Ja.
+            correct: true
+            info: So kann man auf die andere Seite eingehen.
+          - text: Ich sammle Gründe für Ja, weil ich die in der Debatte am besten vertreten kann.
+            correct: false
+            info: Die zugeloste Seite zählt, nicht die eigene Meinung.
+          - text: Ich lerne eine lange Rede für Nein auswendig und lese sie in jeder Runde vor.
+            correct: false
+            info: Dann kann man an nichts anknüpfen.
       - type: single-choice
         id: de-bezug
         text: "Die Ja-Seite sagt: „Pausen erholen.“ Welche Antwort nimmt Bezug?"
@@ -110,9 +135,9 @@ blocks:
           - text: Ein Argument, das du dir für den Schluss aufgehoben hast.
             correct: false
             info: Darauf kann niemand mehr antworten.
-          - text: Was aus der Aussprache dich am meisten überzeugt hat.
+          - text: Welches Argument deiner Seite die Aussprache am besten überstanden hat.
             correct: true
-            info: Sie wägt ab.
+            info: Sie wägt ab und bleibt bei der Seite.
           - text: Alle Argumente beider Seiten noch einmal der Reihe nach.
             correct: false
             info: Das wiederholt nur und wägt nicht.
@@ -132,8 +157,8 @@ blocks:
           - text: Die Schlussrede bilanziert ohne neues Argument.
             source: /leiten/debatte/#prinzip
         solution: |-
-          Eröffnung: „Unser Antrag: Freitags soll es keine Hausaufgaben geben. Wir sagen Ja. Wer am Freitag keine Aufgaben hat, erholt sich. Ich denke an alle, die am Wochenende Sport machen.“
+          Eröffnung: „Unser Antrag: Freitags soll es keine Hausaufgaben geben. Wir sagen Ja, weil Erholung beim Lernen hilft. Nach fünf Schultagen ist der Kopf voll, und wer dann noch übt, behält wenig. Wer am Freitagabend noch Aufgaben erledigt, beginnt das Wochenende zum Beispiel erst am Samstag. Ihr werdet sagen, Üben sei nötig. Das stimmt, aber dafür gibt es vier andere Tage. Darum bitten wir um eure Stimme.“
 
-          Antwort: „Ihr sagt, dann lernt man weniger. Lernen kann man aber im Unterricht, wenn er gut geplant ist.“
+          Antwort: „Ihr sagt, dann lerne man weniger. Geübt werden kann aber am Freitag im Unterricht, wo jemand helfen kann.“
 
-          Schluss: „Erholung hilft beim Lernen, deshalb bleibt unser Ja.“
+          Schluss: „In der Aussprache ging es vor allem um das Üben. Darauf haben wir eine Antwort gegeben: Es findet im Unterricht statt. Unser Argument der Erholung blieb unbeantwortet. Deshalb bleiben wir bei Ja.“

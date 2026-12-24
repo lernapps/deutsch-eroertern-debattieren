@@ -51,3 +51,39 @@
     - So weiß jede Person, was beschlossen ist.
     - So wertet die Leitung, und das Ergebnis bleibt ungenau.
     - So geht das Ergebnis verloren.
+- id: abschweifen
+  frage: Was sagt Samira als Leitung jetzt?
+  zeilen:
+    - wer: Jonas
+      text: Mehr Bänke wären gut.
+    - wer: Tom
+      text: Apropos, habt ihr gestern das Spiel gesehen?
+    - wer: Lena
+      text: Ja, das zweite Tor war irre.
+  hinweis: Das Gespräch hat das Thema verlassen.
+  saetze:
+    - "„Darüber könnt ihr später reden. Zurück zur Pause: Wo sollen die Bänke stehen?“"
+    - „Ich habe das Spiel auch gesehen, das zweite Tor war wirklich stark.“
+    - „Wer jetzt noch ein Wort über das Spiel sagt, ist für heute raus.“
+  gruende:
+    - So führt die Leitung zur Sache zurück, ohne zu kränken.
+    - So schweift die Leitung selbst mit ab.
+    - So droht die Leitung, statt zu lenken.
+- id: vielredner
+  frage: Was sagt Samira als Leitung jetzt?
+  zeilen:
+    - wer: Tom
+      text: Ich sage noch etwas.
+    - wer: Tom
+      text: Und außerdem.
+    - wer: Tom
+      text: Und was ich auch noch meine …
+  hinweis: Eine Person redet allein. Was tut die Leitung fair?
+  saetze:
+    - „Danke, Tom, dein Punkt ist notiert. Lena, wie siehst du das?“
+    - „Tom, sei endlich still, du nervst hier wirklich alle.“
+    - „Erzähl ruhig alles zu Ende, wir haben ja noch etwas Zeit.“
+  gruende:
+    - So wird Tom gehört, und andere kommen dran.
+    - So wird Tom bloßgestellt.
+    - So kommen die anderen nicht zu Wort.

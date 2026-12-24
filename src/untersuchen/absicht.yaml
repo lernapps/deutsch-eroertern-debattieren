@@ -58,8 +58,12 @@ blocks:
           - - appellieren
             - Aufforderung („Kommt!“), du oder wir
       - type: text
-        text: "**Sprachliche Mittel** sind Werkzeuge der Sprache, etwa die **rhetorische Frage** (eine Frage, auf die
-          niemand antworten soll), die **Wiederholung** oder die **Wir-Form**. Nenne immer Mittel, Zitat und Wirkung."
+        text: |-
+          **Sprachliche Mittel** sind Werkzeuge der Sprache. Eine **rhetorische Frage** erwartet keine Antwort. Eine **Wiederholung** hämmert einen Gedanken ein. Die **Wir-Form** macht die Leser zu Beteiligten. Nenne immer Mittel, Zitat und Wirkung.
+
+          **So:** „‚Wir alle‘ (Z. 2) holt die Leser ins Boot.“ **So nicht:** „Der Text benutzt tolle Mittel.“
+
+          Schon ein kleines Wort wie „immerhin“, „nur“ oder „endlich“ **wertet**. Und ein Satz, der nichts stützt und nichts belegt, ist eine **bloße Behauptung**, kein Argument.
   - type: section
     id: ueben
     title: Lesen und bestimmen
@@ -87,12 +91,25 @@ blocks:
         text: Welche Art Argument ist es?
         explanation: Frag, worauf sich der Satz stützt.
         pairs:
-          - left: „Gebrauchte Sofas kosten oft nichts.“
+          - left: „45 von 120 Kindern haben nichts zu trinken dabei.“
             right: Faktenargument
           - left: „Die Ergotherapeutin Frau Berger sagt …“
             right: Autoritätsargument
           - left: „Niemand soll am Boden sitzen müssen.“
             right: normatives Argument
+          - left: „Gebraucht ist sowieso immer besser.“
+            right: bloße Behauptung
+      - type: matching
+        id: abs-absichten
+        text: Welche Absicht hat der Ausschnitt?
+        explanation: Frag, was die Leser danach tun, denken oder wissen sollen.
+        pairs:
+          - left: „Das Hallenbad soll ab März werktags schließen. Entschieden ist noch nichts.“
+            right: informieren
+          - left: „Wer Kinder draußen haben will, braucht Schatten, denn Beton heizt sich auf.“
+            right: überzeugen
+          - left: „Bringt am Freitag eure Unterschrift mit!“
+            right: appellieren
       - type: vue-component
         id: abs-mark
         component: MarkingExercise

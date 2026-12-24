@@ -11,15 +11,15 @@ blocks:
     title: Probier zuerst
     blocks:
       - type: text
-        text: Hast du eine Gliederung, aus den Punkten ein Text. Danach kannst du hinführen, verbinden und abschließen.
+        text: Aus den Punkten deiner Gliederung wird jetzt ein Text. Danach kannst du hinführen, verbinden und abschließen.
       - type: single-choice
         id: es-start
         text: "Frage: Warum ist ein Schulgarten sinnvoll? Welche Einleitung führt am besten zur Frage hin?"
         explanation: Die Einleitung nennt einen Anlass und endet mit der Frage. Das Urteil kommt erst am Schluss.
         options:
-          - text: Ein Schulgarten ist eindeutig das Beste, was es gibt, das sage ich gleich.
+          - text: Ein Schulgarten wäre für unsere Schule ein großer Gewinn. Was spricht dafür?
             correct: false
-            info: Das Urteil steht schon da, bevor ein Argument gefallen ist.
+            info: Die Frage ist da, aber davor steht schon das Urteil.
           - text: Hinter unserer Turnhalle liegt eine Fläche brach. Was spricht für einen Garten dort?
             correct: true
             info: Sie beginnt mit einem Anlass und endet mit der Frage.
@@ -43,6 +43,18 @@ blocks:
             - "zeigt, wie das nächste Argument zum letzten steht. Vermeide: „und dann“ bei jedem Satz"
           - - Schluss
             - "zusammenfassen, antworten, Ausblick geben. Vermeide: ein neues Argument"
+      - type: example
+        title: Drei Wege in die Einleitung
+        blocks:
+          - type: text
+            text: |-
+              **Anlass:** „Unser Hof ist in der Pause überfüllt. Was spricht für einen Garten?“
+
+              **Aktuelles Ereignis:** „Letzte Woche beriet die Schulkonferenz über den Hof. Was spricht für einen Garten?“
+
+              **Begriff:** „Ein Schulgarten ist ein Beet, das Klassen selbst pflegen. Was spricht dafür?“
+
+              **Zu früh geurteilt:** „Ein Schulgarten ist großartig. Was spricht dafür?“
       - type: table
         caption: Wörter für die Überleitung
         header:
@@ -92,19 +104,20 @@ blocks:
           - Ein späterer Beginn lohnt sich also. Ein Probehalbjahr könnte es zeigen.
       - type: single-choice
         id: es-ueberleitung
-        text: "Du kommst zu deinem stärksten Argument: „viele bekommen endlich einen ruhigen Arbeitsplatz“. Welcher
-          Satzanfang passt?"
-        explanation: Vor dem stärksten Argument zeigt die Überleitung, dass jetzt das Wichtigste kommt.
+        text:
+          Dein leichtestes Argument steht schon. Jetzt folgt das mittlere, danach noch das stärkste. Welcher Satzanfang
+          passt jetzt?
+        explanation: Die Überleitung zeigt, wo du in der Steigerung stehst.
         options:
-          - text: Zum einen ist es so, dass …
-            correct: false
-            info: So beginnt man beim ersten Argument. Es folgt ja noch etwas.
-          - text: Am wichtigsten ist jedoch, dass …
+          - text: Außerdem spricht dafür, dass …
             correct: true
-            info: Das Wort „wichtigsten“ hebt das Argument heraus.
-          - text: Nebenbei bemerkt sei noch, dass …
+            info: Es kommt etwas hinzu, das Stärkste bleibt noch offen.
+          - text: Am wichtigsten ist jedoch, dass …
             correct: false
-            info: Das macht aus dem stärksten Argument eine Randnotiz.
+            info: Das hebst du für das stärkste auf.
+          - text: Dagegen lässt sich sagen, dass …
+            correct: false
+            info: Das leitet eine Gegenrede ein.
       - type: single-choice
         id: es-schluss
         text: "Ein Schluss lautet: „Ein Garten ist sinnvoll. Außerdem gibt es dort Schmetterlinge.“ Was stimmt nicht?"

@@ -18,12 +18,10 @@ blocks:
         text: "Frage: Soll die Schule später beginnen? Welcher Schluss wägt wirklich ab?"
         explanation: "Abwägen heißt: beide Gewichte nennen, entscheiden und sagen, warum eines schwerer ist."
         options:
-          - text: Es gibt Gründe dafür und Gründe dagegen, jede Person sieht das anders.
+          - text: Es gibt gute Gründe dafür und gute Gründe dagegen, das sieht jede Person anders.
             correct: false
             info: Das entscheidet nichts.
-          - text:
-              Ja, denn Ausgeschlafensein wiegt mehr als ein kürzerer Nachmittag, weil ohne Schlaf der ganze Vormittag
-              leidet.
+          - text: "Ja, denn Schlaf wiegt mehr als ein freier Nachmittag: Ohne ihn leidet jeder Vormittag."
             correct: true
             info: Zwei Gewichte werden verglichen, und das Urteil hat einen Grund.
           - text: Ja, weil man ausgeschlafen besser lernt, wie ich oben schon schrieb.
@@ -56,23 +54,49 @@ blocks:
               „Zwar wird der Nachmittag kürzer. Schwerer wiegt jedoch, dass viele morgens kaum lernen können. Deshalb sollte die Schule später beginnen, zunächst für ein Probehalbjahr.“
 
               Eingeständnis, Gewicht, Urteil, Bedingung.
+      - type: example
+        title: Fair oder verzerrt?
+        blocks:
+          - type: text
+            text: |-
+              **Fair:** „Manche wenden ein, ein späterer Beginn verkürze den Nachmittag.“
+
+              **Verzerrt:** „Manche wollen bloß nicht, dass andere ausschlafen.“
+
+              Fair ist die Gegenseite so dargestellt, dass sie selbst zustimmen würde.
   - type: section
     id: ueben
     title: Selbst üben
     blocks:
-      - type: matching
+      - type: single-choice
+        id: ab-waegen
+        text: Drei Schlüsse zur Frage „Soll es freitags keine Hausaufgaben geben?“. Welcher begründet das Gewicht?
+        explanation: Abwägen nennt, was schwerer ist, und warum.
+        options:
+          - text: Zwar geht Übung verloren. Schwerer wiegt Erholung, weil müde Köpfe wenig behalten.
+            correct: true
+            info: Gewicht mit Grund.
+          - text: Zwar geht Übung verloren. Schwerer wiegt für mich trotzdem ganz klar die Erholung.
+            correct: false
+            info: Behauptet, aber nicht begründet.
+          - text: Zwar geht Übung verloren. Schwerer wiegt die Erholung, die ich oben schon nannte.
+            correct: false
+            info: Verweist zurück, ohne zu sagen, warum.
+      - type: single-choice
         id: ab-bruecken
-        text: Was tut der Satzanfang?
-        explanation: Jede Brücke sagt der Leserin oder dem Leser, was jetzt kommt.
-        pairs:
-          - left: „Manche wenden ein, dass …“
-            right: führt die Gegenseite ein
-          - left: „Dem steht entgegen, dass …“
-            right: wechselt die Seite
-          - left: „Zwar trifft das zu, aber …“
-            right: gesteht ein und widerspricht
-          - left: „Am Ende wiegt schwerer, dass …“
-            right: entscheidet nach Gewicht
+        text: „Manche wenden ein, ein späterer Beginn verkürze den Nachmittag. ___ Wer ausgeschlafen ist, ist mit den
+          Hausaufgaben auch schneller fertig.“ Welche Brücke passt in die Lücke?
+        explanation: "Frag, was der zweite Satz mit dem ersten tut: ergänzen, folgern oder widersprechen."
+        options:
+          - text: "Dem lässt sich entgegenhalten:"
+            correct: true
+            info: Der zweite Satz widerspricht dem Einwand.
+          - text: "Außerdem kommt noch hinzu:"
+            correct: false
+            info: Das würde den Einwand verstärken.
+          - text: "Aus diesem Grund gilt auch:"
+            correct: false
+            info: Der zweite Satz folgt nicht aus dem Einwand.
       - type: ordering
         id: ab-ordnen
         text: Ordne den Hauptteil nach der Sanduhr. Du bist gegen ein Handyverbot.
@@ -165,10 +189,10 @@ blocks:
           - text: Der Schluss wägt ab und begründet das Urteil.
             source: /dialektisch/abwaegen-schreiben/#prinzip
         solution: |-
-          An vielen Schulen sitzt man den ganzen Vormittag. Deshalb wird gefragt: Soll es eine Stunde Sport mehr geben?
+          [Einleitung] An unserer Schule wird über eine zusätzliche Sportstunde gesprochen. Soll sie kommen? Ich ordne nach der Sanduhr.
 
-          Dagegen spricht vor allem, dass der Stundenplan dann noch voller wird und für Hobbys weniger Zeit bleibt. Manche treiben außerdem schon im Verein Sport.
+          [Contra] Gegen die Stunde spricht, dass der Stundenplan schon voll ist und ein Nachmittag länger würde. Manche wenden außerdem ein, wer im Verein spiele, brauche sie nicht.
 
-          Dem steht entgegen, dass nicht alle im Verein sind. Außerdem lernen Kinder im Verein, sich an Zeiten zu halten. Vor allem aber sagt eine Schulärztin, dass regelmäßige Bewegung der Gesundheit nützt und das Lernen erleichtert.
+          [Pro] Dem steht entgegen, dass längst nicht alle im Verein sind und nur der Schulsport wirklich alle erreicht. Vor allem aber hält regelmäßige Bewegung gesund.
 
-          Zwar wird der Plan voller. Schwerer wiegt jedoch die Gesundheit. Deshalb sollte die Stunde kommen, am besten am Vormittag.
+          [Schluss] Zwar wird ein Nachmittag länger. Schwerer wiegt jedoch die Gesundheit, weil Bewegungsmangel jeden Schultag und viele Jahre nachwirkt. Die Stunde sollte kommen, wenn sie nicht am späten Nachmittag liegt.

@@ -90,8 +90,8 @@
   musterReissverschluss: Reißverschluss
   dafuer: dafür
   dagegen: dagegen
-  falschMusterSeite: "{muster}: An Stelle {stelle} steht ein Argument der falschen Seite („{text}“). Schau dir das
-    Muster noch einmal an."
+  falschMusterSeite: "{muster}: An Stelle {stelle} steht ein Argument der falschen Seite („{text}“). Sanduhr: erst
+    alle Argumente der Gegenseite, dann deine. Reißverschluss: immer abwechselnd, die Gegenseite beginnt."
   falschMusterGewicht: "{muster}: An Stelle {stelle} stimmt die Stärke nicht („{text}“). Frag: Wie viele betrifft
     es, wie ernst ist die Folge, ist es belegt?"
   unbeantwortetZerlegen: Wähle für jeden Teil einen Typ.

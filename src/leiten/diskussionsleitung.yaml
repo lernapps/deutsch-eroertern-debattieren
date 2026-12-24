@@ -44,7 +44,8 @@ blocks:
           - - Wort erteilen
             - „Erst Lena, dann Tom.“
           - - Impuls geben
-            - „Wer sieht einen Nachteil?“
+            - "„Wer sieht einen Nachteil, und welchen?“ · zuspitzen: „Also Ruhe oder Sport?“ · zurückführen: „Zurück zur
+              Pause.“"
           - - Zusammenfassen
             - „Zwei dafür, offen ist das Geld.“
           - - Abschließen
@@ -53,7 +54,9 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: Fasse beide Seiten so zusammen, dass jede Person sich wiederfindet. Deine Meinung bleibt draußen.
+            text:
+              "Fasse beide Seiten so zusammen, dass jede Person sich wiederfindet. Deine Meinung bleibt draußen. Eine
+              **offene Frage** lässt sich nicht nur mit Ja oder Nein beantworten: „Was spricht dagegen?“"
   - type: section
     id: ueben
     title: Üben
@@ -119,18 +122,21 @@ blocks:
         text: Ordne den Ablauf einer geleiteten Diskussion.
         explanation: Erst öffnen, am Ende das Ergebnis sichern.
         items:
-          - Thema und Zeit nennen.
-          - Der ersten Person das Wort geben.
+          - Thema, Regeln und Zeit nennen.
+          - Der ersten Person auf der Liste das Wort geben.
           - Mit einer offenen Frage bei dem Gesagten nachhaken.
-          - Das Ergebnis festhalten und schließen.
+          - Den Zwischenstand beider Seiten nennen und eine Sicht erfragen, die noch fehlt.
+          - Das Ergebnis festhalten und die Runde schließen.
   - type: section
     id: schreiben
     title: Deine Leitung
     blocks:
       - type: open-task
         id: dl-offen
-        task: "Schreib auf, was du als Leitung sagst: eine Eröffnung, einen Impuls und eine Zusammenfassung zur Frage
-          „Soll die Schulkiosk-Zeit länger werden?“"
+        task: "Frage: „Soll der Schulkiosk länger öffnen?“ Gesagt wurde bisher: Mira: „Die Schlange ist viel zu lang.“
+          Paul: „Dann kommt man zu spät in den Unterricht.“ Nia: „Wer soll dann verkaufen?“ Mira: „Vielleicht helfen
+          Eltern.“ Schreib als Leitung eine Eröffnung, einen Impuls, der daran anknüpft, und eine Zusammenfassung dieser
+          vier Beiträge."
         points:
           - text: Die Eröffnung nennt Thema und Zeit.
             source: /leiten/diskussionsleitung/#prinzip
@@ -139,8 +145,8 @@ blocks:
           - text: Die Zusammenfassung nennt beide Seiten ohne eigene Meinung.
             source: /leiten/diskussionsleitung/#prinzip
         solution: |-
-          Eröffnung: „Willkommen. Wir sprechen 15 Minuten darüber, ob der Kiosk länger öffnen soll.“
+          Eröffnung: „Willkommen. Wir sprechen 15 Minuten darüber, ob der Kiosk länger öffnen soll. Bitte lasst euch ausreden.“
 
-          Impuls: „Was würde sich für euch ändern, wenn er länger offen wäre?“
+          Impuls: „Mira schlägt Eltern als Hilfe vor. Was müsste geklärt sein, damit das geht?“
 
-          Zusammenfassung: „Einige wollen kürzere Schlangen, andere sorgen sich um den Unterrichtsbeginn.“
+          Zusammenfassung: „Mira findet die Schlange zu lang und denkt an Hilfe durch Eltern. Paul fürchtet Verspätungen, und Nia fragt, wer verkauft. Offen ist also beides: Personal und Zeit.“

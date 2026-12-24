@@ -1,67 +1,67 @@
 # Szenen der Gesprächsleitung (finden).
 - id: hof
-  frage: Samira leitet das Gespräch. In welcher Blase gelingt das? Tippe die Blase an und wähle, was Samira dort
-    tut.
+  frage: Samira leitet das Gespräch. In welcher Blase erfüllt Samira eine Aufgabe der Leitung richtig? Tippe sie
+    an und wähle die Aufgabe.
   zeilen:
     - wer: Samira
-      text: Also ich will auf jeden Fall Bänke.
-    - wer: Samira
-      text: Willkommen. Heute geht es 20 Minuten lang um eine ruhige Pause.
+      text: Willkommen. Wir reden 20 Minuten über eine ruhige Pause.
     - wer: Aylin
-      text: Ich finde, der Hof braucht Bänke.
+      text: Der Hof braucht Bänke.
+    - wer: Samira
+      text: Genau, Bänke will ich selbst schon lange.
     - wer: Tom
       text: Und eine Ecke zum Kicken.
-  zeile: 2
+  zeile: 1
   regel: eroeffnen
   hinweis: Such die Blase, die Thema und Zeit nennt, ohne selbst Partei zu sein.
 - id: bus
-  frage: Samira leitet das Gespräch. In welcher Blase gelingt das? Tippe die Blase an und wähle, was Samira dort
-    tut.
+  frage: Samira leitet das Gespräch. In welcher Blase erfüllt Samira eine Aufgabe der Leitung richtig? Tippe sie
+    an und wähle die Aufgabe.
   zeilen:
     - wer: Jonas
-      text: Der Bus kommt nie.
+      text: Der Bus kommt oft zu spät.
     - wer: Samira
-      text: Ist mir egal, fangt einfach an.
+      text: Ihr wisst ja, worum es geht, legt los.
     - wer: Samira
-      text: Ich begrüße euch. Thema ist der Schulweg, jede Meinung zählt.
+      text: "Noch einmal von vorn: Ich begrüße euch, es geht 15 Minuten um den Schulweg."
     - wer: Lena
-      text: Fahrräder wären eine Lösung.
+      text: Mit dem Rad wäre man unabhängig.
   zeile: 3
   regel: eroeffnen
   hinweis: Such die Blase, mit der das Gespräch gut beginnt.
 - id: wort
-  frage: Samira leitet das Gespräch. In welcher Blase gelingt das? Tippe die Blase an und wähle, was Samira dort
-    tut.
+  frage: Samira leitet das Gespräch. In welcher Blase erfüllt Samira eine Aufgabe der Leitung richtig? Tippe sie
+    an und wähle die Aufgabe.
   zeilen:
     - wer: Aylin
-      text: Ich will auch etwas sagen!
+      text: Ich will etwas zu den Bänken sagen.
     - wer: Samira
-      text: Jetzt redet ihr alle durcheinander, mir egal.
+      text: Sag ruhig wieder du, Aylin, du redest immer so gut.
     - wer: Tom
-      text: Ich war zuerst.
+      text: Ich hatte mich vorher gemeldet.
     - wer: Samira
-      text: Erst Aylin, dann Tom, danach Jonas.
+      text: "Stimmt: erst Tom, dann Aylin."
   zeile: 4
   regel: wort
   hinweis: Wer regelt fair, wer als Nächstes spricht?
 - id: wort2
-  frage: Samira leitet das Gespräch. In welcher Blase gelingt das? Tippe die Blase an und wähle, was Samira dort
-    tut.
+  frage: Samira leitet das Gespräch. In welcher Blase erfüllt Samira eine Aufgabe der Leitung richtig? Tippe sie
+    an und wähle die Aufgabe.
   zeilen:
     - wer: Samira
-      text: Lena, du hattest dich gemeldet, du bist dran.
+      text: Lena, du hast dich gemeldet, du bist dran.
     - wer: Lena
       text: Ich will mehr Grün.
     - wer: Jonas
       text: Und ich Schatten.
     - wer: Samira
-      text: Tom redet jetzt nicht, ich mag die Idee nicht.
+      text: Jonas, rede ruhig weiter, deine Idee gefällt mir.
   zeile: 1
   regel: wort
   hinweis: Such die Blase, die jemandem das Wort gibt, nicht nimmt.
 - id: impuls
-  frage: Samira leitet das Gespräch. In welcher Blase gelingt das? Tippe die Blase an und wähle, was Samira dort
-    tut.
+  frage: Samira leitet das Gespräch. In welcher Blase erfüllt Samira eine Aufgabe der Leitung richtig? Tippe sie
+    an und wähle die Aufgabe.
   zeilen:
     - wer: Lena
       text: Bänke sind gut.
@@ -70,18 +70,18 @@
     - wer: Tom
       text: Vielleicht zwei Höhen.
     - wer: Samira
-      text: Nein, Bänke sind sowieso doof.
+      text: Ihr seid doch alle für zwei Höhen, oder?
   zeile: 2
   regel: impuls
   hinweis: Such die Blase, die mit einer offenen Frage weiterbringt.
 - id: impuls2
-  frage: Samira leitet das Gespräch. In welcher Blase gelingt das? Tippe die Blase an und wähle, was Samira dort
-    tut.
+  frage: Samira leitet das Gespräch. In welcher Blase erfüllt Samira eine Aufgabe der Leitung richtig? Tippe sie
+    an und wähle die Aufgabe.
   zeilen:
     - wer: Jonas
       text: Ja, Bänke.
     - wer: Samira
-      text: Gut, dann sind wir ja alle einer Meinung und fertig.
+      text: Schön, dann sind wir uns ja alle einig.
     - wer: Tom
       text: Sehe ich auch so.
     - wer: Samira
@@ -90,8 +90,8 @@
   regel: impuls
   hinweis: Alle stimmen zu. Wo bringt die Leitung eine neue Sicht hinein?
 - id: summe
-  frage: Samira leitet das Gespräch. In welcher Blase gelingt das? Tippe die Blase an und wähle, was Samira dort
-    tut.
+  frage: Samira leitet das Gespräch. In welcher Blase erfüllt Samira eine Aufgabe der Leitung richtig? Tippe sie
+    an und wähle die Aufgabe.
   zeilen:
     - wer: Tom
       text: Bänke wären gut, aber wer bezahlt sie?
@@ -100,22 +100,22 @@
     - wer: Samira
       text: "Bisher: Tom will Bänke, Aylin schlägt den Basar vor, offen ist, ob das Geld reicht."
     - wer: Samira
-      text: Toms Idee ist die beste, das halten wir fest.
+      text: Also ist Toms Idee damit beschlossen.
   zeile: 3
   regel: zusammen
   hinweis: Wo fasst die Leitung zusammen, was klar ist und was offen ist?
 - id: summe2
-  frage: Samira leitet das Gespräch. In welcher Blase gelingt das? Tippe die Blase an und wähle, was Samira dort
-    tut.
+  frage: Samira leitet das Gespräch. In welcher Blase erfüllt Samira eine Aufgabe der Leitung richtig? Tippe sie
+    an und wähle die Aufgabe.
   zeilen:
     - wer: Aylin
       text: Ich will den Basar, aber was kostet er?
     - wer: Samira
-      text: Und ich finde den Basar überflüssig.
+      text: Also wollen alle den Basar.
     - wer: Tom
-      text: Ich will ihn auch.
+      text: Ich will ihn, Lena eher nicht.
     - wer: Samira
-      text: Aylin und Tom wollen den Basar, offen sind die Kosten.
+      text: Aylin und Tom wollen den Basar, Lena zweifelt, und die Kosten sind offen.
   zeile: 4
   regel: zusammen
   hinweis: Such die Blase, die beide Seiten ohne eigene Meinung wiedergibt.

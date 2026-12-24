@@ -53,6 +53,18 @@ blocks:
         source: eigene Zeichnung
         licence: CC-BY-4.0
         author: Für diese App gezeichnet
+      - type: example
+        title: So sieht es mit Argumenten aus
+        blocks:
+          - type: text
+            text: |-
+              Frage: Sollen Hunde mit ins Büro? Du bist dafür.
+
+              **Sanduhr:** dagegen: Allergien (stark), dagegen: Haare (leicht), dafür: nette Stimmung (leicht), dafür: weniger Stress (stark).
+
+              **Reißverschluss:** dagegen: Haare, dafür: nette Stimmung, dagegen: Allergien, dafür: weniger Stress.
+
+              **Falsch:** dafür: weniger Stress, dagegen: Haare … Das stärkste eigene Argument ist verschenkt, weil danach noch die Gegenseite kommt.
       - type: note
         title: Merke
         blocks:

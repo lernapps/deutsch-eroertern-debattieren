@@ -102,21 +102,21 @@ blocks:
           - text: Das Mittel ist weder genannt noch mit Zitat belegt.
             correct: true
             info: Ohne Zitat kann niemand prüfen.
-          - text: Drei Sätze sind für eine Analyse schon zu lang.
+          - text: „Er benutzt Mittel“ ist zu kurz und braucht bloß mehr Wörter.
             correct: false
-            info: Die Länge ist nicht das Problem.
+            info: Mehr Wörter belegen noch nichts.
       - type: vue-component
-        id: an-fahrplan
-        component: Schreibfahrplan
+        component: SchreibfahrplanAnzeige
         props:
-          schreibformen:
-            data: schreibformen-analyse
-          anzahl: 5
+          auftrag:
+            anlass: In der Schülerzeitung steht ein Aufruf zum Sofa.
+            adressat: deine Lehrkraft und die Klasse
+            schreibform: Sachtextanalyse
           texte:
-            aufgabe: An welche Station gehört jede Karte?
             anlass: Anlass
             adressat: Adressat
             schreibform: Schreibform
+            duBistHier: Du bist hier
             stationen:
               - nr: 1
                 name: Ziel und Adressat
@@ -130,30 +130,34 @@ blocks:
               - nr: 4
                 name: Überarbeiten
                 frage: Erfüllt mein Text jede Frage der Checkliste?
-            vorrat: Schritte
-            station: "Station {nr}, {name}, Karten: {n}"
-            leer: Noch keine Karte
-            gelegt: liegt an Station {nr}
-            zurueck: Zurücklegen
-            unbeantwortet: Lege jede Karte an eine Station.
-            falsch: "„{karte}“ gehört nicht an Station {gewaehltNr} ({gewaehltName}). Dort fragst du: {gewaehltFrage}"
-        examples:
-          accepted:
-            - seed: 1
-              answer:
-                lesen: 2
-                gliedern: 2
-                was: 1
-                eigene: 4
-                praesens: 3
-          rejected:
-            - seed: 1
-              answer:
-                lesen: 1
-                gliedern: 2
-                was: 1
-                eigene: 4
-                praesens: 3
+          station: 2
+          planHinweis: Plane zuerst, dann schreib.
+          checkliste:
+            - Nennt die Einleitung Autorin oder Autor, Titel, Textsorte, Quelle und Thema?
+            - Ist die Inhaltswiedergabe knapp und im Präsens?
+            - Sind These, Argumente und Absicht benannt?
+            - Ist jedes sprachliche Mittel mit Zitat und Wirkung belegt?
+            - Zieht der Schluss ein Fazit?
+        nojs: "Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeiten. Prüffragen: Nennt die Einleitung
+          Autorin oder Autor, Titel, Textsorte, Quelle und Thema? Ist die Inhaltswiedergabe knapp und im Präsens? Sind
+          These, Argumente und Absicht benannt? Ist jedes sprachliche Mittel mit Zitat und Wirkung belegt? Zieht der
+          Schluss ein Fazit?"
+      - type: single-choice
+        id: an-revision
+        text:
+          "Ein Entwurf: „Die Autorin findet Rollos gut. Ich finde das auch, denn im Sommer schwitzt man.“ Wie überarbeitest
+          du ihn?"
+        explanation: Die Analyse zeigt, wie der Text argumentiert.
+        options:
+          - text: Ich nenne These und Begründung der Autorin mit Zeile und streiche meine Meinung.
+            correct: true
+            info: So wird aus Zustimmung eine Untersuchung.
+          - text: Ich ergänze noch zwei eigene Gründe, warum Rollos im Sommer nützen.
+            correct: false
+            info: Dann streitest du mit, statt zu untersuchen.
+          - text: Ich ersetze „findet gut“ durch „liebt“, damit die Haltung deutlicher wird.
+            correct: false
+            info: Das verfälscht den Text.
   - type: section
     id: schreiben
     title: Deine Analyse
@@ -162,27 +166,26 @@ blocks:
         id: an-lesen
         component: TextReader
         props:
-          id: sofa-analyse
-          name: Neues Sofa für die Pausenhalle, Schülerzeitung
+          id: hitze
+          name: Hitzefrei ist keine Lösung, Kommentar von Jana Wolff
           categories:
             - id: mittel
               name: Sprachliches Mittel
             - id: arg
               name: Argument
           text:
-            file: sofa
+            file: hitze
           credit:
-            file: sofa
+            file: hitze
             as: credit
         nojs:
-          file: sofa
+          file: hitze
       - type: open-task
         id: an-offen
-        task: Schreib eine Sachtextanalyse zum Sofa-Aufruf aus der Schülerzeitung und überarbeite sie beim Vergleichen
-          mit den Prüfpunkten.
+        task: Lies den Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff. Schreib dazu eine Sachtextanalyse und
+          überarbeite sie beim Vergleichen mit den Prüfpunkten.
         points:
-          - text: "Die Einleitung nennt Titel, Textsorte, Quelle, Thema und wer schreibt (hier: die Schülerzeitung, ein
-              Name fehlt)."
+          - text: Die Einleitung nennt Autorin, Titel, Textsorte, Quelle und Thema.
             source: /untersuchen/analyse-schreiben/#prinzip
           - text: Der Inhalt ist knapp und steht im Präsens.
             source: /untersuchen/analyse-schreiben/#prinzip
@@ -191,10 +194,12 @@ blocks:
           - text: Jedes Mittel hat Zitat, Zeile und Wirkung, der Schluss zieht ein Fazit.
             source: /untersuchen/analyse-schreiben/#prinzip
         solution: |-
-          Der Aufruf „Neues Sofa für die Pausenhalle?“ aus der Schülerzeitung (ein Name ist nicht genannt) wirbt dafür, ein Sofa anzuschaffen.
+          Im Kommentar „Hitzefrei ist keine Lösung“, den Jana Wolff aus Klasse 10 für diese App als erfundene Figur schreibt, geht es um heiße Klassenräume.
 
-          Zuerst beklagt er die harten Bänke, dann begründet er die Forderung und ruft zur Sitzung auf. Die These ist, dass die Halle ein Sofa braucht. Sie wird mit dem Aufenthalt vieler Stunden, mit der Ergotherapeutin als Fachperson und damit gestützt, dass gebrauchte Sofas oft geschenkt werden.
+          Die Verfasserin schildert zuerst einen Tag mit 31 Grad, lehnt Hitzefrei ab und fordert kühle Räume. Danach begründet sie dies, antwortet auf den Einwand der Kosten und ruft die Stadt zum Handeln auf.
 
-          Die rhetorische Frage „Habt ihr auch genug von harten Bänken?“ (Z. 1) holt die Leser ab. „Niemand … niemand!“ (Z. 3) verstärkt die Forderung. Die Aufforderung „Kommt“ (Z. 8) drängt zum Handeln.
+          Ihre These lautet, die Schule brauche Räume, die kühl bleiben (Z. 6). Sie begründet sie damit, dass Hitzefrei Unterricht koste (Z. 7 f.) und zu Hause oft dieselbe Hitze herrsche (Z. 9 f.). Als Beleg dient eine Messung der Klasse 9 (Z. 11–13), also ein Faktenargument. Den Einwand, Rollos seien teuer (Z. 15), entkräftet sie mit dem Förderverein und der langen Haltbarkeit (Z. 16 f.).
 
-          Der Text will zum Abstimmen bewegen. Er nennt Gründe, lässt aber Einwände wie die Kosten beiseite.
+          Die rhetorische Frage „Wer soll so eine Arbeit schreiben?“ (Z. 3) lässt die Leser mitfühlen. Die Gegenüberstellung „zwischen Dösen und Denken“ (Z. 14) macht die vier Grad anschaulich.
+
+          Der Text will überzeugen und appelliert am Ende an die Stadt. Er wirkt glaubhaft, weil er zählt und einen Einwand ernst nimmt.

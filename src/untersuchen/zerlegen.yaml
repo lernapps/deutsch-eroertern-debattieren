@@ -152,15 +152,15 @@ blocks:
         text: „Gestern saß Kim mit Kopfhörern auf der Treppe.“ Warum ist das kein Beleg?
         explanation: Ein Beispiel erzählt einen Fall. Ein Beleg nennt, woher man etwas weiß, etwa eine Zählung.
         options:
-          - text: Er steht nicht am Anfang des Textes, sondern weiter unten.
+          - text: Weil Kim keine Fachperson ist und ihre Meinung darum nicht zählt.
             correct: false
-            info: Die Stelle im Text sagt nichts über den Typ.
+            info: Es geht nicht um eine Meinung, sondern um einen einzelnen Fall.
           - text: Er erzählt nur einen einzelnen Fall, ohne Zählung oder Fachperson.
             correct: true
             info: Das ist ein Beispiel.
-          - text: Er ist zu kurz, um als Beleg zu gelten.
+          - text: Weil vor dem Satz kein Wort wie „laut“ steht, das ihn ankündigt.
             correct: false
-            info: Die Länge spielt keine Rolle.
+            info: Ein Signalwort allein macht noch keinen Beleg.
   - type: section
     id: schreiben
     title: Kurz erklärt

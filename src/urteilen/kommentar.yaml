@@ -40,9 +40,9 @@ blocks:
           - text: Wer das Bad unter der Woche schließt, spart an der falschen Stelle.
             correct: false
             info: „an der falschen Stelle“ ist eine Wertung.
-          - text: Entschieden ist noch nichts.
+          - text: Das Hallenbad soll ab März von Montag bis Freitag geschlossen bleiben.
             correct: true
-            info: Er stellt nur fest, wie es steht.
+            info: Er stellt nur fest, was geplant ist.
           - text: Der Stadtrat sollte Nein sagen, bevor das Wasser abgelassen ist.
             correct: false
             info: „sollte“ zeigt eine Meinung.
@@ -58,7 +58,7 @@ blocks:
         rowHeaders: true
         rows:
           - - Anlass
-            - "in einem Satz: Worum geht es? · Das Bad soll werktags schließen."
+            - "in einem Satz: Worum geht es? · „an fünf Tagen dunkel“"
           - - Position
             - was hältst du davon? · „spart an der falschen Stelle“
           - - Argumente
@@ -69,8 +69,9 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: Meldung und Meinung trennst du. In der Meldung steht kein „leider“. Ein Gegenargument nennst du kurz
-              und entkräftest es.
+            text: "Meldung und Meinung trennst du. In der Meldung steht kein „leider“. Ein Gegenargument nennst du kurz
+              und entkräftest es. Zugespitzt ist ein Schluss, wenn er kurz ist und ein Bild oder einen Gegensatz nutzt.
+              Flach wäre: „Deshalb bin ich dagegen.“"
   - type: section
     id: ueben
     title: Üben
@@ -101,8 +102,8 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                - from: 46
-                  to: 57
+                - from: 56
+                  to: 67
           rejected:
             - seed: 1
               answer:
@@ -138,7 +139,7 @@ blocks:
         text: Welcher Schluss passt zum Kommentar?
         explanation: Ein Schluss spitzt zu und bringt nichts Neues.
         options:
-          - text: Außerdem kostet ein neues Dach fürs Bad noch viel Geld.
+          - text: Ein neues Dach fürs Bad würde die Stadt noch viel mehr Geld kosten.
             correct: false
             info: Das ist ein neues Argument.
           - text: Wer jetzt schließt, spart am Ende an der Sicherheit.
@@ -148,17 +149,17 @@ blocks:
             correct: false
             info: Er bezieht keine Position.
       - type: vue-component
-        id: ko-fahrplan
-        component: Schreibfahrplan
+        component: SchreibfahrplanAnzeige
         props:
-          schreibformen:
-            data: schreibformen-kommentar
-          anzahl: 5
+          auftrag:
+            anlass: Der Stadtrat berät, ob das Hallenbad nur noch am Wochenende öffnet.
+            adressat: Leserinnen und Leser der Stadtzeitung
+            schreibform: Kommentar
           texte:
-            aufgabe: An welche Station gehört jede Karte?
             anlass: Anlass
             adressat: Adressat
             schreibform: Schreibform
+            duBistHier: Du bist hier
             stationen:
               - nr: 1
                 name: Ziel und Adressat
@@ -172,30 +173,32 @@ blocks:
               - nr: 4
                 name: Überarbeiten
                 frage: Erfüllt mein Text jede Frage der Checkliste?
-            vorrat: Schritte
-            station: "Station {nr}, {name}, Karten: {n}"
-            leer: Noch keine Karte
-            gelegt: liegt an Station {nr}
-            zurueck: Zurücklegen
-            unbeantwortet: Lege jede Karte an eine Station.
-            falsch: "„{karte}“ gehört nicht an Station {gewaehltNr} ({gewaehltName}). Dort fragst du: {gewaehltFrage}"
-        examples:
-          accepted:
-            - seed: 1
-              answer:
-                position: 1
-                ordnen: 2
-                leser: 1
-                neu: 4
-                spitze: 3
-          rejected:
-            - seed: 1
-              answer:
-                position: 3
-                ordnen: 2
-                leser: 1
-                neu: 4
-                spitze: 3
+          station: 2
+          planHinweis: Plane zuerst, dann schreib.
+          checkliste:
+            - Ist der Anlass in einem Satz klar?
+            - Steht deine Position deutlich da?
+            - Sind die Argumente gesteigert, das stärkste am Ende?
+            - Ist ein Gegenargument entkräftet?
+            - Sitzt der Schluss zugespitzt, ohne neues Argument?
+        nojs: "Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeiten. Prüffragen: Ist der Anlass in einem
+          Satz klar? Steht deine Position deutlich da? Sind die Argumente gesteigert, das stärkste am Ende? Ist ein
+          Gegenargument entkräftet? Sitzt der Schluss zugespitzt, ohne neues Argument?"
+      - type: single-choice
+        id: ko-revision
+        text: "Ein Schluss lautet: „Außerdem ist das Bad auch für ältere Menschen wichtig, weil ihre Gelenke geschont
+          werden.“ Was tust du?"
+        explanation: Der Schluss spitzt zu, neue Argumente gehören davor.
+        options:
+          - text: Ich ziehe das Argument in den Hauptteil und schreibe einen neuen Schlusssatz.
+            correct: true
+            info: So bleibt das Argument erhalten und der Schluss frei.
+          - text: Ich lasse es am Schluss, weil ein Kommentar stark enden soll.
+            correct: false
+            info: Ein neues Argument spitzt nichts zu.
+          - text: Ich streiche den Kommentar bis auf diesen Satz, weil er der beste ist.
+            correct: false
+            info: Ohne Anlass und Position ist es kein Kommentar.
   - type: section
     id: schreiben
     title: Dein Kommentar
@@ -215,8 +218,10 @@ blocks:
         solution: |-
           Freitags soll das Zentrum autofrei werden. Das ist ein Schritt, den die Stadt wagen sollte.
 
-          Weniger Lärm macht den Marktplatz zum Treffpunkt. Wichtiger noch: Kinder kommen sicher über die Straße.
+          Wer am Freitag über den Marktplatz geht, hört heute vor allem Motoren. Ohne Autos wird der Platz zum Treffpunkt, weil man sich dort wieder unterhalten kann.
 
-          Die Geschäfte fürchten um Kundschaft. Doch wer zu Fuß bummelt, bleibt länger, und am Rand gibt es Parkplätze.
+          Außerdem hätten die Cafés Platz für Tische im Freien, und davon lebt ein Zentrum. Wichtiger noch: Kinder kommen sicher über die Straße, weil niemand mehr zwischen parkenden Wagen hervortreten muss.
+
+          Die Geschäfte fürchten um Kundschaft, und diese Sorge ist ernst. Doch wer zu Fuß bummelt, bleibt länger, und am Rand der Innenstadt gibt es Parkplätze. Ein Probejahr würde zeigen, wer recht hat.
 
           Am Ende zählt, wem die Stadt gehört: den Autos oder den Menschen.

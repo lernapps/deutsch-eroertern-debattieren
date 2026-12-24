@@ -3,13 +3,13 @@
   frage: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel.
   zeilen:
     - wer: Leitung
-      text: Erin, du hast eine Minute.
-    - wer: Erin
-      text: Wir sagen Ja, weil Pausen erholen.
-    - wer: Erin
-      text: Und noch ein Punkt, und noch einer, die Uhr ist egal.
+      text: Erin, deine Zeit ist um.
     - wer: Ben
-      text: Wir sagen Nein.
+      text: Dann bin ich dran.
+    - wer: Erin
+      text: "Nur ganz kurz noch: Unser dritter Punkt ist das Essen."
+    - wer: Noah
+      text: Gern danach.
   zeile: 3
   regel: zeit
   hinweis: Wer redet länger, als er darf?
@@ -19,11 +19,12 @@
     - wer: Leitung
       text: "Die Schlussrede: eine Minute."
     - wer: Ben
-      text: Wir bleiben bei Nein, und ich rede einfach weiter, auch wenn meine Zeit um ist.
+      text: Erstens der Bus, zweitens das Training, drittens das Essen, und da fällt mir noch eine lange Geschichte
+        ein …
+    - wer: Leitung
+      text: Das waren jetzt drei Minuten.
     - wer: Erin
       text: Wir sagen Ja.
-    - wer: Noah
-      text: "Zum Schluss: Ja."
   zeile: 2
   regel: zeit
   hinweis: Jemand achtet nicht auf die Glocke.
@@ -31,13 +32,13 @@
   frage: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel.
   zeilen:
     - wer: Leitung
-      text: Zuerst spricht Erin.
+      text: Erin beginnt.
     - wer: Erin
-      text: Ja, denn Pausen helfen.
+      text: Ja, denn Pausen helfen beim Lernen.
     - wer: Ben
-      text: Stopp, das ist falsch, lass mich sofort reden!
+      text: Aber die Busse, das geht so nicht!
     - wer: Leitung
-      text: Danach kommt Ben.
+      text: Ben, du kommst nach Erin.
   zeile: 3
   regel: reihe
   hinweis: Wer fällt ins Wort?
@@ -45,13 +46,13 @@
   frage: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel.
   zeilen:
     - wer: Noah
-      text: Ich bin noch nicht dran, aber ich fange schon an.
+      text: "Ich fange einfach mal an: Ja, weil Ruhe nützt."
     - wer: Leitung
-      text: Noah, warte bitte.
+      text: Ich habe noch niemandem das Wort gegeben.
     - wer: Erin
-      text: Ja, weil Ruhe nützt.
+      text: Ich warte.
     - wer: Ben
-      text: Nein, weil es Zeit kostet.
+      text: Ich auch.
   zeile: 1
   regel: reihe
   hinweis: Wer spricht, bevor das Wort erteilt ist?
@@ -59,13 +60,13 @@
   frage: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel.
   zeilen:
     - wer: Leitung
-      text: Noah spricht für die Ja-Seite.
-    - wer: Ben
-      text: Gleich ist die Zeit um.
+      text: Noah, du vertrittst Ja.
     - wer: Erin
-      text: Wir sagen Ja.
+      text: Wir sagen Ja, weil die Pause erholt.
+    - wer: Ben
+      text: Nein, weil der Bus fährt.
     - wer: Noah
-      text: Eigentlich finde ich die Nein-Seite besser und argumentiere jetzt für sie.
+      text: Ben hat recht, ich sage darum jetzt auch Nein.
   zeile: 4
   regel: seite
   hinweis: Wer wechselt die zugeloste Seite?
@@ -75,7 +76,7 @@
     - wer: Leitung
       text: Ben, du vertrittst Nein.
     - wer: Ben
-      text: Ja, ich bin doch auch dafür, die Pause länger zu machen.
+      text: Ehrlich gesagt ist länger doch besser, stimmt ruhig mit Ja.
     - wer: Erin
       text: Danke.
     - wer: Noah
@@ -87,11 +88,11 @@
   frage: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel.
   zeilen:
     - wer: Leitung
-      text: Bitte bleibt sachlich.
+      text: Freie Aussprache.
     - wer: Erin
       text: Ja, weil man dann isst.
     - wer: Ben
-      text: Du hast doch nie Ahnung von irgendwas.
+      text: Du hast vom Essen doch keine Ahnung.
     - wer: Noah
       text: Nein, weil der Bus fährt.
   zeile: 3
@@ -103,7 +104,7 @@
     - wer: Ben
       text: Nein, weil es spät wird.
     - wer: Erin
-      text: Das sagst du nur, weil du langsam bist.
+      text: Das sagst du nur, weil du selbst immer trödelst.
     - wer: Leitung
       text: Bitte zum Argument.
     - wer: Noah

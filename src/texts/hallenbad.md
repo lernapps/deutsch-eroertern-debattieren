@@ -13,6 +13,7 @@ Entschieden ist noch nichts.
 
 Schwimmen lernt man nicht nur am Sonntag
 
+Nun soll das Bad also an fünf Tagen dunkel bleiben.
 Wer das Bad unter der Woche schließt, spart an der falschen Stelle.
 Denn die Schulen schwimmen dienstags und donnerstags,
 und der Verein trainiert am Nachmittag.
