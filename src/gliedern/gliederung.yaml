@@ -1,0 +1,177 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Eine Gliederung bauen
+description: "Eine Erörterung mit einer numerischen Gliederung planen."
+competencies: [gliederung-erstellen]
+scope: |
+  Eine numerische Gliederung für eine lineare Erörterung: 1 Einleitung, 2 Hauptteil mit den Argumenten als 2.1, 2.2, 2.3
+  in steigender Stärke, 3 Schluss. Ein Punkt wird nur geteilt, wenn es mindestens zwei Unterpunkte gibt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier zuerst
+    blocks:
+      - type: text
+        text: |
+          Du kannst Argumente schon nach Stärke ordnen. Für einen langen Text brauchst du mehr: einen Plan mit Nummern.
+          Nach dieser Seite kannst du eine Erörterung so gliedern. Eine **Erörterung** ist ein Text, der eine
+          Streitfrage mit Argumenten beantwortet.
+      - type: single-choice
+        id: gl-start
+        text: Du schreibst für ein Schulgartenprojekt. Welches Argument stellst du ans Ende, damit es am längsten wirkt?
+        explanation: Am Ende steht das stärkste Argument. Schwer wiegt, was viele betrifft, ernste Folgen hat und belegt ist.
+        options:
+          - text: Laut der Hausmeisterin schützen Beete das Fundament vor Wasser.
+            correct: true
+            info: Es geht um Schäden am Gebäude, und eine Fachperson belegt es.
+          - text: Mit Beeten und Blumen sähe der ganze Hof viel freundlicher aus.
+            correct: false
+            info: Das ist eine Frage des Geschmacks. Die Folge wiegt leicht.
+          - text: Manche finden Gartenarbeit entspannend und würden gern mitmachen.
+            correct: false
+            info: Das betrifft nur manche und ist nicht belegt.
+  - type: section
+    id: prinzip
+    title: So sieht eine Gliederung aus
+    blocks:
+      - type: text
+        text: |
+          Eine **numerische Gliederung** ist ein Plan, der jedem Teil eine Nummer gibt. Bei der linearen Erörterung
+          sprechen alle Argumente für dieselbe Seite. Deshalb genügt eine Waagschale: Du steigerst von leicht nach
+          schwer.
+      - type: figure
+        image: images/gliederung.svg
+        alt: "Gliederung: 1 Einleitung. 2 Hauptteil mit 2.1 leichtem, 2.2 mittlerem und 2.3 schwerem Argument, die Balken werden länger. 3 Schluss."
+        caption: Die Unterpunkte von Punkt 2 werden nach unten hin schwerer.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: note
+        title: Drei Regeln
+        blocks:
+          - type: text
+            text: |
+              - 1 ist die Einleitung, 2 der Hauptteil, 3 der Schluss.
+              - Die Argumente stehen als 2.1, 2.2, 2.3 im Hauptteil, das stärkste zuletzt.
+              - Ein Punkt wird nur geteilt, wenn er **mindestens zwei** Unterpunkte hat. 2.1 allein geht nicht.
+      - type: single-choice
+        id: gl-regel
+        text: Nur eine dieser Gliederungen hält alle Regeln ein. Welche?
+        explanation: Ein Unterpunkt braucht einen zweiten, und das stärkste Argument steht am Ende des Hauptteils.
+        options:
+          - text: "1, 2, 2.1 (leicht), 2.2 (schwer), 3"
+            correct: true
+            info: Einleitung, Hauptteil mit zwei steigenden Unterpunkten, Schluss.
+          - text: "1, 2, 2.1 (schwer), 2.2 (leicht), 3"
+            correct: false
+            info: Das stärkste Argument steht zuerst. Der Schluss des Hauptteils wird schwach.
+          - text: "1, 2, 2.1 (schwer), 3, 3.1 (leicht)"
+            correct: false
+            info: "Hier steht 2.1 allein, und auch 3.1 steht allein."
+  - type: section
+    id: ueben
+    title: Selbst gliedern
+    blocks:
+      - type: vue-component
+        id: gl-sichtbar
+        component: Gliederung
+        props:
+          muster: linear
+          gewichtZeigen: true
+          themen: { data: gliederungen }
+          texte: { data: gliederung-texte }
+        examples:
+          accepted:
+            [
+              {
+                "seed": 1,
+                "answer":
+                  {
+                    "einleitung": "1",
+                    "hauptteil": "2",
+                    "schluss": "3",
+                    "kleidung-c1": "2.1",
+                    "kleidung-c2": "2.2",
+                    "kleidung-c3": "2.3",
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                "seed": 1,
+                "answer":
+                  {
+                    "einleitung": "3",
+                    "hauptteil": "2",
+                    "schluss": "1",
+                    "kleidung-c1": "2.1",
+                    "kleidung-c2": "2.2",
+                    "kleidung-c3": "2.3",
+                  },
+              },
+            ]
+      - type: text
+        text: |
+          Jetzt steht das Gewicht nicht mehr dabei. Frag bei jedem Argument: Wie viele betrifft es? Wie schwer wiegt
+          die Folge? Ist es belegt?
+      - type: vue-component
+        id: gl-schaetzen
+        component: Gliederung
+        props:
+          muster: linear
+          themen: { data: gliederungen }
+          texte: { data: gliederung-texte }
+        examples:
+          accepted:
+            [
+              {
+                "seed": 1,
+                "answer":
+                  {
+                    "einleitung": "1",
+                    "hauptteil": "2",
+                    "schluss": "3",
+                    "kleidung-c1": "2.1",
+                    "kleidung-c2": "2.2",
+                    "kleidung-c3": "2.3",
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                "seed": 1,
+                "answer":
+                  {
+                    "einleitung": "3",
+                    "hauptteil": "2",
+                    "schluss": "1",
+                    "kleidung-c1": "2.1",
+                    "kleidung-c2": "2.2",
+                    "kleidung-c3": "2.3",
+                  },
+              },
+            ]
+      - type: open-task
+        id: gl-eigen
+        task: |
+          Schreib zur Frage „Soll die Schulbibliothek in der Mittagspause öffnen?“ eine numerische Gliederung.
+          Sammle drei Argumente für eine Seite und ordne sie. Ein Argument darfst du in zwei Unterpunkte teilen.
+        points:
+          - text: Meine Gliederung hat Einleitung (1), Hauptteil (2) und Schluss (3).
+            source: /gliedern/gliederung/#prinzip
+          - text: Die Argumente stehen als 2.1, 2.2, 2.3 und werden schwerer.
+            source: /gliedern/gliederung/#prinzip
+          - text: Kein Unterpunkt steht allein.
+            source: /gliedern/gliederung/#prinzip
+          - text: Jeder Punkt ist in Stichworten notiert, nicht in ganzen Sätzen.
+            kind: form
+        solution: |
+          **1** Anlass: Die Bibliothek ist mittags zu.
+
+          **2** Argumente dafür
+
+          - **2.1** ruhiger Ort zum Ausruhen
+          - **2.2** Hausaufgaben mit Büchern und Hilfe
+          - **2.3** Kinder ohne Schreibtisch zu Hause bekommen einen Arbeitsplatz
+
+          **3** Fazit: Ja, öffnen; Ausblick auf Aufsicht durch Eltern.

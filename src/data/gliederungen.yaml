@@ -1,0 +1,246 @@
+# Streitfragen für die Gliederung: je Seite ein Argument mit Gewicht 1, 2 und 3. Alle Zahlen und Personen sind erfunden.
+- id: handy
+  frage: Sollen Smartphones in der Pause verboten sein?
+  einleitung: "Anlass und Frage: In der Schülervertretung wird über ein Handyverbot gestritten."
+  schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
+  argumente:
+    - id: handy-p1
+      text: Ohne Handys liegen weniger Geräte auf den Tischen herum.
+      seite: pro
+      gewicht: 1
+      warum: Das stört nur ein wenig die Ordnung.
+    - id: handy-p2
+      text: Viele reden wieder miteinander, statt auf den Bildschirm zu schauen.
+      seite: pro
+      gewicht: 2
+      warum: Das betrifft viele und verändert die ganze Pause.
+    - id: handy-p3
+      text: Laut einer Zählung an unserer Schule fühlen sich 40 von 120 Befragten durch heimliche Fotos belästigt.
+      seite: pro
+      gewicht: 3
+      warum: Es geht um den Schutz vieler, und eine Zählung belegt es.
+    - id: handy-c1
+      text: Manche möchten in der Pause Musik hören.
+      seite: contra
+      gewicht: 1
+      warum: Das betrifft einzelne und lässt sich leicht anders lösen.
+    - id: handy-c2
+      text: Viele brauchen das Handy, um den Vertretungsplan zu sehen.
+      seite: contra
+      gewicht: 2
+      warum: Das betrifft viele jeden Tag.
+    - id: handy-c3
+      text: Ein Verbot nimmt Kindern mit Diabetes die App, die ihren Blutzucker misst und warnt.
+      seite: contra
+      gewicht: 3
+      warum: Es geht um die Gesundheit.
+- id: beginn
+  frage: Soll die Schule später beginnen?
+  einleitung: "Anlass und Frage: An unserer Schule wird diskutiert, den Beginn auf neun Uhr zu legen."
+  schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
+  argumente:
+    - id: beginn-p1
+      text: Manche könnten in Ruhe frühstücken.
+      seite: pro
+      gewicht: 1
+      warum: Das ist angenehm, aber für die meisten nicht entscheidend.
+    - id: beginn-p2
+      text: Viele Busse wären leerer, weil nicht alle gleichzeitig fahren.
+      seite: pro
+      gewicht: 2
+      warum: Das betrifft viele Fahrten jeden Morgen.
+    - id: beginn-p3
+      text: "Wer ausgeschlafen ist, lernt besser: In einer Befragung an unserer Schule nickten 70 von 100 vor neun Uhr kurz weg."
+      seite: pro
+      gewicht: 3
+      warum: Es geht ums Lernen fast aller, und eine Befragung belegt es.
+    - id: beginn-c1
+      text: Einige stehen gern früh auf.
+      seite: contra
+      gewicht: 1
+      warum: Das betrifft einzelne.
+    - id: beginn-c2
+      text: Der Nachmittag wird für viele kürzer.
+      seite: contra
+      gewicht: 2
+      warum: Das betrifft viele und ihre Freizeit.
+    - id: beginn-c3
+      text: Viele Eltern könnten ihre jüngeren Kinder nicht mehr vor der Arbeit zur Schule bringen.
+      seite: contra
+      gewicht: 3
+      warum: "Die Folge ist schwer: Kleine Kinder wären morgens allein."
+- id: garten
+  frage: Soll unsere Schule einen Garten anlegen?
+  einleitung: "Anlass und Frage: Hinter der Turnhalle liegt eine Fläche brach."
+  schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
+  argumente:
+    - id: garten-p1
+      text: Der Hof sähe freundlicher aus.
+      seite: pro
+      gewicht: 1
+      warum: Das ist eine Frage des Geschmacks.
+    - id: garten-p2
+      text: Viele Klassen könnten dort Biologie draußen lernen.
+      seite: pro
+      gewicht: 2
+      warum: Das betrifft viele Klassen und ihren Unterricht.
+    - id: garten-p3
+      text: Laut der Hausmeisterin staut sich dort jedes Jahr Wasser, und Beete würden das Fundament schützen.
+      seite: pro
+      gewicht: 3
+      warum: Es geht um Schäden am Gebäude, und eine Fachperson belegt es.
+    - id: garten-c1
+      text: Manche mögen keine Erde an den Händen.
+      seite: contra
+      gewicht: 1
+      warum: Das betrifft einzelne und lässt sich mit Handschuhen lösen.
+    - id: garten-c2
+      text: In den Ferien müsste jemand gießen, und bisher hat sich niemand gemeldet.
+      seite: contra
+      gewicht: 2
+      warum: Das betrifft alle, die mitmachen, und das ganze Projekt.
+    - id: garten-c3
+      text: Die Fläche ist der einzige Fluchtweg aus dem Werkraum.
+      seite: contra
+      gewicht: 3
+      warum: Es geht um die Sicherheit aller.
+- id: kleidung
+  frage: Soll es an unserer Schule einheitliche Kleidung geben?
+  einleitung: "Anlass und Frage: Ein Elternbrief schlägt Schulkleidung vor."
+  schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
+  argumente:
+    - id: kleidung-p1
+      text: Morgens ginge das Anziehen schneller.
+      seite: pro
+      gewicht: 1
+      warum: Das spart nur wenige Minuten.
+    - id: kleidung-p2
+      text: Markenkleidung würde in der Schule kaum noch eine Rolle spielen.
+      seite: pro
+      gewicht: 2
+      warum: Das betrifft viele und das Klima in den Klassen.
+    - id: kleidung-p3
+      text: "Eine Befragung an unserer Schule zeigt: Jede dritte Person wurde schon wegen ihrer Kleidung ausgelacht."
+      seite: pro
+      gewicht: 3
+      warum: Es geht um verletzende Folgen für viele, und eine Befragung belegt es.
+    - id: kleidung-c1
+      text: Einige finden die Farbe unschön.
+      seite: contra
+      gewicht: 1
+      warum: Das ist Geschmack einzelner.
+    - id: kleidung-c2
+      text: Viele zeigen mit Kleidung, wer sie sind.
+      seite: contra
+      gewicht: 2
+      warum: Das betrifft viele persönlich.
+    - id: kleidung-c3
+      text: Ärmere Familien müssten zusätzliche Kleidung bezahlen.
+      seite: contra
+      gewicht: 3
+      warum: "Die Folge ist schwer: Geld, das fehlen kann."
+- id: mensa
+  frage: Soll es in der Mensa einen Tag ohne Fleisch geben?
+  einleitung: "Anlass und Frage: Die Mensa plant einen neuen Speiseplan."
+  schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
+  argumente:
+    - id: mensa-p1
+      text: Die Küche könnte neue Rezepte ausprobieren.
+      seite: pro
+      gewicht: 1
+      warum: Das ist schön für die Küche, aber wenig entscheidend.
+    - id: mensa-p2
+      text: Viele lernen Gerichte kennen, die sie noch nie probiert haben.
+      seite: pro
+      gewicht: 2
+      warum: Das betrifft viele.
+    - id: mensa-p3
+      text: Laut der Ernährungsberaterin essen Kinder an unserer Schule zu wenig Gemüse.
+      seite: pro
+      gewicht: 3
+      warum: Es geht um die Gesundheit vieler, und eine Fachperson belegt es.
+    - id: mensa-c1
+      text: Manche essen nun einmal gern Schnitzel.
+      seite: contra
+      gewicht: 1
+      warum: Das betrifft Vorlieben einzelner.
+    - id: mensa-c2
+      text: Viele würden an diesem Tag lieber beim Bäcker essen.
+      seite: contra
+      gewicht: 2
+      warum: Das betrifft viele und die Mensa.
+    - id: mensa-c3
+      text: Für Kinder mit Nussallergie enthalten viele fleischlose Gerichte gefährliche Zutaten.
+      seite: contra
+      gewicht: 3
+      warum: Es geht um eine ernste Gefahr für die Gesundheit.
+- id: hausaufgaben
+  frage: Sollen Hausaufgaben abgeschafft werden?
+  einleitung: "Anlass und Frage: Eine Lehrkraft hat vorgeschlagen, Hausaufgaben durch Übezeit in der Schule zu ersetzen."
+  schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
+  argumente:
+    - id: hausaufgaben-p1
+      text: Die Schultasche wäre ein bisschen leichter.
+      seite: pro
+      gewicht: 1
+      warum: Das bringt nur wenig.
+    - id: hausaufgaben-p2
+      text: Viele hätten am Nachmittag Zeit für Sport und Freunde.
+      seite: pro
+      gewicht: 2
+      warum: Das betrifft viele jeden Tag.
+    - id: hausaufgaben-p3
+      text: Laut einer Befragung an unserer Schule hat jede zweite Person zu Hause keinen ruhigen Arbeitsplatz.
+      seite: pro
+      gewicht: 3
+      warum: Es geht um gleiche Chancen für viele, und eine Befragung belegt es.
+    - id: hausaufgaben-c1
+      text: Manche üben abends gern.
+      seite: contra
+      gewicht: 1
+      warum: Das betrifft einzelne.
+    - id: hausaufgaben-c2
+      text: Viele Eltern sehen dann nicht mehr, was in der Schule gelernt wird.
+      seite: contra
+      gewicht: 2
+      warum: Das betrifft viele Familien.
+    - id: hausaufgaben-c3
+      text: Ohne Üben vergisst man neuen Stoff schnell, und die Noten aller könnten sinken.
+      seite: contra
+      gewicht: 3
+      warum: Die Folge ist schwer und trifft das Lernen aller.
+- id: fluegel
+  frage: Sollen Schulranzen Flügel bekommen?
+  einleitung: "Anlass und Frage: Ein Erfinder stellt Schulranzen mit Flügeln vor."
+  schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
+  argumente:
+    - id: fluegel-p1
+      text: Man sieht von oben die Schule.
+      seite: pro
+      gewicht: 1
+      warum: Das ist nur ein schöner Anblick.
+    - id: fluegel-p2
+      text: Der Schulweg wird für viele kürzer.
+      seite: pro
+      gewicht: 2
+      warum: Das betrifft viele Wege jeden Tag.
+    - id: fluegel-p3
+      text: Die Rücken der Kinder werden entlastet.
+      seite: pro
+      gewicht: 3
+      warum: Es geht um die Gesundheit aller Kinder.
+    - id: fluegel-c1
+      text: Die Flügel passen nicht in jeden Spind.
+      seite: contra
+      gewicht: 1
+      warum: Das betrifft nur den Stauraum.
+    - id: fluegel-c2
+      text: Viele müssten erst monatelang das Fliegen lernen.
+      seite: contra
+      gewicht: 2
+      warum: Das kostet viele sehr viel Zeit.
+    - id: fluegel-c3
+      text: Wer abstürzt, verletzt sich schwer.
+      seite: contra
+      gewicht: 3
+      warum: Es geht um eine ernste Gefahr.
