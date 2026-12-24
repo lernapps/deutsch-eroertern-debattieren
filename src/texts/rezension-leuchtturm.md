@@ -4,8 +4,6 @@ author: Schülerzeitung (erfunden, Werk erfunden)
 source: eigener Text für diese App, Personen und Zahlen erfunden
 licence: CC-BY-4.0
 ---
-Der Leuchtturm der leisen Wörter, Roman von N. Kaya
-
 Im Roman zieht die Schülerin Mira auf eine kleine Insel,
 wo ein alter Leuchtturmwärter nur noch Briefe schreibt.
 Stark ist die Sprache: Die Sätze sind kurz wie Wellenschläge,

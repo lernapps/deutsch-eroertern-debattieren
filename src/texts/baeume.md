@@ -4,8 +4,6 @@ author: R. Demir (erfunden)
 source: eigener Text für diese App, Person und Zahlen erfunden
 licence: CC-BY-4.0
 ---
-Mehr Bäume auf den Schulhof
-
 Unser Schulhof ist im Sommer eine graue Fläche.
 Die Stadt sollte dort endlich Bäume pflanzen.
 Denn an heißen Tagen wird der Beton so warm,
