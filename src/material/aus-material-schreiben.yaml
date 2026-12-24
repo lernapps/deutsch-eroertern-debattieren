@@ -113,12 +113,12 @@ blocks:
       - type: ordering
         id: am-absatz
         text: Bring den Absatz aus Material in die richtige Reihenfolge.
-        explanation: Begründung, Beleg mit Quelle, Abwägung, Urteil.
+        explanation: Behauptung, Beleg mit Quelle, Gewicht, Urteil mit Bedingung.
         items:
           - Gegen eine längere Pause spricht der Heimweg.
-          - Laut Fahrplan fährt der letzte Schulbus nämlich, bevor der Unterricht dann enden würde.
-          - Das wiegt schwer, weil Kinder sonst festsitzen.
-          - Deshalb müsste zuerst der Fahrplan geändert werden.
+          - Laut Fahrplan fährt der letzte Schulbus ab, bevor der Unterricht dann endet.
+          - Kinder säßen ohne Heimweg an der Schule fest, und das wiegt schwer.
+          - Eine längere Pause kommt nur infrage, wenn der Fahrplan geändert wird.
       - type: vue-component
         component: SchreibfahrplanAnzeige
         props:

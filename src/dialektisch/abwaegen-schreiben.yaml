@@ -100,12 +100,13 @@ blocks:
       - type: ordering
         id: ab-ordnen
         text: Ordne den Hauptteil nach der Sanduhr. Du bist gegen ein Handyverbot.
-        explanation: Zuerst die Seite für das Verbot von stark nach schwach, dann deine von schwach nach stark.
+        explanation: "Erst die Gründe für das Verbot von stark nach schwach: Belastung durch Fotos wiegt mehr als mehr
+          Gespräche. Dann deine von schwach nach stark: Sicherheit wiegt mehr als Musik."
         items:
-          - Für ein Verbot spricht vor allem, dass heimliche Fotos viele belasten.
-          - Außerdem würde man wieder miteinander reden.
-          - Dem steht entgegen, dass manche in der Pause nur Musik hören möchten.
-          - Schwerer wiegt, dass Kinder in Notfällen ihre Eltern erreichen müssen.
+          - Heimliche Fotos in der Pause belasten viele.
+          - In der Pause würde man wieder mehr miteinander reden.
+          - Manche möchten in der Pause nur Musik hören.
+          - Kinder müssen in Notfällen ihre Eltern erreichen.
       - type: vue-component
         id: ab-fahrplan
         component: Schreibfahrplan

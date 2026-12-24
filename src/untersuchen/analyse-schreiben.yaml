@@ -69,10 +69,10 @@ blocks:
         explanation: Einleitung, Inhalt, Argumentation, Sprache, Fazit.
         items:
           - Der Aufruf „Neues Sofa für die Pausenhalle?“ aus der Schülerzeitung wirbt für neue Sitzmöbel.
-          - Zuerst beklagt er die harten Bänke, dann nennt er Gründe und ruft zur Sitzung auf.
-          - Als Stütze dient die Aussage der Ergotherapeutin, ein Autoritätsargument.
-          - Die Wiederholung „Niemand … niemand!“ verstärkt die Forderung.
-          - Insgesamt will der Text weniger informieren als zum Abstimmen bewegen.
+          - Der Text beklagt die harten Bänke, nennt Gründe und lädt zur Sitzung ein.
+          - Die Aussage der Ergotherapeutin stützt die Forderung, ein Autoritätsargument.
+          - Die Wiederholung „Niemand … niemand!“ macht die Forderung eindringlich.
+          - Der Text will weniger informieren als zum Abstimmen bewegen.
       - type: single-choice
         id: an-mittel
         text: Welcher Satz belegt ein Mittel richtig?

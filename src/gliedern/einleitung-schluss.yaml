@@ -95,13 +95,14 @@ blocks:
       - type: ordering
         id: es-ordnen
         text: Bring die Sätze eines kurzen linearen Textes in die richtige Reihenfolge.
-        explanation: "Signalwörter zeigen die Steigerung: „Zunächst“, „Außerdem“, „Vor allem aber“."
+        explanation: "Die Frage führt hin, der Ausblick schließt. Dazwischen steigt das Gewicht: angenehmes Frühstück,
+          spürbar leerere Busse, besseres Lernen."
         items:
           - An unserer Schule wird über einen späteren Beginn gesprochen. Warum wäre er sinnvoll?
-          - Zunächst könnten einige in Ruhe frühstücken.
-          - Außerdem wären die Busse am Morgen weniger voll.
-          - Vor allem aber wären viele ausgeschlafen und könnten sich besser konzentrieren.
-          - Ein späterer Beginn lohnt sich also. Ein Probehalbjahr könnte es zeigen.
+          - Einige könnten in Ruhe frühstücken.
+          - Die Busse wären am Morgen weniger voll.
+          - Viele wären ausgeschlafen und könnten sich besser konzentrieren.
+          - Ein Probehalbjahr könnte zeigen, ob sich der spätere Beginn bewährt.
       - type: single-choice
         id: es-ueberleitung
         text:

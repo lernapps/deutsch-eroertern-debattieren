@@ -39,7 +39,7 @@ Sachtexte, schreiben Kommentar und Rezension und leiten Diskussion und Debatte.
 - Lern- und Fachprüfung der ganzen App (zwei getrennte Prüfer): falsche Zitate, erfundene Angaben in Zusammenfassungen und Musterlösungen, Widersprüche (Redezeit, Rezensionstext) behoben; absurde falsche Antworten durch knappe ersetzt; Karten des Schreibfahrplans neu formuliert; zweiter Baukasten auf „Material sichten“ entfernt. Offen: Zuordnen und Reihenfolge sagen bei Fehlern nur die Anzahl (Plattform); Reihenfolge-Aufgaben brechen Wörter auf 360 px (Plattform).
 
 - Abschlussprüfung (dritter Prüfer) und zweite Runde beider Prüfer: Sachfehler, Musterlösungen gegen die eigene Checkliste, Gewichte am Wortlaut ablesbar, karikierte Gesprächsszenen, sechsfaches Karten-Sortieren behoben; neuer Kommentartext für die Analyse, zweites Materialpaket, zwei weitere Zerlege-Texte.
-- Bleibt offen: Reihenfolge-Aufgaben sind bei 360 px sehr schmal (89 px Textspalte) und melden wie Zuordnen nur die Anzahl (Plattform). Einige Reihenfolgen lassen sich an Verbindungswörtern erkennen (erster Übungsschritt). Die dritte Gliederungsebene (2.3.1) wird nur in einer Frage geprüft, nicht im Baustein. Texte und Musterlösungen sind kurz (höchstens rund 22 Zeilen); Material als Tabelle, ohne Grafik.
+- Bleibt offen: Reihenfolge-Aufgaben sind bei 360 px sehr schmal (89 px Textspalte) und melden wie Zuordnen nur die Anzahl (Plattform). Die Verbindungswörter in den Reihenfolge-Karten sind entfernt. Die dritte Gliederungsebene (2.3.1) wird nur in einer Frage geprüft, nicht im Baustein. Texte und Musterlösungen sind kurz (höchstens rund 22 Zeilen); Material als Tabelle, ohne Grafik.
 - Nicht geprüft: Bildschirmleser, Dunkelmodus, Markieren mit dem Finger auf einem echten Gerät, Fotoweg der offenen Aufgaben, Tutor, alle Zufallsfälle von Hand.
 
 **Bausteine** (Lernlandkarte Deutsch, deutsch.json, geöffnet 2026-12-24), je Kapitel:
@@ -257,8 +257,9 @@ page, which a link. -->
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
+      Creator: Orchestrator: Danach CI grün melden, dann merge ich (stehendes Ja des Creators).
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
 - [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
