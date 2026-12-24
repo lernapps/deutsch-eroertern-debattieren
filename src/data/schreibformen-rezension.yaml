@@ -1,0 +1,43 @@
+# Schreibfahrplan (K-01) der Rezension.
+- id: rezension
+  name: Rezension
+  checkliste:
+    - Stehen Titel und Autorin oder Autor oder Werkangaben da?
+    - Ist der Inhalt ohne das Ende wiedergegeben?
+    - Ist jede Wertung nach einem Kriterium begründet?
+    - Gibt es ein Beispiel zu jeder Wertung?
+    - Steht am Schluss eine klare Empfehlung?
+  auftraege:
+    - id: turm
+      anlass: Die Schülerzeitung sucht Lesetipps.
+      adressat: andere in deinem Alter
+      schreibform: Rezension
+  karten:
+    - id: wer
+      text: Ich kläre, für wen ich schreibe.
+      stationen:
+        - 1
+    - id: kriterien
+      text: Ich wähle Kriterien wie Spannung oder Sprache.
+      stationen:
+        - 2
+    - id: beispiele
+      text: Ich suche zu jedem Kriterium eine Stelle als Beispiel.
+      stationen:
+        - 2
+    - id: angaben
+      text: Ich nenne zuerst Titel und wer das Buch geschrieben hat.
+      stationen:
+        - 3
+    - id: urteil
+      text: Ich schreibe Urteile mit „weil“ und einem Beispiel.
+      stationen:
+        - 3
+    - id: ende
+      text: Ich prüfe, ob ich das Ende nicht verrate.
+      stationen:
+        - 4
+    - id: tipp
+      text: Ich prüfe, ob eine Empfehlung am Schluss steht.
+      stationen:
+        - 4

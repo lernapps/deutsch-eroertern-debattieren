@@ -1,6 +1,8 @@
 # Streitfragen für die Gliederung: je Seite ein Argument mit Gewicht 1, 2 und 3. Alle Zahlen und Personen sind erfunden.
 - id: handy
   frage: Sollen Smartphones in der Pause verboten sein?
+  frageProW: Warum wäre ein Handyverbot in der Pause sinnvoll?
+  frageContraW: Warum wäre ein Handyverbot in der Pause problematisch?
   einleitung: "Anlass und Frage: In der Schülervertretung wird über ein Handyverbot gestritten."
   schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
   argumente:
@@ -36,6 +38,8 @@
       warum: Es geht um die Sicherheit vieler, und eine Fachperson belegt es.
 - id: beginn
   frage: Soll die Schule später beginnen?
+  frageProW: Warum wäre ein späterer Schulbeginn sinnvoll?
+  frageContraW: Warum wäre ein späterer Schulbeginn problematisch?
   einleitung: "Anlass und Frage: An unserer Schule wird diskutiert, den Beginn auf neun Uhr zu legen."
   schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
   argumente:
@@ -71,6 +75,8 @@
       warum: "Die Folge ist schwer: Kleine Kinder wären morgens allein."
 - id: garten
   frage: Soll unsere Schule einen Garten anlegen?
+  frageProW: Warum ist ein Schulgarten sinnvoll?
+  frageContraW: Welche Probleme bringt ein Schulgarten mit sich?
   einleitung: "Anlass und Frage: Hinter der Turnhalle liegt eine Fläche brach."
   schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
   argumente:
@@ -106,6 +112,8 @@
       warum: Es geht um die Sicherheit aller.
 - id: kleidung
   frage: Soll es an unserer Schule einheitliche Kleidung geben?
+  frageProW: Warum wäre einheitliche Kleidung an unserer Schule sinnvoll?
+  frageContraW: Welche Nachteile hätte einheitliche Kleidung an unserer Schule?
   einleitung: "Anlass und Frage: Ein Elternbrief schlägt Schulkleidung vor."
   schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
   argumente:
@@ -141,6 +149,8 @@
       warum: "Geld, das vielen Familien fehlen würde, und eine Befragung belegt es."
 - id: mensa
   frage: Soll es in der Mensa einen Tag ohne Fleisch geben?
+  frageProW: Warum ist ein fleischfreier Tag in der Mensa sinnvoll?
+  frageContraW: Welche Nachteile hätte ein fleischfreier Tag in der Mensa?
   einleitung: "Anlass und Frage: Die Mensa plant einen neuen Speiseplan."
   schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
   argumente:
@@ -176,6 +186,8 @@
       warum: Es geht um die Gesundheit vieler, und eine Befragung belegt es.
 - id: hausaufgaben
   frage: Sollen Hausaufgaben abgeschafft werden?
+  frageProW: Warum wäre eine Schule ohne Hausaufgaben gut?
+  frageContraW: Welche Folgen hätte es, Hausaufgaben abzuschaffen?
   einleitung: "Anlass und Frage: Eine Lehrkraft hat vorgeschlagen, Hausaufgaben abzuschaffen."
   schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
   argumente:
@@ -211,6 +223,8 @@
       warum: Die Folge ist schwer und trifft das Lernen aller.
 - id: fluegel
   frage: Sollen Schulranzen Flügel bekommen?
+  frageProW: Warum wären Schulranzen mit Flügeln praktisch?
+  frageContraW: Welche Gefahren bringen Schulranzen mit Flügeln?
   einleitung: "Anlass und Frage: Ein Erfinder stellt Schulranzen mit Flügeln vor."
   schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
   argumente:

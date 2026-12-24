@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Diskussion und Debatte leiten
+summary: Gespräche öffnen, ordnen, zusammenfassen und in der Debatte reden.
+pages:
+  - das-brauchst-du
+  - diskussionsleitung
+  - debatte

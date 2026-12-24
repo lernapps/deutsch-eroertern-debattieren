@@ -10,6 +10,8 @@ const props = defineProps<{
     /** @verbatim */
     id: string;
     frage: string;
+    frageProW: string;
+    frageContraW: string;
     einleitung: string;
     schluss: string;
     argumente: {

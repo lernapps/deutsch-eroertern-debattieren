@@ -1,0 +1,51 @@
+# Schreibfahrplan (K-01) der linearen Erörterung.
+- id: linear
+  name: lineare Erörterung
+  checkliste:
+    - Führt die Einleitung zur Frage hin?
+    - Hat jedes Argument Begründung und Beispiel oder Beleg?
+    - Steigt das Gewicht?
+    - Verbinden Überleitungen die Argumente?
+    - Beantwortet der Schluss die Frage?
+  auftraege:
+    - id: garten
+      anlass: Hinter der Turnhalle liegt eine Fläche brach.
+      adressat: die Schulleitung
+      schreibform: "lineare Erörterung: Warum ist ein Schulgarten sinnvoll?"
+    - id: pause
+      anlass: Viele finden die Mittagspause zu kurz.
+      adressat: die Schulkonferenz
+      schreibform: "lineare Erörterung: Warum wäre eine längere Pause sinnvoll?"
+  karten:
+    - id: leser
+      text: Ich kläre, wen ich überzeugen will.
+      stationen:
+        - 1
+    - id: frage
+      text: "Ich lese die Frage genau: Verlangt sie eine oder beide Seiten?"
+      stationen:
+        - 1
+    - id: stoff
+      text: Ich sammle Argumente und schätze ihr Gewicht.
+      stationen:
+        - 2
+    - id: nummern
+      text: Ich ordne die Argumente in einer numerischen Gliederung.
+      stationen:
+        - 2
+    - id: hinfuehren
+      text: Ich schreibe die Einleitung mit Anlass und Frage.
+      stationen:
+        - 3
+    - id: ausformen
+      text: Ich mache aus jedem Gliederungspunkt einen Absatz mit Überleitung.
+      stationen:
+        - 3
+    - id: beleg
+      text: Ich prüfe, ob jedes Argument Begründung und Beispiel oder Beleg hat.
+      stationen:
+        - 4
+    - id: und-dann
+      text: Ich ersetze das dritte „außerdem“ durch eine andere Überleitung.
+      stationen:
+        - 4

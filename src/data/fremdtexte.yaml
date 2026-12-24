@@ -1,0 +1,74 @@
+# Texte zum Zerlegen (Modus zerlegen). Alle erfunden.
+- id: rad
+  titel: Fahrradständer vor die Schule
+  teile:
+    - id: r1
+      text: Vor unserer Schule stehen seit Jahren nur acht Fahrradständer.
+      typ: information
+    - id: r2
+      text: Die Stadt sollte deshalb mindestens dreißig neue aufstellen.
+      typ: these
+      signal: sollte
+    - id: r3
+      text: Denn viele kommen mit dem Rad und lehnen es an den Zaun.
+      typ: begruendung
+      signal: Denn
+    - id: r4
+      text: Laut einer Zählung der Klasse 9 standen am Montag 47 Räder ohne Ständer da.
+      typ: beleg
+      signal: Laut einer Zählung
+    - id: r5
+      text: Zwar fehlt dann Platz für zwei Autos.
+      typ: gegenargument
+      signal: Zwar
+    - id: r6
+      text: Aber die Autos können auf dem großen Parkplatz um die Ecke stehen.
+      typ: entkraeftung
+      signal: Aber
+- id: hof
+  titel: Ein leiser Raum in der Pause
+  teile:
+    - id: l1
+      text: In unserer Schule gibt es in der Mittagspause keinen leisen Ort.
+      typ: information
+    - id: l2
+      text: Deshalb braucht die Schule einen Ruheraum.
+      typ: these
+      signal: braucht
+    - id: l3
+      text: Wer müde ist, findet nirgends Erholung, weil überall gerufen wird.
+      typ: begruendung
+      signal: weil
+    - id: l4
+      text: Gestern saß Ayla mit Kopfhörern auf der Treppe, um zu lesen.
+      typ: beispiel
+      signal: Gestern
+    - id: l5
+      text: Manche finden, ein Ruheraum brauche zu viel Aufsicht.
+      typ: gegenargument
+      signal: Manche finden
+    - id: l6
+      text: Doch ältere Jugendliche könnten abwechselnd nach dem Rechten sehen.
+      typ: entkraeftung
+      signal: Doch
+- id: sport
+  titel: Mehr Sport oder nicht
+  teile:
+    - id: s1
+      text: Ein neuer Stundenplan wird in diesem Jahr beraten.
+      typ: information
+    - id: s2
+      text: Eine dritte Sportstunde sollte unbedingt hinein.
+      typ: these
+      signal: sollte
+    - id: s3
+      text: Wer sich bewegt, sitzt am Nachmittag ruhiger.
+      typ: begruendung
+    - id: s4
+      text: Eine Befragung der Lehrkräfte zeigt, dass es nach dem Sport leiser ist.
+      typ: beleg
+      signal: Befragung
+    - id: s5
+      text: Los, stimmt dafür, sonst verpasst ihr die Chance eures Lebens!
+      typ: stoerer
+      signal: sonst

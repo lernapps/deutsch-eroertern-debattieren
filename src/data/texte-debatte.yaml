@@ -1,0 +1,10 @@
+# Meldungen der Gespraechsszene (Debatte).
+- regelFrage: Welche Regel wird gebrochen?
+  satzFrage: Was sagt die Person jetzt?
+  grundFrage: Warum hilft das?
+  gewaehlt: ausgewählt
+  unbeantwortet: Wähle eine Sprechblase und eine Art.
+  falschZeile: "{hinweis}"
+  falschRegel: Die Blase stimmt. Sieh dir an, was {wer} da genau tut.
+  falschSatz: "{hinweis}"
+  falschGrund: Der Satz passt. Sieh dir noch einmal an, was er im Gespräch bewirkt.

@@ -1,0 +1,152 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Material sichten und Belege ziehen
+description: Aus Texten, Umfragen und Fahrplänen Belege mit Quelle ziehen.
+competencies:
+  - materialgestuetzt-argumentieren
+scope: Material sichten (stützt es Ja oder Nein, oder klingt es nur ähnlich), Belege mit Quelle einem Argument zuordnen.
+  Ein Beleg nennt, woher man etwas weiß.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier zuerst
+    blocks:
+      - type: text
+        text: Bisher hast du Belege selbst gewusst. Jetzt kommen sie aus Material, und du sagst, woher. Danach kannst
+          du sichten, zustecken und prüfen.
+      - type: table
+        caption: "Material zur Frage: Soll die Mittagspause länger werden?"
+        header:
+          - Quelle
+          - Inhalt
+        rowHeaders: true
+        rows:
+          - - M1 Umfrage an der Schule (erfunden)
+            - "82 von 200 Befragten sagen: Ich habe in der Mittagspause keine Zeit, in Ruhe zu essen."
+          - - M2 Schulärztin Dr. Aydın, Gespräch in der Schülerzeitung (erfunden)
+            - „Wer sich mittags bewegt, kann sich danach besser konzentrieren.“
+          - - M3 Leserbrief eines Vaters (erfunden)
+            - „Kommen die Kinder später heim, fällt für viele das Training im Verein weg.“
+          - - M4 Fahrplan der Linie 7 (erfunden)
+            - Der letzte Schulbus fährt um 15.45 Uhr. Bei längerer Pause endet der Unterricht um 15.55 Uhr.
+      - type: single-choice
+        id: si-start
+        text: Welches Material spricht gegen eine längere Mittagspause, weil der Heimweg schwierig würde?
+        explanation: M4 zeigt, dass der Unterricht dann nach dem letzten Bus endet.
+        options:
+          - text: M3, der Leserbrief des Vaters.
+            correct: false
+            info: Er spricht über das Training, nicht über den Heimweg.
+          - text: M4, der Fahrplan der Linie 7.
+            correct: true
+            info: Der Unterricht endet dann nach dem letzten Bus.
+          - text: M1, die Umfrage an der Schule.
+            correct: false
+            info: Sie zeigt fehlende Zeit beim Essen, spricht also dafür.
+  - type: section
+    id: prinzip
+    title: Stützt das die Begründung?
+    blocks:
+      - type: text
+        text: "Geh bei jedem Material drei Schritte: Worum geht es? Spricht es für Ja oder Nein? Stützt es wirklich
+          die Begründung, oder klingt es nur ähnlich? Schreib zu jedem Beleg die Quelle, etwa „M2“. Ohne Quelle kann
+          niemand nachsehen."
+      - type: example
+        title: Stützt oder klingt nur ähnlich?
+        blocks:
+          - type: text
+            text: |-
+              Begründung: „Man kann sich danach besser konzentrieren.“
+
+              **Stützt:** Die Schulärztin sagt, Bewegung helfe beim Konzentrieren (M2).
+
+              **Klingt nur ähnlich:** 82 von 200 haben keine Zeit zum Essen (M1). Da geht es ums Essen, nicht um Konzentration.
+  - type: section
+    id: ueben
+    title: Zustecken und prüfen
+    blocks:
+      - type: matching
+        id: si-zuordnen
+        text: Was tut das Material für die Frage?
+        explanation: "Lies, was wirklich dasteht, und frag: für Ja, für Nein, oder gar nicht?"
+        pairs:
+          - left: M1 Umfrage
+            right: "stützt Ja: Zeit zum Essen"
+          - left: M2 Schulärztin
+            right: "stützt Ja: Konzentration"
+          - left: M3 Leserbrief
+            right: "stützt Nein: Vereine"
+          - left: M4 Fahrplan
+            right: "stützt Nein: Heimweg"
+      - type: vue-component
+        id: si-pro
+        component: Argumentbaukasten
+        props:
+          modus: stecken
+          quellePflicht: true
+          seiteVorgeben: true
+          streitfragen: &id001
+            data: material-fragen
+          texte: &id002
+            data: baukasten-texte
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                these: these-pro
+                begruendung: p1
+                beispiel: p1b
+          rejected:
+            - seed: 1
+              answer:
+                these: these-pro
+                begruendung: p1b
+                beispiel: p1
+      - type: single-choice
+        id: si-traegt
+        text: "Begründung: „Manche verpassen ihr Training.“ Welcher Beleg trägt?"
+        explanation: Ein Beleg muss zur Begründung passen und seine Quelle nennen.
+        options:
+          - text: Laut M2 hilft Bewegung am Mittag beim Konzentrieren.
+            correct: false
+            info: Es geht um Bewegung, nicht um verpasstes Training.
+          - text: Ganz viele Vereine sind dann nachmittags leer.
+            correct: false
+            info: Keine Quelle und übertrieben.
+          - text: Ein Vater schreibt, dass dann für viele das Training wegfalle (M3).
+            correct: true
+            info: Er nennt genau das Training und die Quelle.
+      - type: vue-component
+        id: si-zweit
+        component: Argumentbaukasten
+        props:
+          modus: stecken
+          quellePflicht: true
+          streitfragen: *id001
+          texte: *id002
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                these: these-pro
+                begruendung: p1
+                beispiel: p1b
+          rejected:
+            - seed: 1
+              answer:
+                these: these-pro
+                begruendung: p1b
+                beispiel: p1
+      - type: single-choice
+        id: si-zahl
+        text: "Ein Text behauptet: „Bewegung macht 30 Prozent schlauer.“ Was fehlt?"
+        explanation: Eine Zahl ohne Herkunft ist kein Beleg.
+        options:
+          - text: Ein stärkeres Wort als „schlauer“, damit es wirkt.
+            correct: false
+            info: Stärkere Wörter machen die Zahl nicht wahrer.
+          - text: Ein zweiter Satz, der die Zahl noch einmal nennt.
+            correct: false
+            info: Wiederholen belegt nichts.
+          - text: Wer das gezählt hat und wo man es nachlesen kann.
+            correct: true
+            info: Erst mit Quelle kann man die Zahl prüfen.

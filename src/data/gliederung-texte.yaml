@@ -1,4 +1,4 @@
-- aufgabeLinear: "Frage: {frage} Gib jedem Baustein seine Nummer. Alle Argumente sprechen für dieselbe Seite."
+- aufgabeLinear: "Frage: {frage} Gib jedem Baustein seine Nummer. Alle Argumente antworten in dieselbe Richtung."
   aufgabeSanduhr: "Frage: {frage} Deine Seite: {seite}. Gliedere nach dem Muster Sanduhr."
   aufgabeReissverschluss: "Frage: {frage} Deine Seite: {seite}. Gliedere nach dem Muster Reißverschluss."
   hauptteil: "Die Argumente (Hauptteil)"

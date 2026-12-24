@@ -1,0 +1,146 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Eine Diskussion leiten
+description: Eröffnen, das Wort erteilen, Impulse geben, zusammenfassen, abschließen.
+competencies:
+  - gespraech-leiten
+scope: Die Gesprächsleitung eröffnet, erteilt das Wort, gibt Impulse mit offenen Fragen, fasst beide Seiten zusammen
+  und schließt ab. Sie redet nicht inhaltlich mit.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier zuerst
+    blocks:
+      - type: text
+        text: Wer leitet, redet nicht am meisten. Danach kannst du die fünf Aufgaben erkennen und die passenden Sätze
+          finden.
+      - type: single-choice
+        id: dl-start
+        text: "Die Leitung sagt: „Ich finde Bänke auch besser.“ Was ist daran falsch?"
+        explanation: Die Leitung sorgt für Ordnung und bleibt neutral.
+        options:
+          - text: Die Leitung spricht einen ganzen Satz ohne Frage.
+            correct: false
+            info: Sätze ohne Frage sind erlaubt.
+          - text: Die Leitung redet inhaltlich mit und ergreift Partei.
+            correct: true
+            info: Andere trauen sich dann weniger.
+          - text: Die Leitung erwähnt die Bänke erst zu spät.
+            correct: false
+            info: Der Zeitpunkt ist nicht das Problem.
+  - type: section
+    id: prinzip
+    title: Fünf Aufgaben
+    blocks:
+      - type: table
+        caption: Was die Leitung tut
+        header:
+          - Aufgabe
+          - Beispielsatz
+        rowHeaders: true
+        rows:
+          - - Eröffnen
+            - „Heute geht es um die Pause, 20 Minuten.“
+          - - Wort erteilen
+            - „Erst Lena, dann Tom.“
+          - - Impuls geben
+            - „Wer sieht einen Nachteil?“
+          - - Zusammenfassen
+            - „Zwei dafür, offen ist das Geld.“
+          - - Abschließen
+            - "„Wir halten fest: …“"
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Fasse beide Seiten so zusammen, dass jede Person sich wiederfindet. Deine Meinung bleibt draußen.
+  - type: section
+    id: ueben
+    title: Üben
+    blocks:
+      - type: vue-component
+        id: dl-finden
+        component: Gespraechsszene
+        props:
+          modus: finden
+          szenen:
+            data: szenen-leitung
+          texte:
+            data: texte-leitung
+          regeln:
+            data: arten-leitung
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                zeile: 2
+                regel: impuls
+          rejected:
+            - seed: 1
+              answer:
+                zeile: 1
+                regel: impuls
+      - type: vue-component
+        id: dl-weiter
+        component: Gespraechsszene
+        props:
+          modus: weiter
+          szenen:
+            data: szenen-leitung-weiter
+          texte:
+            data: texte-leitung
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                satz: 0
+                grund: 0
+          rejected:
+            - seed: 1
+              answer:
+                satz: 1
+                grund: 0
+      - type: single-choice
+        id: dl-summe
+        text: "Tom: „Bänke!“ Lena: „Nur nicht am Tor.“ Welche Zusammenfassung ist fair?"
+        explanation: "Fair heißt: beide Punkte, ohne Wertung."
+        options:
+          - text: „Tom möchte Bänke, Lena will sie nicht am Tor haben.“
+            correct: true
+            info: Beide Stimmen sind drin.
+          - text: „Tom hat die Idee mit den Bänken, das ist gut.“
+            correct: false
+            info: Lena fehlt, und es wird gewertet.
+          - text: „Lena findet die Bänke schlecht, Tom gut.“
+            correct: false
+            info: Lena ist falsch wiedergegeben.
+      - type: ordering
+        id: dl-ablauf
+        text: Ordne den Ablauf einer geleiteten Diskussion.
+        explanation: Erst öffnen, am Ende das Ergebnis sichern.
+        items:
+          - Thema und Zeit nennen.
+          - Das Wort erteilen.
+          - Mit offenen Fragen nachhaken.
+          - Zwischenstand zusammenfassen.
+          - Ergebnis festhalten und schließen.
+  - type: section
+    id: schreiben
+    title: Deine Leitung
+    blocks:
+      - type: open-task
+        id: dl-offen
+        task: "Schreib auf, was du als Leitung sagst: eine Eröffnung, einen Impuls und eine Zusammenfassung zur Frage
+          „Soll die Schulkiosk-Zeit länger werden?“"
+        points:
+          - text: Die Eröffnung nennt Thema und Zeit.
+            source: /leiten/diskussionsleitung/#prinzip
+          - text: Der Impuls ist eine offene Frage.
+            source: /leiten/diskussionsleitung/#prinzip
+          - text: Die Zusammenfassung nennt beide Seiten ohne eigene Meinung.
+            source: /leiten/diskussionsleitung/#prinzip
+        solution: |-
+          Eröffnung: „Willkommen. Wir sprechen 15 Minuten darüber, ob der Kiosk länger öffnen soll.“
+
+          Impuls: „Was würde sich für euch ändern, wenn er länger offen wäre?“
+
+          Zusammenfassung: „Einige wollen kürzere Schlangen, andere sorgen sich um den Unterrichtsbeginn.“

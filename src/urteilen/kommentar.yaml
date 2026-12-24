@@ -1,0 +1,226 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Einen Kommentar schreiben
+description: Anlass, Position, gesteigerte Argumente und zugespitzter Schluss.
+competencies:
+  - kommentar-schreiben
+scope: "Ein Kommentar: Anlass nennen, Position beziehen, Argumente steigernd ordnen, ein Gegenargument entkräften,
+  zugespitzt schließen. Meldung und Meinung bleiben getrennt."
+blocks:
+  - type: section
+    id: einstieg
+    title: Lies zuerst
+    blocks:
+      - type: text
+        text: Eine Nachricht meldet, was geschieht. Ein Kommentar sagt, was davon zu halten ist. Danach kannst du beides
+          unterscheiden und selbst kommentieren.
+      - type: vue-component
+        id: ko-lesen
+        component: TextReader
+        props:
+          id: ko-lesen
+          name: Meldung und Kommentar zum Hallenbad
+          categories:
+            - id: meldung
+              name: Meldung
+            - id: meinung
+              name: Meinung
+          text:
+            file: hallenbad
+          credit:
+            file: hallenbad
+            as: credit
+        nojs:
+          file: hallenbad
+      - type: single-choice
+        id: ko-start
+        text: Welcher Satz steht in der Meldung und nicht im Kommentar?
+        explanation: Die Meldung berichtet ohne Wertung.
+        options:
+          - text: Wer das Bad unter der Woche schließt, spart falsch.
+            correct: false
+            info: „spart falsch“ ist eine Wertung.
+          - text: Entschieden ist noch nichts.
+            correct: true
+            info: Er stellt nur fest, wie es steht.
+          - text: Der Stadtrat sollte Nein sagen, bevor es zu spät ist.
+            correct: false
+            info: „sollte“ zeigt eine Meinung.
+  - type: section
+    id: prinzip
+    title: Die vier Teile
+    blocks:
+      - type: table
+        caption: So baut sich ein Kommentar auf
+        header:
+          - Teil
+          - Aufgabe
+          - Hier
+        rowHeaders: true
+        rows:
+          - - Anlass
+            - "in einem Satz: worum geht es?"
+            - Das Bad soll werktags schließen.
+          - - Position
+            - was hältst du davon?
+            - „spart an der falschen Stelle“
+          - - Argumente
+            - steigernd, das stärkste zuletzt
+            - Schulen, Verein, Schwimmen lernen
+          - - Schluss
+            - zugespitzt, ohne Neues
+            - „bevor das Wasser abgelassen ist“
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Meldung und Meinung trennst du. In der Meldung steht kein „leider“. Ein Gegenargument nennst du kurz
+              und entkräftest es.
+  - type: section
+    id: ueben
+    title: Üben
+    blocks:
+      - type: vue-component
+        id: ko-mark
+        component: MarkingExercise
+        props:
+          text:
+            file: hallenbad
+          credit:
+            file: hallenbad
+            as: credit
+          tasks:
+            - task: Markiere, wo die Person des Kommentars Position bezieht.
+              category: Position
+              passages:
+                - Wer das Bad unter der Woche schließt, spart an der falschen Stelle.
+            - task: Markiere das Gegenargument, das entkräftet wird.
+              category: Gegenargument
+              passages:
+                - Natürlich kostet ein Bad Geld.
+            - task: Markiere den zugespitzten Schluss.
+              category: Schluss
+              passages:
+                - Der Stadtrat sollte Nein sagen, bevor das Wasser abgelassen ist.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - from: 46
+                  to: 57
+          rejected:
+            - seed: 1
+              answer:
+                - from: 0
+                  to: 0
+      - type: multiple-choice
+        id: ko-nachricht
+        text: Welche Sätze dürften in einer Meldung stehen?
+        explanation: Meldungen berichten, ohne zu werten.
+        options:
+          - text: Der Stadtrat stimmt nächsten Monat ab.
+            correct: true
+            info: Reine Information.
+          - text: Zwei Schulen nutzen das Bad dienstags.
+            correct: true
+            info: Nachprüfbar, ohne Wertung.
+          - text: Die Stadt macht es sich viel zu leicht.
+            correct: false
+            info: „viel zu leicht“ wertet.
+          - text: Das wäre ein Schlag ins Gesicht.
+            correct: false
+            info: Ein Bild, das urteilt.
+      - type: ordering
+        id: ko-steigern
+        text: Ordne die Argumente für einen Kommentar, vom schwächsten zum stärksten.
+        explanation: "Wer steigert, endet auf dem, was am meisten zählt: Sicherheit vor Bequemlichkeit."
+        items:
+          - Am Wochenende ist das Bad sowieso voll.
+          - Der Verein kann unter der Woche nicht trainieren.
+          - Kinder lernen ohne Unterrichtszeit nicht schwimmen.
+      - type: single-choice
+        id: ko-schluss
+        text: Welcher Schluss passt zum Kommentar?
+        explanation: Ein Schluss spitzt zu und bringt nichts Neues.
+        options:
+          - text: Übrigens ist auch die Bibliothek oft geschlossen.
+            correct: false
+            info: Das ist ein neues Thema.
+          - text: Wer jetzt schließt, spart am Ende an der Sicherheit.
+            correct: true
+            info: Er spitzt die Argumente zu.
+          - text: Alles hat eben seine Vorteile und auch Nachteile.
+            correct: false
+            info: Er bezieht keine Position.
+      - type: vue-component
+        id: ko-fahrplan
+        component: Schreibfahrplan
+        props:
+          schreibformen:
+            data: schreibformen-kommentar
+          anzahl: 5
+          texte:
+            aufgabe: An welche Station gehört jede Karte?
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - nr: 1
+                name: Ziel und Adressat
+                frage: Für wen schreibe ich, und wozu?
+              - nr: 2
+                name: Plan
+                frage: Welche Ideen brauche ich, und in welcher Reihenfolge?
+              - nr: 3
+                name: Schreiben
+                frage: Wie sage ich meinen Plan in Sätzen?
+              - nr: 4
+                name: Überarbeiten
+                frage: Erfüllt mein Text jede Frage der Checkliste?
+            vorrat: Schritte
+            station: Station {nr}, {name}, {n} Karten
+            leer: Noch keine Karte
+            gelegt: liegt an Station {nr}
+            zurueck: Zurücklegen
+            unbeantwortet: Lege jede Karte an eine Station.
+            falsch: "„{karte}“ gehört nicht an Station {gewaehltNr} ({gewaehltName}). Dort fragst du: {gewaehltFrage}"
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                position: 1
+                ordnen: 2
+                leser: 1
+                neu: 4
+                spitze: 3
+          rejected:
+            - seed: 1
+              answer:
+                position: 3
+                ordnen: 2
+                leser: 1
+                neu: 4
+                spitze: 3
+  - type: section
+    id: schreiben
+    title: Dein Kommentar
+    blocks:
+      - type: open-task
+        id: ko-offen
+        task: "Schreib einen Kommentar zur erfundenen Meldung: „Die Stadt will im Zentrum freitags keine Autos zulassen.“"
+        points:
+          - text: Der Anlass steht in einem Satz ohne Wertung.
+            source: /urteilen/kommentar/#prinzip
+          - text: Deine Position ist deutlich.
+            source: /urteilen/kommentar/#prinzip
+          - text: Die Argumente steigern sich, ein Gegenargument ist entkräftet.
+            source: /urteilen/kommentar/#prinzip
+          - text: Der Schluss ist zugespitzt und bringt nichts Neues.
+            source: /urteilen/kommentar/#prinzip
+        solution: |-
+          Freitags soll das Zentrum autofrei werden. Das ist ein Schritt, den die Stadt wagen sollte.
+
+          Weniger Lärm macht den Marktplatz zum Treffpunkt. Wichtiger noch: Kinder kommen sicher über die Straße.
+
+          Die Geschäfte fürchten um Kundschaft. Doch wer zu Fuß bummelt, bleibt länger, und am Rand gibt es Parkplätze.
+
+          Am Ende zählt, wem die Stadt gehört: den Autos oder den Menschen.

@@ -1,0 +1,223 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Eine Rezension schreiben
+description: Angaben, Inhalt ohne Ende, begründetes Urteil und Empfehlung.
+competencies:
+  - rezension
+scope: "Eine Rezension: Angaben zum Werk, knapper Inhalt ohne Ende, Urteil nach Kriterien (Figuren, Spannung, Sprache,
+  Gestaltung) mit Begründung und Beispiel, Empfehlung. Inhalt und Urteil bleiben getrennt."
+blocks:
+  - type: section
+    id: einstieg
+    title: Lies zuerst
+    blocks:
+      - type: text
+        text: Eine Rezension hilft anderen zu entscheiden. Sie erzählt kurz den Inhalt und begründet dann das Urteil.
+          Danach kannst du begründen statt nur zu schwärmen.
+      - type: vue-component
+        id: re-lesen
+        component: TextReader
+        props:
+          id: re-lesen
+          name: Rezension zum erfundenen Roman „Der Leuchtturm der leisen Wörter“
+          categories:
+            - id: inhalt
+              name: Inhalt
+            - id: urteil
+              name: Urteil
+          text:
+            file: rezension-leuchtturm
+          credit:
+            file: rezension-leuchtturm
+            as: credit
+        nojs:
+          file: rezension-leuchtturm
+      - type: single-choice
+        id: re-start
+        text: Was ist in dieser Rezension ein Urteil und keine Inhaltsangabe?
+        explanation: Der Inhalt erzählt, was geschieht. Das Urteil sagt, wie gut es gemacht ist.
+        options:
+          - text: Die Figuren überzeugen, weil Mira auch Fehler macht.
+            correct: true
+            info: Hier wird bewertet und begründet.
+          - text: Die Schülerin Mira zieht auf eine kleine Insel.
+            correct: false
+            info: Das erzählt die Handlung.
+          - text: Ein alter Leuchtturmwärter schreibt nur noch Briefe.
+            correct: false
+            info: Auch das gehört zum Inhalt.
+  - type: section
+    id: prinzip
+    title: Kriterien, Begründung, Beispiel
+    blocks:
+      - type: table
+        caption: Ein Urteil hat drei Teile
+        header:
+          - Teil
+          - Frage
+          - Hier
+        rowHeaders: true
+        rows:
+          - - Kriterium
+            - Worauf schaust du?
+            - Sprache
+          - - Begründung
+            - Warum so?
+            - kurze Sätze
+          - - Beispiel
+            - Wo merkt man das?
+            - beim ersten Brief
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text:
+              "Verrate das Ende nicht. „Spannend“ allein ist kein Urteil: sag, was spannend macht. Am Schluss empfiehlst
+              du oder rätst ab, und für wen."
+  - type: section
+    id: ueben
+    title: Üben
+    blocks:
+      - type: vue-component
+        id: re-mark
+        component: MarkingExercise
+        props:
+          text:
+            file: rezension-leuchtturm
+          credit:
+            file: rezension-leuchtturm
+            as: credit
+          tasks:
+            - task: Markiere die Schwäche, die genannt wird.
+              category: Kritik
+              passages:
+                - Drei Kapitel lang passiert fast nur Wetter, und die Spannung sinkt.
+              share: 0.5
+            - task: Markiere die Empfehlung.
+              category: Empfehlung
+              passages:
+                - Trotzdem lohnt sich das Buch für alle, die stille Geschichten mögen.
+              share: 0.5
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - from: 63
+                  to: 73
+          rejected:
+            - seed: 1
+              answer:
+                - from: 0
+                  to: 0
+      - type: single-choice
+        id: re-begruendet
+        text: Welches Urteil ist begründet?
+        explanation: Ohne „weil“ und Beispiel bleibt es Schwärmen.
+        options:
+          - text: Total spannend und wirklich das beste Buch überhaupt!
+            correct: false
+            info: Nur Schwärmen ohne Grund.
+          - text: Ich habe es in zwei Tagen gelesen, mehr sage ich nicht.
+            correct: false
+            info: Das Tempo begründet nichts.
+          - text: Spannend, weil man erst im dritten Brief erfährt, wer schreibt.
+            correct: true
+            info: Kriterium, Grund und Stelle sind da.
+      - type: matching
+        id: re-kriterien
+        text: Zu welchem Kriterium gehört der Satz?
+        explanation: Frag, worüber der Satz spricht.
+        pairs:
+          - left: „Mira macht Fehler und lernt daraus.“
+            right: Figuren
+          - left: „Man will wissen, wer die Briefe schickt.“
+            right: Spannung
+          - left: „Die Sätze klingen wie Wellen.“
+            right: Sprache
+          - left: „Die Karte der Insel vorn hilft beim Lesen.“
+            right: Gestaltung
+      - type: single-choice
+        id: re-ende
+        text: Welcher Satz verrät das Ende?
+        explanation: Eine Rezension hört vor der Auflösung auf.
+        options:
+          - text: Lange weiß Mira nicht, wer die Briefe schickt.
+            correct: false
+            info: Das baut Spannung auf, ohne zu lösen.
+          - text: Der Wärter lebt allein am äußersten Rand der Insel.
+            correct: false
+            info: Das gehört zur Ausgangslage.
+          - text: Am Schluss entpuppt sich der Wärter als Miras Großvater.
+            correct: true
+            info: Das ist die Auflösung.
+      - type: vue-component
+        id: re-fahrplan
+        component: Schreibfahrplan
+        props:
+          schreibformen:
+            data: schreibformen-rezension
+          anzahl: 5
+          texte:
+            aufgabe: An welche Station gehört jede Karte?
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - nr: 1
+                name: Ziel und Adressat
+                frage: Für wen schreibe ich, und wozu?
+              - nr: 2
+                name: Plan
+                frage: Welche Ideen brauche ich, und in welcher Reihenfolge?
+              - nr: 3
+                name: Schreiben
+                frage: Wie sage ich meinen Plan in Sätzen?
+              - nr: 4
+                name: Überarbeiten
+                frage: Erfüllt mein Text jede Frage der Checkliste?
+            vorrat: Schritte
+            station: Station {nr}, {name}, {n} Karten
+            leer: Noch keine Karte
+            gelegt: liegt an Station {nr}
+            zurueck: Zurücklegen
+            unbeantwortet: Lege jede Karte an eine Station.
+            falsch: "„{karte}“ gehört nicht an Station {gewaehltNr} ({gewaehltName}). Dort fragst du: {gewaehltFrage}"
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                kriterien: 2
+                beispiele: 2
+                wer: 1
+                tipp: 4
+                urteil: 3
+          rejected:
+            - seed: 1
+              answer:
+                kriterien: 1
+                beispiele: 2
+                wer: 1
+                tipp: 4
+                urteil: 3
+  - type: section
+    id: schreiben
+    title: Deine Rezension
+    blocks:
+      - type: open-task
+        id: re-offen
+        task: Schreib eine Rezension zu einem Buch, Film oder Spiel, das du kennst oder dir ausdenkst. Trenne Inhalt
+          und Urteil.
+        points:
+          - text: Titel und wer das Werk gemacht hat stehen da.
+            source: /urteilen/rezension/#prinzip
+          - text: Der Inhalt ist kurz und verrät das Ende nicht.
+            source: /urteilen/rezension/#prinzip
+          - text: Zwei Kriterien haben je Begründung und Beispiel.
+            source: /urteilen/rezension/#prinzip
+          - text: Am Schluss steht eine klare Empfehlung.
+            source: /urteilen/rezension/#prinzip
+        solution: |-
+          Der Roman „Der Leuchtturm der leisen Wörter“ von N. Kaya (erfunden) erzählt von Mira, die auf einer Insel Briefe von Unbekannten findet.
+
+          Gelungen ist die Sprache: Die kurzen Sätze klingen wie Wellen, etwa beim ersten Brief. Auch Mira überzeugt, weil sie Fehler macht und daraus lernt. Schwächer ist die Mitte, in der drei Kapitel lang wenig passiert.
+
+          Ich empfehle das Buch allen, die stille Geschichten mögen.

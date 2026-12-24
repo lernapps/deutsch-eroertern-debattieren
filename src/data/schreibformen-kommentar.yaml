@@ -1,0 +1,44 @@
+# Schreibfahrplan (K-01) des Kommentars.
+- id: kommentar
+  name: Kommentar
+  checkliste:
+    - Ist der Anlass in einem Satz klar?
+    - Steht deine Position deutlich da?
+    - Sind die Argumente gesteigert, das stärkste am Ende?
+    - Ist ein Gegenargument entkräftet?
+    - Sitzt der Schluss zugespitzt, ohne neues Argument?
+  auftraege:
+    - id: bad
+      anlass: Der Stadtrat berät, ob das Hallenbad nur noch am Wochenende öffnet.
+      adressat: Leserinnen und Leser der Stadtzeitung
+      schreibform: Kommentar
+  karten:
+    - id: leser
+      text: Ich kläre, wen ich überzeugen will.
+      stationen:
+        - 1
+    - id: position
+      text: Ich entscheide, was ich für richtig halte.
+      stationen:
+        - 1
+        - 2
+    - id: ordnen
+      text: Ich ordne die Argumente, sodass das stärkste zuletzt kommt.
+      stationen:
+        - 2
+    - id: anlass
+      text: Ich nenne zuerst in einem Satz, was passiert ist.
+      stationen:
+        - 3
+    - id: spitze
+      text: Ich schreibe einen zugespitzten Schlusssatz.
+      stationen:
+        - 3
+    - id: nachricht
+      text: Ich prüfe, ob Meinung und Meldung getrennt sind.
+      stationen:
+        - 4
+    - id: neu
+      text: Ich streiche Argumente, die erst im Schluss neu auftauchen.
+      stationen:
+        - 4

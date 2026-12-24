@@ -1,0 +1,333 @@
+# Streitfragen für den Modus dialektik (K-10), dieselben Argumente wie gliederungen.yaml. Alle Zahlen und Personen sind erfunden.
+- id: handy
+  frage: Sollen Smartphones in der Pause verboten sein?
+  pro: Ja.
+  contra: Nein.
+  bausteine:
+    - id: handy-p1
+      text: Viele Tische wären in der Pause etwas aufgeräumter.
+      typ: begruendung
+      seite: pro
+      argumentId: handy-p1
+      gewicht: 1
+      warum: Es betrifft viele, aber nur ein wenig die Ordnung.
+    - id: handy-p2
+      text: In jeder Klasse würde man wieder miteinander reden, statt auf Bildschirme zu schauen.
+      typ: begruendung
+      seite: pro
+      argumentId: handy-p2
+      gewicht: 2
+      warum: Das betrifft viele und verändert die ganze Pause.
+    - id: handy-p3
+      text: Laut einer Befragung an unserer Schule fühlen sich 40 von 120 Befragten durch heimliche Fotos belästigt.
+      typ: begruendung
+      seite: pro
+      argumentId: handy-p3
+      gewicht: 3
+      warum: Es geht um den Schutz vieler, und eine Befragung belegt es.
+    - id: handy-c1
+      text: Manche möchten in der Pause Musik hören.
+      typ: begruendung
+      seite: contra
+      argumentId: handy-c1
+      gewicht: 1
+      warum: Das betrifft einzelne und lässt sich leicht anders lösen.
+    - id: handy-c2
+      text: Viele brauchen das Handy, um den Vertretungsplan zu sehen.
+      typ: begruendung
+      seite: contra
+      argumentId: handy-c2
+      gewicht: 2
+      warum: Das betrifft viele jeden Tag.
+    - id: handy-c3
+      text: Laut der Schulsanitäterin könnten viele Kinder in Notfällen ihre Eltern nicht mehr schnell erreichen.
+      typ: begruendung
+      seite: contra
+      argumentId: handy-c3
+      gewicht: 3
+      warum: Es geht um die Sicherheit vieler, und eine Fachperson belegt es.
+- id: beginn
+  frage: Soll die Schule später beginnen?
+  pro: Ja.
+  contra: Nein.
+  bausteine:
+    - id: beginn-p1
+      text: Einige könnten etwas gemütlicher frühstücken.
+      typ: begruendung
+      seite: pro
+      argumentId: beginn-p1
+      gewicht: 1
+      warum: Es betrifft nur einige und ist bloß angenehm.
+    - id: beginn-p2
+      text: Viele Busse wären leerer, weil nicht alle gleichzeitig fahren.
+      typ: begruendung
+      seite: pro
+      argumentId: beginn-p2
+      gewicht: 2
+      warum: Das betrifft viele Fahrten jeden Morgen.
+    - id: beginn-p3
+      text: "Wer ausgeschlafen ist, lernt besser: In einer Befragung an unserer Schule gaben 70 von 100 an, vor neun
+        Uhr manchmal einzunicken."
+      typ: begruendung
+      seite: pro
+      argumentId: beginn-p3
+      gewicht: 3
+      warum: Es geht ums Lernen fast aller, und eine Befragung belegt es.
+    - id: beginn-c1
+      text: Einige stehen gern früh auf.
+      typ: begruendung
+      seite: contra
+      argumentId: beginn-c1
+      gewicht: 1
+      warum: Das betrifft einzelne.
+    - id: beginn-c2
+      text: Der Nachmittag wird für viele kürzer.
+      typ: begruendung
+      seite: contra
+      argumentId: beginn-c2
+      gewicht: 2
+      warum: Das betrifft viele und ihre Freizeit.
+    - id: beginn-c3
+      text: Viele Eltern könnten ihre jüngeren Kinder nicht mehr vor der Arbeit zur Schule bringen.
+      typ: begruendung
+      seite: contra
+      argumentId: beginn-c3
+      gewicht: 3
+      warum: "Die Folge ist schwer: Kleine Kinder wären morgens allein."
+- id: garten
+  frage: Soll unsere Schule einen Garten anlegen?
+  pro: Ja.
+  contra: Nein.
+  bausteine:
+    - id: garten-p1
+      text: Der Hof sähe freundlicher aus.
+      typ: begruendung
+      seite: pro
+      argumentId: garten-p1
+      gewicht: 1
+      warum: Das ist eine Frage des Geschmacks.
+    - id: garten-p2
+      text: Viele Klassen könnten dort Biologie draußen lernen.
+      typ: begruendung
+      seite: pro
+      argumentId: garten-p2
+      gewicht: 2
+      warum: Das betrifft viele Klassen und ihren Unterricht.
+    - id: garten-p3
+      text: Laut einer Befragung an unserer Schule leidet jede zweite Person unter Stress und wünscht sich einen ruhigen
+        Ort im Grünen.
+      typ: begruendung
+      seite: pro
+      argumentId: garten-p3
+      gewicht: 3
+      warum: Es geht um die Gesundheit vieler, und eine Befragung belegt es.
+    - id: garten-c1
+      text: Manche mögen keine Erde an den Händen.
+      typ: begruendung
+      seite: contra
+      argumentId: garten-c1
+      gewicht: 1
+      warum: Das betrifft einzelne und lässt sich mit Handschuhen lösen.
+    - id: garten-c2
+      text: In den Ferien müsste jemand gießen, und bisher hat sich niemand gemeldet.
+      typ: begruendung
+      seite: contra
+      argumentId: garten-c2
+      gewicht: 2
+      warum: Das betrifft alle, die mitmachen, und das ganze Projekt.
+    - id: garten-c3
+      text: Die Fläche ist der einzige Fluchtweg aus dem Werkraum.
+      typ: begruendung
+      seite: contra
+      argumentId: garten-c3
+      gewicht: 3
+      warum: Es geht um die Sicherheit aller.
+- id: kleidung
+  frage: Soll es an unserer Schule einheitliche Kleidung geben?
+  pro: Ja.
+  contra: Nein.
+  bausteine:
+    - id: kleidung-p1
+      text: Morgens ginge das Anziehen schneller.
+      typ: begruendung
+      seite: pro
+      argumentId: kleidung-p1
+      gewicht: 1
+      warum: Das spart nur wenige Minuten.
+    - id: kleidung-p2
+      text: Markenkleidung würde in der Schule kaum noch eine Rolle spielen.
+      typ: begruendung
+      seite: pro
+      argumentId: kleidung-p2
+      gewicht: 2
+      warum: Das betrifft viele und das Klima in den Klassen.
+    - id: kleidung-p3
+      text: "Eine Befragung an unserer Schule zeigt: Jede dritte Person wurde schon wegen ihrer Kleidung ausgelacht."
+      typ: begruendung
+      seite: pro
+      argumentId: kleidung-p3
+      gewicht: 3
+      warum: Es geht um verletzende Folgen für viele, und eine Befragung belegt es.
+    - id: kleidung-c1
+      text: Einige finden die Farbe unschön.
+      typ: begruendung
+      seite: contra
+      argumentId: kleidung-c1
+      gewicht: 1
+      warum: Das ist Geschmack einzelner.
+    - id: kleidung-c2
+      text: Viele zeigen mit Kleidung, wer sie sind.
+      typ: begruendung
+      seite: contra
+      argumentId: kleidung-c2
+      gewicht: 2
+      warum: Das betrifft viele persönlich.
+    - id: kleidung-c3
+      text: Laut einer Befragung an unserer Schule könnte sich jede dritte Familie die zusätzliche Kleidung nur schwer
+        leisten.
+      typ: begruendung
+      seite: contra
+      argumentId: kleidung-c3
+      gewicht: 3
+      warum: Geld, das vielen Familien fehlen würde, und eine Befragung belegt es.
+- id: mensa
+  frage: Soll es in der Mensa einen Tag ohne Fleisch geben?
+  pro: Ja.
+  contra: Nein.
+  bausteine:
+    - id: mensa-p1
+      text: Die Küche könnte neue Rezepte ausprobieren.
+      typ: begruendung
+      seite: pro
+      argumentId: mensa-p1
+      gewicht: 1
+      warum: Das ist schön für die Küche, aber wenig entscheidend.
+    - id: mensa-p2
+      text: Viele lernen Gerichte kennen, die sie noch nie probiert haben.
+      typ: begruendung
+      seite: pro
+      argumentId: mensa-p2
+      gewicht: 2
+      warum: Das betrifft viele.
+    - id: mensa-p3
+      text: Laut der Ernährungsberaterin essen Kinder an unserer Schule zu wenig Gemüse.
+      typ: begruendung
+      seite: pro
+      argumentId: mensa-p3
+      gewicht: 3
+      warum: Es geht um die Gesundheit vieler, und eine Fachperson belegt es.
+    - id: mensa-c1
+      text: Manche essen nun einmal gern Schnitzel.
+      typ: begruendung
+      seite: contra
+      argumentId: mensa-c1
+      gewicht: 1
+      warum: Das betrifft Vorlieben einzelner.
+    - id: mensa-c2
+      text: Viele würden an diesem Tag lieber beim Bäcker essen.
+      typ: begruendung
+      seite: contra
+      argumentId: mensa-c2
+      gewicht: 2
+      warum: Das betrifft viele und die Mensa.
+    - id: mensa-c3
+      text: Laut einer Befragung an unserer Schule würde jede dritte Person an diesem Tag gar nichts Warmes essen.
+      typ: begruendung
+      seite: contra
+      argumentId: mensa-c3
+      gewicht: 3
+      warum: Es geht um die Gesundheit vieler, und eine Befragung belegt es.
+- id: hausaufgaben
+  frage: Sollen Hausaufgaben abgeschafft werden?
+  pro: Ja.
+  contra: Nein.
+  bausteine:
+    - id: hausaufgaben-p1
+      text: Die Schultasche wäre ein bisschen leichter.
+      typ: begruendung
+      seite: pro
+      argumentId: hausaufgaben-p1
+      gewicht: 1
+      warum: Das bringt nur wenig.
+    - id: hausaufgaben-p2
+      text: Viele hätten am Nachmittag Zeit für Sport und Freunde.
+      typ: begruendung
+      seite: pro
+      argumentId: hausaufgaben-p2
+      gewicht: 2
+      warum: Das betrifft viele jeden Tag.
+    - id: hausaufgaben-p3
+      text: Laut einer Befragung an unserer Schule hat jede zweite Person zu Hause keinen ruhigen Arbeitsplatz.
+      typ: begruendung
+      seite: pro
+      argumentId: hausaufgaben-p3
+      gewicht: 3
+      warum: Es geht um gleiche Chancen für viele, und eine Befragung belegt es.
+    - id: hausaufgaben-c1
+      text: Manche üben abends gern.
+      typ: begruendung
+      seite: contra
+      argumentId: hausaufgaben-c1
+      gewicht: 1
+      warum: Das betrifft einzelne.
+    - id: hausaufgaben-c2
+      text: Viele Eltern sehen dann nicht mehr, was in der Schule gelernt wird.
+      typ: begruendung
+      seite: contra
+      argumentId: hausaufgaben-c2
+      gewicht: 2
+      warum: Das betrifft viele Familien.
+    - id: hausaufgaben-c3
+      text: Ohne Üben vergisst man neuen Stoff schnell, und die Noten aller könnten sinken.
+      typ: begruendung
+      seite: contra
+      argumentId: hausaufgaben-c3
+      gewicht: 3
+      warum: Die Folge ist schwer und trifft das Lernen aller.
+- id: fluegel
+  frage: Sollen Schulranzen Flügel bekommen?
+  pro: Ja.
+  contra: Nein.
+  bausteine:
+    - id: fluegel-p1
+      text: Man sieht von oben die Schule.
+      typ: begruendung
+      seite: pro
+      argumentId: fluegel-p1
+      gewicht: 1
+      warum: Das ist nur ein schöner Anblick.
+    - id: fluegel-p2
+      text: Der Schulweg wird für viele kürzer.
+      typ: begruendung
+      seite: pro
+      argumentId: fluegel-p2
+      gewicht: 2
+      warum: Das betrifft viele Wege jeden Tag.
+    - id: fluegel-p3
+      text: Die Rücken der Kinder werden entlastet.
+      typ: begruendung
+      seite: pro
+      argumentId: fluegel-p3
+      gewicht: 3
+      warum: Es geht um die Gesundheit aller Kinder.
+    - id: fluegel-c1
+      text: Die Flügel passen nicht in jeden Spind.
+      typ: begruendung
+      seite: contra
+      argumentId: fluegel-c1
+      gewicht: 1
+      warum: Das betrifft nur den Stauraum.
+    - id: fluegel-c2
+      text: Viele müssten erst monatelang das Fliegen lernen.
+      typ: begruendung
+      seite: contra
+      argumentId: fluegel-c2
+      gewicht: 2
+      warum: Das kostet viele sehr viel Zeit.
+    - id: fluegel-c3
+      text: Viele Kinder könnten abstürzen und sich schwer verletzen.
+      typ: begruendung
+      seite: contra
+      argumentId: fluegel-c3
+      gewicht: 3
+      warum: Es geht um die Gesundheit vieler.

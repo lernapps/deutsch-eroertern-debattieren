@@ -1,0 +1,10 @@
+# Meldungen der Gespraechsszene (Leitung).
+- regelFrage: Was tut die Person dabei?
+  satzFrage: Was sagt die Person jetzt?
+  grundFrage: Warum hilft das?
+  gewaehlt: ausgewählt
+  unbeantwortet: Wähle eine Sprechblase und eine Art.
+  falschZeile: "{hinweis}"
+  falschRegel: Die Blase stimmt. Frag, was {wer} dabei mit dem Gespräch macht.
+  falschSatz: "{hinweis}"
+  falschGrund: Der Satz passt. Sieh dir noch einmal an, was er im Gespräch bewirkt.

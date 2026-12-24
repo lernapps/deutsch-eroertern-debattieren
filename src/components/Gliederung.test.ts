@@ -5,6 +5,8 @@ const arg = (id: string, seite: string, gewicht: number) => ({ id, text: id, sei
 const themen: Thema[] = [1, 2, 3].map((n) => ({
   id: `t${n}`,
   frage: "F?",
+  frageProW: "WP?",
+  frageContraW: "WC?",
   einleitung: "E",
   schluss: "S",
   argumente: ["pro", "contra"].flatMap((s) => [1, 2, 3].map((g) => arg(`${s}${g}`, s, g))),

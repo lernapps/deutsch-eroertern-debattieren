@@ -1,0 +1,191 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Aus Material schreiben
+description: Zitieren, wiedergeben und das eigene Urteil behalten.
+competencies:
+  - materialgestuetzt-argumentieren
+scope: "Aus einem Materialpaket schreiben: wörtlich zitieren oder mit eigenen Worten wiedergeben, Quelle nennen,
+  eigenes Urteil erkennbar."
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier zuerst
+    blocks:
+      - type: text
+        text: Du hast Belege gezogen. Jetzt webst du sie in deinen Text, ohne fremde Sätze als deine auszugeben.
+      - type: table
+        caption: "Material zur Frage: Soll die Mittagspause länger werden?"
+        header:
+          - Quelle
+          - Inhalt
+        rowHeaders: true
+        rows:
+          - - M1 Umfrage an der Schule (erfunden)
+            - "82 von 200 Befragten sagen: Ich habe in der Mittagspause keine Zeit, in Ruhe zu essen."
+          - - M2 Schulärztin Dr. Aydın, Gespräch in der Schülerzeitung (erfunden)
+            - „Wer sich mittags bewegt, kann sich danach besser konzentrieren.“
+          - - M3 Leserbrief eines Vaters (erfunden)
+            - „Kommen die Kinder später heim, fällt für viele das Training im Verein weg.“
+          - - M4 Fahrplan der Linie 7 (erfunden)
+            - Der letzte Schulbus fährt um 15.45 Uhr. Bei längerer Pause endet der Unterricht um 15.55 Uhr.
+      - type: single-choice
+        id: am-start
+        text: Welcher Satz gibt M2 sinngemäß und richtig wieder?
+        explanation: "Wiedergabe heißt: eigene Worte, gleicher Inhalt, Quelle vorne."
+        options:
+          - text: Laut M2 lernt man nach einer Bewegungspause leichter.
+            correct: true
+            info: Eigene Worte, gleicher Inhalt, Quelle genannt.
+          - text: Wer sich mittags bewegt, kann sich danach besser konzentrieren.
+            correct: false
+            info: Das ist wörtlich übernommen, ohne Zeichen und Quelle.
+          - text: Laut M2 wird man durch Bewegung viel klüger als alle anderen.
+            correct: false
+            info: Das sagt M2 nicht. Die Aussage ist aufgeblasen.
+  - type: section
+    id: prinzip
+    title: Zitat, Wiedergabe, eigenes Urteil
+    blocks:
+      - type: table
+        caption: Drei Sorten Sätze im Text
+        header:
+          - Sorte
+          - Beispiel
+        rowHeaders: true
+        rows:
+          - - Zitat
+            - Die Schulärztin meint, man könne sich „danach besser konzentrieren“ (M2).
+          - - Wiedergabe
+            - Laut M1 fehlt vielen die Zeit zum Essen.
+          - - eigenes Urteil
+            - Deshalb halte ich eine längere Pause für richtig.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Aus dem Text muss klar sein, was aus dem Material stammt und was du meinst. Das eigene Urteil steht
+              am Schluss in eigenen Worten.
+      - type: example
+        title: Ein Absatz aus Material
+        blocks:
+          - type: text
+            text: "„Für eine längere Pause spricht, dass viele nicht in Ruhe essen können: In der Umfrage sagen 82 von
+              200, ihnen fehle die Zeit (M1). Das halte ich für ernst, denn ohne Essen lernt man schlecht.“"
+  - type: section
+    id: ueben
+    title: Selbst üben
+    blocks:
+      - type: multiple-choice
+        id: am-zeichen
+        text: Welche Sätze sind richtig gekennzeichnet?
+        explanation: Wörtliches braucht Anführungszeichen und Quelle, Wiedergabe braucht die Quelle.
+        options:
+          - text: Ein Vater schreibt, das Training falle „für viele“ weg (M3).
+            correct: true
+            info: Zitat in Anführungszeichen mit Quelle.
+          - text: Laut M4 fährt der letzte Bus um 15.45 Uhr.
+            correct: true
+            info: Wiedergabe mit Quelle.
+          - text: Das Training im Verein fällt dann für viele Kinder weg.
+            correct: false
+            info: Aus M3 übernommen, aber keine Quelle.
+          - text: „Wer sich bewegt, ist besser“, das ist doch klar.
+            correct: false
+            info: Zitat ohne Quelle, und der Wortlaut stimmt nicht.
+      - type: ordering
+        id: am-absatz
+        text: Bring den Absatz aus Material in die richtige Reihenfolge.
+        explanation: Begründung, Beleg mit Quelle, Abwägung, Urteil.
+        items:
+          - Gegen eine längere Pause spricht der Heimweg.
+          - Der letzte Schulbus fährt nämlich um 15.45 Uhr, der Unterricht endete aber erst um 15.55 Uhr (M4).
+          - Das wiegt schwer, weil Kinder sonst festsitzen.
+          - Deshalb müsste zuerst der Fahrplan geändert werden.
+      - type: vue-component
+        id: am-fahrplan
+        component: Schreibfahrplan
+        props:
+          schreibformen:
+            data: schreibformen-material
+          anzahl: 5
+          texte:
+            aufgabe: An welche Station gehört jede Karte?
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - nr: 1
+                name: Ziel und Adressat
+                frage: Für wen schreibe ich, und wozu?
+              - nr: 2
+                name: Plan
+                frage: Welche Ideen brauche ich, und in welcher Reihenfolge?
+              - nr: 3
+                name: Schreiben
+                frage: Wie sage ich meinen Plan in Sätzen?
+              - nr: 4
+                name: Überarbeiten
+                frage: Erfüllt mein Text jede Frage der Checkliste?
+            vorrat: Schritte
+            station: Station {nr}, {name}, {n} Karten
+            leer: Noch keine Karte
+            gelegt: liegt an Station {nr}
+            zurueck: Zurücklegen
+            unbeantwortet: Lege jede Karte an eine Station.
+            falsch: "„{karte}“ gehört nicht an Station {gewaehltNr} ({gewaehltName}). Dort fragst du: {gewaehltFrage}"
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                sichten: 2
+                gliedern: 2
+                wer: 1
+                urteil: 4
+                wieder: 3
+          rejected:
+            - seed: 1
+              answer:
+                sichten: 1
+                gliedern: 2
+                wer: 1
+                urteil: 4
+                wieder: 3
+      - type: single-choice
+        id: am-urteil
+        text: "Ein Text reiht nur Wiedergaben aneinander: „Laut M1 … Laut M2 … Laut M3 …“. Was fehlt?"
+        explanation: Material stützt Argumente, das Urteil kommt von dir.
+        options:
+          - text: Noch mehr Material, damit es länger wird.
+            correct: false
+            info: Mehr Material ersetzt kein Urteil.
+          - text: Ein eigenes Urteil, das die Materialien abwägt.
+            correct: true
+            info: Ohne Urteil ist der Text nur eine Sammlung.
+          - text: Ein Wort wie „total“ vor jedem Argument.
+            correct: false
+            info: Verstärker sind kein Urteil.
+  - type: section
+    id: schreiben
+    title: Dein Text aus Material
+    blocks:
+      - type: open-task
+        id: am-offen
+        task:
+          Schreib einen argumentierenden Text zur Frage „Soll die Mittagspause länger werden?“ für die Schulkonferenz.
+          Nutze mindestens drei Materialien, eines für jede Seite, und entscheide am Schluss.
+        points:
+          - text: Jedes genutzte Material stützt ein Argument.
+            source: /material/sichten/#prinzip
+          - text: Zitate stehen in Anführungszeichen, Wiedergaben nennen die Quelle.
+            source: /material/aus-material-schreiben/#prinzip
+          - text: Bei jedem Beleg steht M1 bis M4.
+            source: /material/sichten/#prinzip
+          - text: Dein eigenes Urteil ist am Schluss erkennbar und begründet.
+            source: /material/aus-material-schreiben/#prinzip
+        solution: |-
+          Seit Wochen wird über eine längere Mittagspause gestritten. Soll sie kommen?
+
+          Dagegen spricht der Heimweg: Der letzte Schulbus fährt um 15.45 Uhr, der Unterricht endete erst um 15.55 Uhr (M4). Außerdem schreibt ein Vater, für viele falle das Training weg (M3).
+
+          Dem steht entgegen, dass laut Umfrage 82 von 200 Befragten die Zeit zum Essen fehlt (M1). Die Schulärztin meint, man könne sich nach Bewegung „danach besser konzentrieren“ (M2).
+
+          Schwerer wiegt für mich das Lernen. Die Pause sollte länger werden, wenn der Bus zehn Minuten später fährt.

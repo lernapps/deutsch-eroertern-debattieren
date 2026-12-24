@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Mit Material argumentieren
+summary: Belege kommen aus Texten und Tabellen und tragen ihre Quelle.
+pages:
+  - das-brauchst-du
+  - sichten
+  - aus-material-schreiben

@@ -1,0 +1,177 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Eine lineare Erörterung schreiben
+description: Vom Plan zum Text und die Checkliste zum Überarbeiten.
+competencies:
+  - lineare-eroerterung
+scope: Eine lineare Erörterung in vier Stationen schreiben und mit einer Checkliste aus fünf Fragen überarbeiten.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier zuerst
+    blocks:
+      - type: text
+        text: Du hast Gliederung, Einleitung, Überleitungen und Schluss geübt. Jetzt schreibst du alles am Stück. Danach
+          weißt du, was du in welcher Reihenfolge tust.
+      - type: multiple-choice
+        id: ls-vorher
+        text: Was erledigst du, bevor du den ersten Satz der Erörterung schreibst?
+        explanation: Ziel und Plan kommen vor dem Schreiben. Überarbeiten kommt danach.
+        options:
+          - text: Die Frage lesen und klären, wen ich überzeugen will.
+            correct: true
+            info: Das ist Station 1.
+          - text: Argumente sammeln, gewichten und gliedern.
+            correct: true
+            info: Das ist Station 2.
+          - text: Die Rechtschreibung des ganzen Textes prüfen.
+            correct: false
+            info: Geprüft wird, was schon dasteht.
+          - text: Einen schönen Schlusssatz auswendig lernen.
+            correct: false
+            info: Der Schluss entsteht aus deinen Argumenten.
+  - type: section
+    id: prinzip
+    title: Der Schreibfahrplan
+    blocks:
+      - type: vue-component
+        component: SchreibfahrplanAnzeige
+        props:
+          auftrag:
+            anlass: Hinter der Turnhalle liegt eine Fläche brach.
+            adressat: die Schulleitung
+            schreibform: lineare Erörterung
+          texte:
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            duBistHier: Du bist hier
+            stationen: &id001
+              - nr: 1
+                name: Ziel und Adressat
+                frage: Für wen schreibe ich, und wozu?
+              - nr: 2
+                name: Plan
+                frage: Welche Ideen brauche ich, und in welcher Reihenfolge?
+              - nr: 3
+                name: Schreiben
+                frage: Wie sage ich meinen Plan in Sätzen?
+              - nr: 4
+                name: Überarbeiten
+                frage: Erfüllt mein Text jede Frage der Checkliste?
+          station: 2
+          planHinweis: Dein Plan ist die Gliederung.
+          checkliste:
+            - Führt die Einleitung zur Frage hin?
+            - Hat jedes Argument Begründung und Beispiel oder Beleg?
+            - Steigt das Gewicht?
+            - Verbinden Überleitungen die Argumente?
+            - Beantwortet der Schluss die Frage?
+        nojs:
+          "Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schreiben, 4 Überarbeiten mit fünf Fragen:
+          Führt die Einleitung zur Frage hin? Hat jedes Argument Begründung und Beispiel oder Beleg? Steigt das Gewicht?
+          Verbinden Überleitungen die Argumente? Beantwortet der Schluss die Frage?"
+      - type: example
+        title: So kann ein Absatz aussehen
+        blocks:
+          - type: text
+            text: |-
+              „Vor allem aber hätten viele einen ruhigen Ort. Denn wer Stress hat, erholt sich im Grünen leichter. Eine Befragung an unserer Schule zeigt, dass jede zweite Person sich so einen Platz wünscht.“
+
+              Überleitung, Begründung, Beleg: So bleibt kein Argument eine bloße Behauptung.
+  - type: section
+    id: ueben
+    title: Fahrplan und Checkliste
+    blocks:
+      - type: vue-component
+        id: ls-fahrplan
+        component: Schreibfahrplan
+        props:
+          schreibformen:
+            data: schreibformen-linear
+          anzahl: 5
+          texte:
+            aufgabe: An welche Station gehört jede Karte?
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen: *id001
+            vorrat: Schritte
+            station: Station {nr}, {name}, {n} Karten
+            leer: Noch keine Karte
+            gelegt: liegt an Station {nr}
+            zurueck: Zurücklegen
+            unbeantwortet: Lege jede Karte an eine Station.
+            falsch: "„{karte}“ gehört nicht an Station {gewaehltNr} ({gewaehltName}). Dort fragst du: {gewaehltFrage}"
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                und-dann: 4
+                nummern: 2
+                stoff: 2
+                leser: 1
+                ausformen: 3
+          rejected:
+            - seed: 1
+              answer:
+                und-dann: 1
+                nummern: 2
+                stoff: 2
+                leser: 1
+                ausformen: 3
+      - type: single-choice
+        id: ls-check1
+        text: „Ein Garten ist gut. Außerdem ist er schön. Vor allem ist er toll.“ Welche Frage der Checkliste verneint
+          dieser Text am deutlichsten?
+        explanation: Überleitungen allein genügen nicht. Ohne Begründung und Beispiel steht nur eine Behauptung da.
+        options:
+          - text: Hat jedes Argument Begründung und Beispiel oder Beleg?
+            correct: true
+            info: Keiner der drei Sätze sagt, warum, oder zeigt es.
+          - text: Verbinden Überleitungen die Argumente?
+            correct: false
+            info: „Außerdem“ und „Vor allem“ sind da.
+          - text: Führt die Einleitung zur Frage hin?
+            correct: false
+            info: Eine Einleitung zeigt der Ausschnitt gar nicht.
+      - type: single-choice
+        id: ls-check2
+        text:
+          "„Ein Garten sieht schön aus. Vor allem aber macht er Arbeit.“ Die Frage ist: Warum ist ein Garten sinnvoll?
+          Was ist falsch?"
+        explanation: In der linearen Erörterung antworten alle Argumente in dieselbe Richtung.
+        options:
+          - text: „Vor allem aber“ darf nie vor einem Argument stehen.
+            correct: false
+            info: Vor dem stärksten Argument ist es richtig.
+          - text: Das zweite Argument spricht dagegen und gehört nicht hinein.
+            correct: true
+            info: Gefragt sind Gründe dafür, dass der Garten sinnvoll ist.
+          - text: Die Überleitung gehört erst in den Schluss.
+            correct: false
+            info: Überleitungen verbinden die Argumente im Hauptteil.
+  - type: section
+    id: schreiben
+    title: Deine Erörterung
+    blocks:
+      - type: open-task
+        id: ls-offen
+        task: Schreib eine lineare Erörterung zur Frage „Welche Vorteile hätte eine Bücherecke in der Pausenhalle?“
+          mit Einleitung, drei Argumenten und Schluss. Überarbeite sie danach mit der Checkliste.
+        points:
+          - text: Die Einleitung führt zur Frage hin, ohne sie zu beantworten.
+            source: /gliedern/einleitung-schluss/#prinzip
+          - text: Jedes Argument hat Begründung und Beispiel oder Beleg.
+            source: /gliedern/lineare-schreiben/#prinzip
+          - text: Die Argumente steigen im Gewicht und sind durch Überleitungen verbunden.
+            source: /gliedern/gliederung/#prinzip
+          - text: Der Schluss beantwortet die Frage und gibt einen Ausblick.
+            source: /gliedern/einleitung-schluss/#prinzip
+        solution: |-
+          In unserer Pausenhalle stehen nur Bänke. Deshalb wird über eine Bücherecke gesprochen. Welche Vorteile hätte sie?
+
+          Zunächst sähe die Halle gemütlicher aus, weil ein Regal und zwei Sitzsäcke den kahlen Raum füllen. Außerdem könnten viele in der Pause in Ruhe lesen, denn die Bibliothek ist mittags geschlossen. So könnte man ein angefangenes Kapitel gleich zu Ende lesen.
+
+          Vor allem aber kämen Kinder an Bücher, die zu Hause keine haben. Eine Befragung an unserer Schule zeigt, dass jede fünfte Person daheim weniger als zehn Bücher hat.
+
+          Eine Bücherecke lohnt sich also besonders für diese Kinder. Ein Tauschregal wäre ein günstiger Anfang.

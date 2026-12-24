@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: ein Buch vorstellen, Nachricht und Kommentar."
+recap:
+  - deutsch/buch-vorstellen
+  - deutsch/nachricht-und-kommentar
+recapTitles:
+  deutsch/buch-vorstellen: Ein Buch vorstellen
+  deutsch/nachricht-und-kommentar: Nachricht und Kommentar
+scope: "Kurze Wiederholung: Buchvorstellung mit Angaben, Inhalt ohne Ende und eigenem Eindruck; Nachricht informiert,
+  Kommentar wertet."
+blocks:
+  - type: text
+    text: Kannst du das schon? **Buch vorstellen:** Ich kann Titel, Autorin oder Autor, Thema und einen Eindruck nennen,
+      ohne das Ende zu verraten. **Nachricht und Kommentar:** Ich kann eine Meldung von einer Meinung unterscheiden.
+  - type: table
+    caption: Zwei Textsorten
+    header:
+      - Textsorte
+      - Ziel
+      - Zeichen
+    rowHeaders: true
+    rows:
+      - - Nachricht
+        - informiert
+        - wer, was, wann, wo
+      - - Kommentar
+        - wertet
+        - „sollte“, „endlich“, „leider“
+  - type: self-test
+    question: Was gehört nicht in eine Buchvorstellung?
+    options:
+      - text: Wer das Buch geschrieben hat und wie es heißt.
+        correct: false
+        info: Ohne das findet es niemand.
+      - text: Wie die Geschichte am Ende ausgeht.
+        correct: true
+        info: Das nimmt anderen die Spannung.
+      - text: Worum es geht, in wenigen Sätzen erzählt.
+        correct: false
+        info: Das hilft beim Aussuchen.

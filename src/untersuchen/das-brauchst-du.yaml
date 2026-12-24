@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Argument, Nachricht und Kommentar, Zusammenfassung."
+recap:
+  - deutsch/argument-aufbauen
+  - deutsch/nachricht-und-kommentar
+  - deutsch/sachtext-zusammenfassen
+recapTitles:
+  deutsch/argument-aufbauen: Aufbau eines Arguments
+  deutsch/nachricht-und-kommentar: Nachricht und Kommentar
+  deutsch/sachtext-zusammenfassen: Sachtext zusammenfassen
+scope: "Kurze Wiederholung: Teile eines Arguments, Unterschied zwischen Nachricht und Kommentar, Sachtext knapp
+  zusammenfassen."
+blocks:
+  - type: text
+    text: Kannst du das schon? **Aufbau eines Arguments:** Ich kann ein Argument aus These, Begründung und Beispiel
+      oder Beleg bauen. **Nachricht und Kommentar:** Ich kann eine Meinung von einer Information unterscheiden. **Sachtext
+      zusammenfassen:** Ich kann das Wichtigste knapp wiedergeben.
+  - type: table
+    caption: Die Teile und ihre Fragen
+    header:
+      - Teil
+      - Frage
+    rowHeaders: true
+    rows:
+      - - These
+        - Was meine ich?
+      - - Begründung
+        - Warum?
+      - - Beispiel oder Beleg
+        - Woran sieht man das?
+      - - Information
+        - Teilt der Satz nur etwas mit?
+  - type: self-test
+    question: Welcher Satz ist eine Meinung und keine Nachricht?
+    options:
+      - text: Die Stadtbücherei öffnet ab Mai nicht mehr am Sonntag.
+        correct: false
+        info: Das teilt nur mit, was geschieht.
+      - text: Die Bücherei hat an fünf Tagen in der Woche geöffnet.
+        correct: false
+        info: Das lässt sich nachzählen.
+      - text: Die Stadt sollte die Bücherei auch sonntags öffnen.
+        correct: true
+        info: „Sollte“ sagt, was die Person will.

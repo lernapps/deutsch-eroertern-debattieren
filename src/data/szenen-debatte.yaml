@@ -1,0 +1,113 @@
+# Szenen mit Regelverstößen (finden).
+- id: z1
+  frage: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel.
+  zeilen:
+    - wer: Leitung
+      text: Erin, du hast eine Minute.
+    - wer: Erin
+      text: Wir sagen Ja, weil Pausen erholen.
+    - wer: Erin
+      text: Und noch ein Punkt, und noch einer, die Uhr ist egal.
+    - wer: Ben
+      text: Wir sagen Nein.
+  zeile: 3
+  regel: zeit
+  hinweis: Wer redet länger, als er darf?
+- id: z2
+  frage: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel.
+  zeilen:
+    - wer: Leitung
+      text: "Die Schlussrede: 30 Sekunden."
+    - wer: Ben
+      text: Wir bleiben bei Nein, und ich rede einfach weiter, auch wenn die Glocke klingelt.
+    - wer: Erin
+      text: Wir sagen Ja.
+    - wer: Mira
+      text: "Zum Schluss: Ja."
+  zeile: 2
+  regel: zeit
+  hinweis: Jemand achtet nicht auf die Glocke.
+- id: r1
+  frage: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel.
+  zeilen:
+    - wer: Leitung
+      text: Zuerst spricht Erin.
+    - wer: Erin
+      text: Ja, denn Pausen helfen.
+    - wer: Ben
+      text: Stopp, das ist falsch, lass mich sofort!
+    - wer: Leitung
+      text: Danach kommt Ben.
+  zeile: 3
+  regel: reihe
+  hinweis: Wer fällt ins Wort?
+- id: r2
+  frage: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel.
+  zeilen:
+    - wer: Mira
+      text: Ich bin noch nicht dran, aber ich fange schon an.
+    - wer: Leitung
+      text: Mira, warte bitte.
+    - wer: Erin
+      text: Ja, weil Ruhe nützt.
+    - wer: Ben
+      text: Nein, weil es Zeit kostet.
+  zeile: 1
+  regel: reihe
+  hinweis: Wer spricht, bevor das Wort erteilt ist?
+- id: s1
+  frage: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel.
+  zeilen:
+    - wer: Leitung
+      text: Mira spricht für die Ja-Seite.
+    - wer: Ben
+      text: Die Glocke ist gleich dran.
+    - wer: Erin
+      text: Wir sagen Ja.
+    - wer: Mira
+      text: Eigentlich finde ich die Nein-Seite besser und argumentiere jetzt für sie.
+  zeile: 4
+  regel: seite
+  hinweis: Wer wechselt die zugeloste Seite?
+- id: s2
+  frage: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel.
+  zeilen:
+    - wer: Leitung
+      text: Ben, du vertrittst Nein.
+    - wer: Ben
+      text: Ja, ich bin doch auch dafür, die Pause länger zu machen.
+    - wer: Erin
+      text: Danke.
+    - wer: Mira
+      text: Wir sagen Ja.
+  zeile: 2
+  regel: seite
+  hinweis: Wer redet gegen die eigene Seite?
+- id: p1
+  frage: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel.
+  zeilen:
+    - wer: Leitung
+      text: Bitte bleibt sachlich.
+    - wer: Erin
+      text: Ja, weil man dann isst.
+    - wer: Ben
+      text: Du hast doch nie Ahnung von irgendwas.
+    - wer: Mira
+      text: Nein, weil der Bus fährt.
+  zeile: 3
+  regel: person
+  hinweis: Wer greift eine Person an statt das Argument?
+- id: p2
+  frage: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel.
+  zeilen:
+    - wer: Ben
+      text: Nein, weil es spät wird.
+    - wer: Erin
+      text: Das sagst du nur, weil du langsam bist.
+    - wer: Leitung
+      text: Bitte zum Argument.
+    - wer: Mira
+      text: Ja, weil Pausen erholen.
+  zeile: 2
+  regel: person
+  hinweis: Wer macht die Person klein statt zu antworten?

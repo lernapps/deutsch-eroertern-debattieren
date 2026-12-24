@@ -1,0 +1,142 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Debattieren
+description: Antrag, Seiten, Redezeiten und Runden.
+competencies:
+  - debatte
+scope: "Eine Debatte: ein Antrag als Ja-Nein-Frage, zugeloste Seiten, gleiche Redezeit, drei Runden (Eröffnung,
+  freie Aussprache, Schlussrunde). Keine Namen geschützter Formate."
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier zuerst
+    blocks:
+      - type: text
+        text: Eine Debatte ist ein Gespräch mit Regeln. Die Seiten werden zugelost, auch wenn du privat anders denkst.
+          Danach kennst du Ablauf und Regeln.
+      - type: single-choice
+        id: de-start
+        text: Welcher Antrag taugt für eine Debatte?
+        explanation: Der Antrag ist eine Ja-Nein-Frage über etwas, das man ändern kann.
+        options:
+          - text: „Wie findet ihr unsere Mittagspause?“
+            correct: false
+            info: Darauf gibt es keine zwei Seiten.
+          - text: „Soll die Mittagspause länger werden?“
+            correct: true
+            info: Beide Antworten sind möglich.
+          - text: „Die Mittagspause hat 45 Minuten.“
+            correct: false
+            info: Das ist eine Tatsache.
+  - type: section
+    id: prinzip
+    title: Regeln und Runden
+    blocks:
+      - type: table
+        caption: So läuft eine Debatte
+        header:
+          - Runde
+          - Redezeit je Person
+          - Was passiert
+        rowHeaders: true
+        rows:
+          - - Eröffnung
+            - 2 Minuten
+            - jede Person stellt ihre Seite mit einem Argument vor
+          - - freie Aussprache
+            - zusammen 8 Minuten
+            - kurze Beiträge, die anknüpfen
+          - - Schlussrunde
+            - 1 Minute
+            - jede Person bilanziert, nichts Neues
+      - type: note
+        title: Regeln
+        blocks:
+          - type: text
+            text:
+              Beide Seiten reden gleich lang. Du sprichst nur, wenn du das Wort hast. Du bleibst bei deiner zugelosten
+              Seite. Du greifst Argumente an, nicht Menschen.
+  - type: section
+    id: ueben
+    title: Üben
+    blocks:
+      - type: vue-component
+        id: de-regeln
+        component: Gespraechsszene
+        props:
+          modus: finden
+          szenen:
+            data: szenen-debatte
+          texte:
+            data: texte-debatte
+          regeln:
+            data: arten-debatte
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                zeile: 4
+                regel: seite
+          rejected:
+            - seed: 1
+              answer:
+                zeile: 1
+                regel: seite
+      - type: ordering
+        id: de-ablauf
+        text: Bring die Debatte in die richtige Reihenfolge.
+        explanation: Eröffnen, austauschen, bilanzieren.
+        items:
+          - Der Antrag wird genannt und die Seiten werden zugelost.
+          - Jede Person eröffnet in zwei Minuten.
+          - Es folgt die freie Aussprache.
+          - Jede Person bilanziert in einer Minute.
+          - Am Ende wird über den Antrag abgestimmt.
+      - type: single-choice
+        id: de-bezug
+        text: "Die Ja-Seite sagt: „Pausen erholen.“ Welche Antwort nimmt Bezug?"
+        explanation: Erst wiedergeben, dann antworten.
+        options:
+          - text: „Wir haben auch ein Argument, und zwar ein ganz anderes.“
+            correct: false
+            info: Kein Bezug.
+          - text: „Das ist doch lächerlich, das weiß hier wirklich jede.“
+            correct: false
+            info: Wertung statt Antwort.
+          - text: „Ihr sagt, Pausen erholen. Das gilt nur, wenn Zeit zum Essen bleibt.“
+            correct: true
+            info: Argument aufgenommen und beantwortet.
+      - type: single-choice
+        id: de-schluss
+        text: Was gehört in die Schlussrede?
+        explanation: Sie bilanziert und bringt kein neues Argument.
+        options:
+          - text: Ein ganz neues Argument, damit man staunt.
+            correct: false
+            info: Darauf kann niemand mehr antworten.
+          - text: Was aus der Aussprache dich am meisten überzeugt hat.
+            correct: true
+            info: Sie wägt ab.
+          - text: Eine Beleidigung gegen die andere Seite.
+            correct: false
+            info: Das verstößt gegen die Regeln.
+  - type: section
+    id: schreiben
+    title: Deine Rede
+    blocks:
+      - type: open-task
+        id: de-offen
+        task: Schreib zum Antrag „Soll es freitags keine Hausaufgaben geben?“ eine Eröffnungsrede für die Ja-Seite,
+          eine Antwort auf das Gegenargument „Dann lernt man weniger“ und eine kurze Schlussrede.
+        points:
+          - text: Die Eröffnung nennt Antrag, Seite und ein Argument mit Beispiel.
+            source: /leiten/debatte/#prinzip
+          - text: Die Antwort gibt das Gegenargument wieder und entkräftet es.
+            source: /leiten/debatte/#prinzip
+          - text: Die Schlussrede bilanziert ohne neues Argument.
+            source: /leiten/debatte/#prinzip
+        solution: |-
+          Eröffnung: „Wir sagen Ja. Wer am Freitag keine Aufgaben hat, erholt sich. Ich denke an alle, die am Wochenende Sport machen.“
+
+          Antwort: „Ihr sagt, dann lernt man weniger. Lernen kann man aber im Unterricht, wenn er gut geplant ist.“
+
+          Schluss: „Erholung hilft beim Lernen, deshalb bleibt unser Ja.“

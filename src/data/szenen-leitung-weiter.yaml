@@ -1,0 +1,51 @@
+# Nächster Satz der Leitung (weiter).
+- id: einseitig
+  frage: Was sagt Samira als Leitung jetzt?
+  zeilen:
+    - wer: Tom
+      text: Alle wollen Bänke.
+    - wer: Lena
+      text: Ich nicht, sie versperren den Weg.
+  hinweis: Die Leitung nimmt beide Seiten auf und fragt weiter.
+  saetze:
+    - „Lena sieht ein Problem mit dem Weg. Wo wäre Platz, ohne ihn zu versperren?“
+    - „Lena, da liegst du falsch, denn Bänke sind für alle gut, das sieht doch jede Person.“
+    - „Gut, dann reden wir über etwas anderes.“
+  gruende:
+    - So zählt der Einwand, und das Gespräch geht weiter.
+    - So ist die Leitung Partei.
+    - So wird der Einwand übergangen.
+- id: still
+  frage: Was sagt Samira als Leitung jetzt?
+  zeilen:
+    - wer: Jonas
+      text: Ich finde, der Basar reicht.
+    - wer: Tom
+      text: Ich auch.
+    - wer: Jonas
+      text: Dann ist alles klar.
+  hinweis: Aylin hat noch nichts gesagt.
+  saetze:
+    - „Aylin, du hast noch nichts gesagt. Wie siehst du das?“
+    - „Dann sind wir fertig, Jonas hat recht.“
+    - „Ich sage euch jetzt mal, was ich persönlich nach allem für das Richtige halte.“
+  gruende:
+    - So bekommen auch Stille eine Gelegenheit.
+    - So endet es, bevor alle gehört wurden.
+    - So redet die Leitung selbst mit.
+- id: abschluss
+  frage: Was sagt Samira als Leitung jetzt?
+  zeilen:
+    - wer: Lena
+      text: Basar im Mai.
+    - wer: Tom
+      text: Und Bänke an der Mauer.
+  hinweis: Die Zeit ist um. Die Leitung sichert das Ergebnis.
+  saetze:
+    - "„Wir halten fest: Basar im Mai, Bänke an der Mauer, die Kosten klärt Aylin.“"
+    - „Gut, Schluss, mir reicht es für heute.“
+    - „Ich finde übrigens den Basar im Juni besser.“
+  gruende:
+    - So weiß jede Person, was beschlossen ist.
+    - So geht das Ergebnis verloren.
+    - So macht die Leitung die Einigung wieder auf.

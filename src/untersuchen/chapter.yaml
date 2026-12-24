@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Argumentation untersuchen und Sachtexte analysieren
+summary: "Die Richtung dreht sich um: Du zerlegst fremde Texte."
+pages:
+  - das-brauchst-du
+  - zerlegen
+  - absicht
+  - analyse-schreiben

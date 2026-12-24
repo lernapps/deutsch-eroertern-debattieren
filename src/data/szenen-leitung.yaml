@@ -1,0 +1,113 @@
+# Szenen der Gesprächsleitung (finden).
+- id: hof
+  frage: Wo leitet Samira, statt mitzureden? Tippe die Blase an und wähle, was Samira dabei tut.
+  zeilen:
+    - wer: Tom
+      text: Die Pause ist viel zu laut.
+    - wer: Samira
+      text: Willkommen. Wir sprechen heute über eine ruhige Pause, zwanzig Minuten lang.
+    - wer: Aylin
+      text: Ich finde, der Hof braucht Bänke.
+    - wer: Tom
+      text: Und eine Ecke zum Kicken.
+  zeile: 2
+  regel: eroeffnen
+  hinweis: Such die Blase, die Thema und Zeit nennt.
+- id: bus
+  frage: Wo leitet Samira, statt mitzureden? Tippe die Blase an und wähle, was Samira dabei tut.
+  zeilen:
+    - wer: Jonas
+      text: Der Bus kommt nie.
+    - wer: Lena
+      text: Er kommt meistens spät.
+    - wer: Samira
+      text: Ich begrüße euch. Heute geht es um den Schulweg, jede Meinung zählt.
+    - wer: Jonas
+      text: Fahrräder wären eine Lösung.
+  zeile: 3
+  regel: eroeffnen
+  hinweis: Such die Blase, mit der das Gespräch beginnt und das Thema genannt wird.
+- id: wort
+  frage: Wo leitet Samira, statt mitzureden? Tippe die Blase an und wähle, was Samira dabei tut.
+  zeilen:
+    - wer: Aylin
+      text: Ich will auch etwas sagen!
+    - wer: Tom
+      text: Nein, ich war zuerst.
+    - wer: Jonas
+      text: Lasst mich.
+    - wer: Samira
+      text: Erst Aylin, dann Tom, danach Jonas.
+  zeile: 4
+  regel: wort
+  hinweis: Wer regelt hier, wer als Nächstes spricht?
+- id: wort2
+  frage: Wo leitet Samira, statt mitzureden? Tippe die Blase an und wähle, was Samira dabei tut.
+  zeilen:
+    - wer: Samira
+      text: Lena, du hattest dich gemeldet, du bist dran.
+    - wer: Lena
+      text: Ich will mehr Grün.
+    - wer: Jonas
+      text: Und ich Schatten.
+    - wer: Tom
+      text: Beides kostet.
+  zeile: 1
+  regel: wort
+  hinweis: Such die Blase, die jemandem das Wort gibt.
+- id: impuls
+  frage: Wo leitet Samira, statt mitzureden? Tippe die Blase an und wähle, was Samira dabei tut.
+  zeilen:
+    - wer: Lena
+      text: Bänke sind gut.
+    - wer: Samira
+      text: Was müsste passieren, damit auch die Kleinen dort Platz haben?
+    - wer: Tom
+      text: Vielleicht zwei Höhen.
+    - wer: Aylin
+      text: Oder getrennte Ecken.
+  zeile: 2
+  regel: impuls
+  hinweis: Such die Blase, die mit einer offenen Frage weiterbringt.
+- id: impuls2
+  frage: Wo leitet Samira, statt mitzureden? Tippe die Blase an und wähle, was Samira dabei tut.
+  zeilen:
+    - wer: Jonas
+      text: Ja, Bänke.
+    - wer: Aylin
+      text: Genau.
+    - wer: Tom
+      text: Sehe ich auch so.
+    - wer: Samira
+      text: Gibt es jemanden, der einen Nachteil sieht?
+  zeile: 4
+  regel: impuls
+  hinweis: Alle stimmen zu. Wer bringt eine neue Sicht hinein?
+- id: summe
+  frage: Wo leitet Samira, statt mitzureden? Tippe die Blase an und wähle, was Samira dabei tut.
+  zeilen:
+    - wer: Tom
+      text: Also Bänke.
+    - wer: Lena
+      text: Aber nicht am Tor.
+    - wer: Samira
+      text: "Bisher: Bänke ja, aber nicht am Tor, und offen ist das Geld."
+    - wer: Aylin
+      text: Das Geld könnte vom Basar kommen.
+  zeile: 3
+  regel: zusammen
+  hinweis: Wer fasst zusammen, was schon klar ist und was offen ist?
+- id: summe2
+  frage: Wo leitet Samira, statt mitzureden? Tippe die Blase an und wähle, was Samira dabei tut.
+  zeilen:
+    - wer: Aylin
+      text: Ich will den Basar.
+    - wer: Samira
+      text: "Ich halte fest: Zwei wollen den Basar, einer fragt nach den Kosten."
+    - wer: Tom
+      text: Genau.
+    - wer: Lena
+      text: Und wer verkauft?
+  zeile: 2
+  regel: zusammen
+  hinweis: Such die Blase, die beide Seiten ohne eigene Meinung wiedergibt.

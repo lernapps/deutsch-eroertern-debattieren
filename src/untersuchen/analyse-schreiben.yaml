@@ -1,0 +1,193 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Eine Sachtextanalyse schreiben
+description: Inhalt, Aufbau, Absicht und Sprache in einem Text darstellen.
+competencies:
+  - sachtextanalyse-schreiben
+scope: "Aufbau einer Sachtextanalyse: Einleitung mit Autorin oder Autor, Titel, Textsorte, Quelle, Thema; Hauptteil
+  mit knappem Inhalt im Präsens, Aufbau, Argumentation, Sprache; Schluss mit Fazit zu Absicht und Wirkung."
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier zuerst
+    blocks:
+      - type: text
+        text:
+          Du kannst untersuchen. Eine Analyse ordnet deine Funde in einen Text. Danach weißt du, was an welche Stelle
+          gehört.
+      - type: multiple-choice
+        id: an-start
+        text: „Im Text ‚Neues Sofa für die Pausenhalle?‘ geht es um ein Sofa.“ Was fehlt dieser Einleitung?
+        explanation: Die Einleitung stellt den Text vor, bevor die Untersuchung beginnt.
+        options:
+          - text: Wer den Text geschrieben hat und wo er steht.
+            correct: true
+            info: Autorin oder Autor und Quelle gehören hinein.
+          - text: Die Textsorte, also dass es ein Aufruf ist.
+            correct: true
+            info: Die Textsorte sagt, was man erwarten darf.
+          - text: Eine eigene Meinung dazu, ob ein Sofa gut ist.
+            correct: false
+            info: Die Analyse untersucht, sie streitet nicht mit.
+          - text: Ein wörtliches Zitat aller Argumente.
+            correct: false
+            info: Die kommen knapp in den Hauptteil.
+  - type: section
+    id: prinzip
+    title: Der Bauplan der Analyse
+    blocks:
+      - type: table
+        caption: Teile und Inhalt
+        header:
+          - Teil
+          - Was drinsteht
+        rowHeaders: true
+        rows:
+          - - Einleitung
+            - Autorin oder Autor, Titel, Textsorte, Quelle, Thema
+          - - Inhalt
+            - knapp, im Präsens, ohne Wertung
+          - - Aufbau und Argumentation
+            - These, Argumente, Art, Einwände
+          - - Sprache
+            - Mittel, Zitat mit Zeile, Wirkung
+          - - Schluss
+            - Fazit zu Absicht und Wirkung
+      - type: example
+        title: Ein Absatz zur Sprache
+        blocks:
+          - type: text
+            text: „Der Text beginnt mit der rhetorischen Frage ‚Habt ihr auch genug von harten Bänken?‘ (Z. 1). Sie holt
+              die Leser dort ab, wo sie selbst stehen, und macht sie für die Forderung bereit.“
+  - type: section
+    id: ueben
+    title: Selbst üben
+    blocks:
+      - type: ordering
+        id: an-teile
+        text: Ordne die Sätze einer kurzen Analyse.
+        explanation: Einleitung, Inhalt, Argumentation, Sprache, Fazit.
+        items:
+          - Der Aufruf „Neues Sofa für die Pausenhalle?“ aus der Schülerzeitung wirbt für neue Sitzmöbel.
+          - Zuerst beklagt er die harten Bänke, dann nennt er Gründe und ruft zur Sitzung auf.
+          - Als Stütze dient die Aussage der Schulärztin, ein Autoritätsargument.
+          - Die Wiederholung „niemand, niemand“ (Z. 3) verstärkt die Forderung.
+          - Insgesamt will der Text weniger informieren als zum Abstimmen bewegen.
+      - type: single-choice
+        id: an-mittel
+        text: Welcher Satz belegt ein Mittel richtig?
+        explanation: Mittel, Zitat mit Zeile und Wirkung gehören zusammen.
+        options:
+          - text: Die Aufforderung „Kommt zur Sitzung“ (Z. 8) drängt zum Handeln.
+            correct: true
+            info: Mittel, Zitat, Zeile und Wirkung sind da.
+          - text: Der Text benutzt viele tolle Mittel, die sehr gut wirken.
+            correct: false
+            info: Weder Mittel noch Zitat sind genannt.
+          - text: Am Ende steht irgendwo eine Aufforderung zum Handeln.
+            correct: false
+            info: Zitat und Zeile fehlen.
+      - type: single-choice
+        id: an-praesens
+        text: Wie steht die Inhaltswiedergabe?
+        explanation: Was der Text tut, steht im Präsens.
+        options:
+          - text: "Im Präsens: „Die Verfasser fordern ein Sofa.“"
+            correct: true
+            info: So schreibt man über den Text.
+          - text: "Im Präteritum: „Die Verfasser forderten ein Sofa.“"
+            correct: false
+            info: Die Analyse spricht über den Text, der jetzt vorliegt.
+          - text: "Im Futur: „Die Verfasser werden ein Sofa fordern.“"
+            correct: false
+            info: Das klingt nach einer Vorhersage.
+      - type: vue-component
+        id: an-fahrplan
+        component: Schreibfahrplan
+        props:
+          schreibformen:
+            data: schreibformen-analyse
+          anzahl: 5
+          texte:
+            aufgabe: An welche Station gehört jede Karte?
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - nr: 1
+                name: Ziel und Adressat
+                frage: Für wen schreibe ich, und wozu?
+              - nr: 2
+                name: Plan
+                frage: Welche Ideen brauche ich, und in welcher Reihenfolge?
+              - nr: 3
+                name: Schreiben
+                frage: Wie sage ich meinen Plan in Sätzen?
+              - nr: 4
+                name: Überarbeiten
+                frage: Erfüllt mein Text jede Frage der Checkliste?
+            vorrat: Schritte
+            station: Station {nr}, {name}, {n} Karten
+            leer: Noch keine Karte
+            gelegt: liegt an Station {nr}
+            zurueck: Zurücklegen
+            unbeantwortet: Lege jede Karte an eine Station.
+            falsch: "„{karte}“ gehört nicht an Station {gewaehltNr} ({gewaehltName}). Dort fragst du: {gewaehltFrage}"
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                lesen: 2
+                gliedern: 2
+                was: 1
+                eigene: 4
+                praesens: 3
+          rejected:
+            - seed: 1
+              answer:
+                lesen: 1
+                gliedern: 2
+                was: 1
+                eigene: 4
+                praesens: 3
+  - type: section
+    id: schreiben
+    title: Deine Analyse
+    blocks:
+      - type: vue-component
+        id: an-lesen
+        component: TextReader
+        props:
+          id: sofa-analyse
+          name: Neues Sofa für die Pausenhalle, Schülerzeitung
+          categories:
+            - id: mittel
+              name: Sprachliches Mittel
+            - id: arg
+              name: Argument
+          text:
+            file: sofa
+          credit:
+            file: sofa
+            as: credit
+        nojs:
+          file: sofa
+      - type: open-task
+        id: an-offen
+        task: Schreib eine Sachtextanalyse zum Sofa-Aufruf aus der Schülerzeitung und überarbeite sie mit der Checkliste.
+        points:
+          - text: Die Einleitung nennt Verfasser, Titel, Textsorte, Quelle und Thema.
+            source: /untersuchen/analyse-schreiben/#prinzip
+          - text: Der Inhalt ist knapp und steht im Präsens.
+            source: /untersuchen/analyse-schreiben/#prinzip
+          - text: These, Argumente und Absicht sind benannt.
+            source: /untersuchen/absicht/#prinzip
+          - text: Jedes Mittel hat Zitat, Zeile und Wirkung, der Schluss zieht ein Fazit.
+            source: /untersuchen/analyse-schreiben/#prinzip
+        solution: |-
+          Der Aufruf „Neues Sofa für die Pausenhalle?“ aus der erfundenen Schülerzeitung wirbt dafür, ein Sofa anzuschaffen.
+
+          Zuerst beklagt er die harten Bänke, dann begründet er die Forderung und ruft zur Sitzung auf. Die These ist, dass die Halle ein Sofa braucht. Sie wird mit dem Aufenthalt vieler Stunden, mit der Schulärztin als Fachperson und damit gestützt, dass gebrauchte Sofas oft geschenkt werden.
+
+          Die rhetorische Frage „Habt ihr auch genug von harten Bänken?“ (Z. 1) holt die Leser ab. „Niemand, niemand“ (Z. 3) verstärkt die Forderung. Die Befehlsform „Kommt“ (Z. 8) drängt zum Handeln.
+
+          Der Text will zum Abstimmen bewegen. Er nennt Gründe, lässt aber Einwände wie die Kosten beiseite.

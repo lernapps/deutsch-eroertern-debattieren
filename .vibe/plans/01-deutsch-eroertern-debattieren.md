@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: deutsch-eroertern-debattieren, first version
@@ -220,8 +220,9 @@ page, which a link. -->
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Orchestrator: Ja, die anderen Seiten folgen dem Muster. Lineare Erörterung mit Sach- oder W-Fragen, dialektische mit Entscheidungsfragen, dazu eine Zuordnung Frage zu Form; Abweichung vom Issue im PR nennen. recapTitles setzen.
 - [ ] Kapitel gliedern: Wiederholung, einleitung-schluss, lineare-schreiben (Schreibfahrplan, offene Aufgabe)
 - [ ] Kapitel dialektisch: Modus dialektik, Seiten muster und abwaegen-schreiben
 - [ ] Kapitel material: Feld quelle, Wiederholung, sichten, aus-material-schreiben

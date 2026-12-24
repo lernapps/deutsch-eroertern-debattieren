@@ -21,7 +21,12 @@ export interface Argument {
 export interface Thema {
   /** @verbatim */
   id: string;
+  /** Entscheidungsfrage für die dialektische Gliederung. */
   frage: string;
+  /** W-Frage, die nur die Pro-Seite beantwortet (lineare Gliederung). */
+  frageProW: string;
+  /** W-Frage, die nur die Contra-Seite beantwortet. */
+  frageContraW: string;
   einleitung: string;
   schluss: string;
   argumente: Argument[];
@@ -122,7 +127,8 @@ export function generate(seed: number, props: Props): Task {
   ];
   // eine Nummer mehr als nötig, damit die Zahl der Felder die Form nicht verrät
   const nummern = ["1", "2", ...args.map((_, i) => `2.${i + 1}`), `2.${args.length + 1}`, "3", "4"];
-  return { muster: props.muster, frage: thema.frage, seite, teile: mischen(teile, next), nummern };
+  const frage = props.muster !== "linear" ? thema.frage : seite === "pro" ? thema.frageProW : thema.frageContraW;
+  return { muster: props.muster, frage, seite, teile: mischen(teile, next), nummern };
 }
 
 const argumenteVon = (task: Task) => task.teile.filter((t) => t.art === "argument");
