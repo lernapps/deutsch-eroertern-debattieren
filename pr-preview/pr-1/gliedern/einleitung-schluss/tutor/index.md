@@ -45,7 +45,7 @@ Die Gliederung in Sätze verwandeln: hinführen, verbinden, abschließen.
 
 ### Probier zuerst
 
-Hast du eine Gliederung, aus den Punkten ein Text. Danach kannst du hinführen, verbinden und abschließen.
+Aus den Punkten deiner Gliederung wird jetzt ein Text. Danach kannst du hinführen, verbinden und abschließen.
 
 - Aufgabe `es-start` (unten)
 
@@ -56,6 +56,16 @@ Drei Teile eines Textes:
 - Einleitung | Anlass, Ereignis oder Begriff, dann die Frage. Vermeide: Argumente und Urteil
 - Überleitung | zeigt, wie das nächste Argument zum letzten steht. Vermeide: „und dann“ bei jedem Satz
 - Schluss | zusammenfassen, antworten, Ausblick geben. Vermeide: ein neues Argument
+
+**Beispiel: Drei Wege in die Einleitung**
+
+**Anlass:** „Unser Hof ist in der Pause überfüllt. Was spricht für einen Garten?“
+
+**Aktuelles Ereignis:** „Letzte Woche beriet die Schulkonferenz über den Hof. Was spricht für einen Garten?“
+
+**Begriff:** „Ein Schulgarten ist ein Beet, das Klassen selbst pflegen. Was spricht dafür?“
+
+**Zu früh geurteilt:** „Ein Schulgarten ist großartig. Was spricht dafür?“
 
 Wörter für die Überleitung:
 - Stelle | Wörter
@@ -86,7 +96,7 @@ Wörter für die Überleitung:
 - Aufgabe: Frage: Warum ist ein Schulgarten sinnvoll? Welche Einleitung führt am besten zur Frage hin?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Schulgarten ist eindeutig das Beste, was es gibt, das sage ich gleich. – Das Urteil steht schon da, bevor ein Argument gefallen ist.
+  - ✗ Ein Schulgarten wäre für unsere ganze Schule ein großer Gewinn. Was spricht wohl dafür? – Die Frage ist da, aber davor steht schon das Urteil.
   - ✓ Hinter unserer Turnhalle liegt eine Fläche brach. Was spricht für einen Garten dort? – Sie beginnt mit einem Anlass und endet mit der Frage.
   - ✗ Erstens lernt man dort draußen Biologie, zweitens ist es dort ruhig. – Das sind schon Argumente. Sie gehören in den Hauptteil.
 - Lösung: Hinter unserer Turnhalle liegt eine Fläche brach. Was spricht für einen Garten dort?
@@ -111,14 +121,14 @@ Wörter für die Überleitung:
 
 ### Aufgabe es-ueberleitung
 
-- Aufgabe: Du kommst zu deinem stärksten Argument: „viele bekommen endlich einen ruhigen Arbeitsplatz“. Welcher Satzanfang passt?
+- Aufgabe: Dein leichtestes Argument steht schon. Jetzt folgt das mittlere, danach noch das stärkste. Welcher Satzanfang passt jetzt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Zum einen ist es so, dass … – So beginnt man beim ersten Argument. Es folgt ja noch etwas.
-  - ✓ Am wichtigsten ist jedoch, dass … – Das Wort „wichtigsten“ hebt das Argument heraus.
-  - ✗ Nebenbei bemerkt sei noch, dass … – Das macht aus dem stärksten Argument eine Randnotiz.
-- Lösung: Am wichtigsten ist jedoch, dass …
-- Erklärung: Vor dem stärksten Argument zeigt die Überleitung, dass jetzt das Wichtigste kommt.
+  - ✓ Außerdem spricht dafür, dass … – Es kommt etwas hinzu, das Stärkste bleibt noch offen.
+  - ✗ Am wichtigsten ist jedoch, dass … – Das hebst du für das stärkste auf.
+  - ✗ Dagegen lässt sich sagen, dass … – Das leitet eine Gegenrede ein.
+- Lösung: Außerdem spricht dafür, dass …
+- Erklärung: Die Überleitung zeigt, wo du in der Steigerung stehst.
 - Link: [../?via=tutor#es-ueberleitung](../?via=tutor#es-ueberleitung)
 
 ### Aufgabe es-schluss

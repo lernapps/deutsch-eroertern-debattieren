@@ -47,9 +47,9 @@ Kannst du das schon? **Argumente ordnen:** Ich kann Argumente nach ihrer Stärke
 **Schreibplan:** Ich kann Ideen sammeln und vor dem Schreiben zu einem Plan ordnen.
 
 Wie schwer ein Argument wiegt:
-- Frage | Schwer ist es, wenn …
+- Frage (die erste zählt am meisten) | Schwerer ist es, wenn …
+- Wie ernst ist die Folge? | es um Gesundheit, Sicherheit oder gleiche Chancen geht
 - Wie viele betrifft es? | viele betroffen sind
-- Wie schwer wiegt die Folge? | es um Gesundheit, Sicherheit oder Geld geht
 - Ist es belegt? | eine Zählung, Befragung oder Fachperson es stützt
 
 Kurztest: In welcher Reihenfolge stehen drei Argumente in einem steigenden Text?

@@ -59,13 +59,23 @@ So läuft eine Debatte:
 
 **Merke: Regeln**
 
-Beide Seiten reden gleich lang. Du sprichst nur, wenn du das Wort hast. Du bleibst bei deiner zugelosten Seite. Du greifst Argumente an, nicht Menschen. Die Seiten werden zugelost. Ist die Zeit um, klingelt eine Glocke. Nach der Schlussrunde wird abgestimmt.
+- Die Seiten werden zugelost, und du bleibst bei deiner.
+- Beide Seiten reden gleich lang. Ist die Zeit um, klingelt eine Glocke.
+- Du sprichst nur, wenn du das Wort hast.
+- Du greifst Argumente an, nicht Menschen.
+- Nach der Schlussrunde wird abgestimmt.
+
+**Beispiel: Eine Eröffnung**
+
+„Unser Antrag: Die Pause soll länger werden. **Wir sagen Ja**, weil man dann in Ruhe essen kann (Begründung). Wer in der Schlange steht, hat heute oft nur fünf Minuten am Tisch (Beispiel). Darum bitten wir um eure Stimme.“
 
 ### Üben
 
 - Aufgabe `de-regeln` (unten)
 
 - Aufgabe `de-ablauf` (unten)
+
+- Aufgabe `de-vorbereiten` (unten)
 
 - Aufgabe `de-bezug` (unten)
 
@@ -97,22 +107,34 @@ Beide Seiten reden gleich lang. Du sprichst nur, wenn du das Wort hast. Du bleib
   - F2: Die richtige Stelle gefunden, aber die Art verwechselt, zum Beispiel „Ausweg“ statt „wiegt weniger“.
 - Link zu Nummer n: `../?de-regeln=n&via=tutor#de-regeln`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel. - Leitung: „Noah spricht für die Ja-Seite.“ - Ben: „Gleich ist die Zeit um.“ - Erin: „Wir sagen Ja.“ - Noah: „Eigentlich finde ich die Nein-Seite besser und argumentiere jetzt für sie.“ Welche Regel wird gebrochen? - Redezeit überschritten - Außer der Reihe geredet - Die zugeloste Seite verlassen - Person statt Argument angegriffen → Lösung: Noah: „Eigentlich finde ich die Nein-Seite besser und argumentiere jetzt für sie.“ (Die zugeloste Seite verlassen)
-  - Nr. 2: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel. - Leitung: „Bitte bleibt sachlich.“ - Erin: „Ja, weil man dann isst.“ - Ben: „Du hast doch nie Ahnung von irgendwas.“ - Noah: „Nein, weil der Bus fährt.“ Welche Regel wird gebrochen? - Redezeit überschritten - Außer der Reihe geredet - Die zugeloste Seite verlassen - Person statt Argument angegriffen → Lösung: Ben: „Du hast doch nie Ahnung von irgendwas.“ (Person statt Argument angegriffen)
-  - Nr. 3: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel. - Leitung: „Die Schlussrede: eine Minute.“ - Ben: „Wir bleiben bei Nein, und ich rede einfach weiter, auch wenn meine Zeit um ist.“ - Erin: „Wir sagen Ja.“ - Noah: „Zum Schluss: Ja.“ Welche Regel wird gebrochen? - Redezeit überschritten - Außer der Reihe geredet - Die zugeloste Seite verlassen - Person statt Argument angegriffen → Lösung: Ben: „Wir bleiben bei Nein, und ich rede einfach weiter, auch wenn meine Zeit um ist.“ (Redezeit überschritten)
-  - Nr. 4: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel. - Leitung: „Zuerst spricht Erin.“ - Erin: „Ja, denn Pausen helfen.“ - Ben: „Stopp, das ist falsch, lass mich sofort reden!“ - Leitung: „Danach kommt Ben.“ Welche Regel wird gebrochen? - Redezeit überschritten - Außer der Reihe geredet - Die zugeloste Seite verlassen - Person statt Argument angegriffen → Lösung: Ben: „Stopp, das ist falsch, lass mich sofort reden!“ (Außer der Reihe geredet)
-  - Nr. 5: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel. - Noah: „Ich bin noch nicht dran, aber ich fange schon an.“ - Leitung: „Noah, warte bitte.“ - Erin: „Ja, weil Ruhe nützt.“ - Ben: „Nein, weil es Zeit kostet.“ Welche Regel wird gebrochen? - Redezeit überschritten - Außer der Reihe geredet - Die zugeloste Seite verlassen - Person statt Argument angegriffen → Lösung: Noah: „Ich bin noch nicht dran, aber ich fange schon an.“ (Außer der Reihe geredet)
-  - Nr. 6: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel. - Leitung: „Ben, du vertrittst Nein.“ - Ben: „Ja, ich bin doch auch dafür, die Pause länger zu machen.“ - Erin: „Danke.“ - Noah: „Wir sagen Ja.“ Welche Regel wird gebrochen? - Redezeit überschritten - Außer der Reihe geredet - Die zugeloste Seite verlassen - Person statt Argument angegriffen → Lösung: Ben: „Ja, ich bin doch auch dafür, die Pause länger zu machen.“ (Die zugeloste Seite verlassen)
-  - Nr. 7: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel. - Ben: „Nein, weil es spät wird.“ - Erin: „Das sagst du nur, weil du langsam bist.“ - Leitung: „Bitte zum Argument.“ - Noah: „Ja, weil Pausen erholen.“ Welche Regel wird gebrochen? - Redezeit überschritten - Außer der Reihe geredet - Die zugeloste Seite verlassen - Person statt Argument angegriffen → Lösung: Erin: „Das sagst du nur, weil du langsam bist.“ (Person statt Argument angegriffen)
-  - Nr. 8: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel. - Leitung: „Erin, du hast eine Minute.“ - Erin: „Wir sagen Ja, weil Pausen erholen.“ - Erin: „Und noch ein Punkt, und noch einer, die Uhr ist egal.“ - Ben: „Wir sagen Nein.“ Welche Regel wird gebrochen? - Redezeit überschritten - Außer der Reihe geredet - Die zugeloste Seite verlassen - Person statt Argument angegriffen → Lösung: Erin: „Und noch ein Punkt, und noch einer, die Uhr ist egal.“ (Redezeit überschritten)
+  - Nr. 1: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel. - Leitung: „Noah, du vertrittst Ja.“ - Erin: „Wir sagen Ja, weil die Pause erholt.“ - Ben: „Nein, weil der Bus fährt.“ - Noah: „Ben hat recht, ich sage darum jetzt auch Nein.“ Welche Regel wird gebrochen? - Redezeit überschritten - Außer der Reihe geredet - Die zugeloste Seite verlassen - Person statt Argument angegriffen → Lösung: Noah: „Ben hat recht, ich sage darum jetzt auch Nein.“ (Die zugeloste Seite verlassen)
+  - Nr. 2: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel. - Leitung: „Freie Aussprache.“ - Erin: „Ja, weil man dann isst.“ - Ben: „Du hast vom Essen doch keine Ahnung.“ - Noah: „Nein, weil der Bus fährt.“ Welche Regel wird gebrochen? - Redezeit überschritten - Außer der Reihe geredet - Die zugeloste Seite verlassen - Person statt Argument angegriffen → Lösung: Ben: „Du hast vom Essen doch keine Ahnung.“ (Person statt Argument angegriffen)
+  - Nr. 3: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel. - Leitung: „Die Schlussrede: eine Minute.“ - Ben: „Erstens der Bus, zweitens das Training, drittens das Essen, und da fällt mir noch eine lange Geschichte ein …“ - Leitung: „Das waren jetzt drei Minuten.“ - Erin: „Wir sagen Ja.“ Welche Regel wird gebrochen? - Redezeit überschritten - Außer der Reihe geredet - Die zugeloste Seite verlassen - Person statt Argument angegriffen → Lösung: Ben: „Erstens der Bus, zweitens das Training, drittens das Essen, und da fällt mir noch eine lange Geschichte ein …“ (Redezeit überschritten)
+  - Nr. 4: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel. - Leitung: „Erin beginnt.“ - Erin: „Ja, denn Pausen helfen beim Lernen.“ - Ben: „Aber die Busse, das geht so nicht!“ - Leitung: „Ben, du kommst nach Erin.“ Welche Regel wird gebrochen? - Redezeit überschritten - Außer der Reihe geredet - Die zugeloste Seite verlassen - Person statt Argument angegriffen → Lösung: Ben: „Aber die Busse, das geht so nicht!“ (Außer der Reihe geredet)
+  - Nr. 5: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel. - Noah: „Ich fange einfach mal an: Ja, weil Ruhe nützt.“ - Leitung: „Ich habe noch niemandem das Wort gegeben.“ - Erin: „Ich warte.“ - Ben: „Ich auch.“ Welche Regel wird gebrochen? - Redezeit überschritten - Außer der Reihe geredet - Die zugeloste Seite verlassen - Person statt Argument angegriffen → Lösung: Noah: „Ich fange einfach mal an: Ja, weil Ruhe nützt.“ (Außer der Reihe geredet)
+  - Nr. 6: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel. - Leitung: „Ben, du vertrittst Nein.“ - Ben: „Ehrlich gesagt ist länger doch besser, stimmt ruhig mit Ja.“ - Erin: „Danke.“ - Noah: „Wir sagen Ja.“ Welche Regel wird gebrochen? - Redezeit überschritten - Außer der Reihe geredet - Die zugeloste Seite verlassen - Person statt Argument angegriffen → Lösung: Ben: „Ehrlich gesagt ist länger doch besser, stimmt ruhig mit Ja.“ (Die zugeloste Seite verlassen)
+  - Nr. 7: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel. - Ben: „Nein, weil es spät wird.“ - Erin: „Das sagst du nur, weil du selbst immer trödelst.“ - Leitung: „Bitte zum Argument.“ - Noah: „Ja, weil Pausen erholen.“ Welche Regel wird gebrochen? - Redezeit überschritten - Außer der Reihe geredet - Die zugeloste Seite verlassen - Person statt Argument angegriffen → Lösung: Erin: „Das sagst du nur, weil du selbst immer trödelst.“ (Person statt Argument angegriffen)
+  - Nr. 8: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel. - Leitung: „Erin, du hast zwei Minuten für die Eröffnung.“ - Erin: „Wir sagen Ja, weil Pausen erholen.“ - Leitung: „Die zwei Minuten sind um.“ - Erin: „Nur ganz kurz noch: Unser dritter Punkt ist das Essen.“ Welche Regel wird gebrochen? - Redezeit überschritten - Außer der Reihe geredet - Die zugeloste Seite verlassen - Person statt Argument angegriffen → Lösung: Erin: „Nur ganz kurz noch: Unser dritter Punkt ist das Essen.“ (Redezeit überschritten)
 
 ### Aufgabe de-ablauf
 
 - Aufgabe: Bring die Debatte in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Antrag wird genannt und die Seiten werden zugelost., 2. Jede Person eröffnet in zwei Minuten., 3. Es folgt die freie Aussprache., 4. Jede Person bilanziert in einer Minute., 5. Am Ende wird über den Antrag abgestimmt.
+- Lösung: 1. Die Seiten werden zugelost., 2. Jede Person stellt ihre Seite in zwei Minuten vor., 3. Kurze Beiträge knüpfen aneinander an., 4. Jede Person bilanziert in einer Minute., 5. Über den Antrag wird abgestimmt.
 - Erklärung: Eröffnen, austauschen, bilanzieren.
 - Link: [../?via=tutor#de-ablauf](../?via=tutor#de-ablauf)
+
+### Aufgabe de-vorbereiten
+
+- Aufgabe: Dir wird die Nein-Seite zum Antrag „Handys sollen in der Pause verboten werden“ zugelost, obwohl du dafür bist. Wie bereitest du dich vor?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ich sammle Gründe für Nein und überlege Antworten auf die stärksten Gründe für Ja. – So kann man auf die andere Seite eingehen.
+  - ✗ Ich sammle Gründe für Ja, weil ich die in der Debatte am besten vertreten kann. – Die zugeloste Seite zählt, nicht die eigene Meinung.
+  - ✗ Ich lerne für Nein eine lange Rede auswendig und lese sie in jeder Runde wieder vor. – Dann kann man an nichts anknüpfen.
+- Lösung: Ich sammle Gründe für Nein und überlege Antworten auf die stärksten Gründe für Ja.
+- Erklärung: Wer die stärksten Einwände kennt, kann antworten.
+- Link: [../?via=tutor#de-vorbereiten](../?via=tutor#de-vorbereiten)
 
 ### Aufgabe de-bezug
 
@@ -132,9 +154,9 @@ Beide Seiten reden gleich lang. Du sprichst nur, wenn du das Wort hast. Du bleib
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein Argument, das du dir für den Schluss aufgehoben hast. – Darauf kann niemand mehr antworten.
-  - ✓ Was aus der Aussprache dich am meisten überzeugt hat. – Sie wägt ab.
-  - ✗ Alle Argumente beider Seiten noch einmal der Reihe nach. – Das wiederholt nur und wägt nicht.
-- Lösung: Was aus der Aussprache dich am meisten überzeugt hat.
+  - ✓ Welches Argument deiner Seite die Aussprache am besten überstanden hat. – Sie wägt ab und bleibt bei der Seite.
+  - ✗ Alle Argumente beider Seiten noch einmal ausführlich der Reihe nach und ohne Wertung. – Das wiederholt nur und wägt nicht.
+- Lösung: Welches Argument deiner Seite die Aussprache am besten überstanden hat.
 - Erklärung: Sie bilanziert und bringt kein neues Argument.
 - Link: [../?via=tutor#de-schluss](../?via=tutor#de-schluss)
 
@@ -146,6 +168,6 @@ Beide Seiten reden gleich lang. Du sprichst nur, wenn du das Wort hast. Du bleib
   - P1 (Inhalt) Die Eröffnung nennt Antrag, Seite und ein Argument mit Beispiel. Quelle: [/leiten/debatte/#prinzip](../../../leiten/debatte/#prinzip)
   - P2 (Inhalt) Die Antwort gibt das Gegenargument wieder und entkräftet es. Quelle: [/leiten/debatte/#prinzip](../../../leiten/debatte/#prinzip)
   - P3 (Inhalt) Die Schlussrede bilanziert ohne neues Argument. Quelle: [/leiten/debatte/#prinzip](../../../leiten/debatte/#prinzip)
-- Musterantwort: Eröffnung: „Unser Antrag: Freitags soll es keine Hausaufgaben geben. Wir sagen Ja. Wer am Freitag keine Aufgaben hat, erholt sich. Ich denke an alle, die am Wochenende Sport machen.“ Antwort: „Ihr sagt, dann lernt man weniger. Lernen kann man aber im Unterricht, wenn er gut geplant ist.“ Schluss: „Erholung hilft beim Lernen, deshalb bleibt unser Ja.“
+- Musterantwort: Eröffnung: „Unser Antrag: Freitags soll es keine Hausaufgaben geben. Wir sagen Ja, weil Erholung beim Lernen hilft. Nach fünf Schultagen ist der Kopf voll, und wer dann noch übt, behält wenig. Wer am Freitagabend noch Aufgaben erledigt, beginnt das Wochenende zum Beispiel erst am Samstag. Ihr werdet sagen, Üben sei nötig. Das stimmt, aber dafür gibt es vier andere Tage. Darum bitten wir um eure Stimme.“ Antwort: „Ihr sagt, dann lerne man weniger. Geübt werden kann aber am Freitag im Unterricht, wo jemand helfen kann.“ Schluss: „In der Aussprache ging es vor allem um das Üben. Darauf haben wir eine Antwort gegeben: Es findet im Unterricht statt. Unser Argument der Erholung blieb unbeantwortet. Deshalb bleiben wir bei Ja.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#de-offen](../?via=tutor#de-offen)

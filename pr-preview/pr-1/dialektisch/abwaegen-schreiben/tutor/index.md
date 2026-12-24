@@ -64,7 +64,17 @@ Du kannst beide Seiten ordnen. Nun brauchst du Brücken zwischen ihnen und einen
 
 Eingeständnis, Gewicht, Urteil, Bedingung.
 
+**Beispiel: Fair oder verzerrt?**
+
+**Fair:** „Manche wenden ein, ein späterer Beginn verkürze den Nachmittag.“
+
+**Verzerrt:** „Manche wollen bloß nicht, dass andere ausschlafen.“
+
+Fair ist die Gegenseite so dargestellt, dass sie selbst zustimmen würde.
+
 ### Selbst üben
+
+- Aufgabe `ab-waegen` (unten)
 
 - Aufgabe `ab-bruecken` (unten)
 
@@ -83,19 +93,35 @@ Eingeständnis, Gewicht, Urteil, Bedingung.
 - Aufgabe: Frage: Soll die Schule später beginnen? Welcher Schluss wägt wirklich ab?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es gibt Gründe dafür und Gründe dagegen, jede Person sieht das anders. – Das entscheidet nichts.
-  - ✓ Ja, denn Ausgeschlafensein wiegt mehr als ein kürzerer Nachmittag, weil ohne Schlaf der ganze Vormittag leidet. – Zwei Gewichte werden verglichen, und das Urteil hat einen Grund.
+  - ✗ Es gibt gute Gründe dafür und gute Gründe dagegen, das sieht jede Person anders. – Das entscheidet nichts.
+  - ✓ Ja, denn Schlaf wiegt mehr als ein freier Nachmittag: Ohne ihn leidet jeder Vormittag. – Zwei Gewichte werden verglichen, und das Urteil hat einen Grund.
   - ✗ Ja, weil man ausgeschlafen besser lernt, wie ich oben schon schrieb. – Die Gegenseite kommt nicht vor. Es wird nur wiederholt.
-- Lösung: Ja, denn Ausgeschlafensein wiegt mehr als ein kürzerer Nachmittag, weil ohne Schlaf der ganze Vormittag leidet.
+- Lösung: Ja, denn Schlaf wiegt mehr als ein freier Nachmittag: Ohne ihn leidet jeder Vormittag.
 - Erklärung: Abwägen heißt: beide Gewichte nennen, entscheiden und sagen, warum eines schwerer ist.
 - Link: [../?via=tutor#ab-start](../?via=tutor#ab-start)
 
+### Aufgabe ab-waegen
+
+- Aufgabe: Drei Schlüsse zur Frage „Soll es freitags keine Hausaufgaben geben?“. Welcher begründet das Gewicht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Zwar geht Übung verloren. Schwerer wiegt Erholung, weil müde Köpfe wenig behalten. – Gewicht mit Grund.
+  - ✗ Zwar geht Übung verloren. Schwerer wiegt für mich trotzdem ganz klar die Erholung. – Behauptet, aber nicht begründet.
+  - ✗ Zwar geht Übung verloren. Schwerer wiegt die Erholung, die ich oben schon nannte. – Verweist zurück, ohne zu sagen, warum.
+- Lösung: Zwar geht Übung verloren. Schwerer wiegt Erholung, weil müde Köpfe wenig behalten.
+- Erklärung: Abwägen nennt, was schwerer ist, und warum.
+- Link: [../?via=tutor#ab-waegen](../?via=tutor#ab-waegen)
+
 ### Aufgabe ab-bruecken
 
-- Aufgabe: Was tut der Satzanfang?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Manche wenden ein, dass …“ – führt die Gegenseite ein; „Dem steht entgegen, dass …“ – wechselt die Seite; „Zwar trifft das zu, aber …“ – gesteht ein und widerspricht; „Am Ende wiegt schwerer, dass …“ – entscheidet nach Gewicht
-- Erklärung: Jede Brücke sagt der Leserin oder dem Leser, was jetzt kommt.
+- Aufgabe: „Manche wenden ein, ein späterer Beginn verkürze den Nachmittag. ___ Wer ausgeschlafen ist, ist mit den Hausaufgaben auch schneller fertig.“ Welche Brücke passt in die Lücke?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Dem lässt sich entgegenhalten: – Der zweite Satz widerspricht dem Einwand.
+  - ✗ Außerdem kommt noch hinzu: – Das würde den Einwand verstärken.
+  - ✗ Aus diesem Grund gilt auch: – Der zweite Satz folgt nicht aus dem Einwand.
+- Lösung: Dem lässt sich entgegenhalten:
+- Erklärung: Frag, was der zweite Satz mit dem ersten tut: ergänzen, folgern oder widersprechen.
 - Link: [../?via=tutor#ab-bruecken](../?via=tutor#ab-bruecken)
 
 ### Aufgabe ab-ordnen
@@ -172,9 +198,7 @@ Eingeständnis, Gewicht, Urteil, Bedingung.
   - Nr. 54: An welche Station gehört jede Karte? Anlass: Ein späterer Schulbeginn steht zur Wahl. Adressat: die Eltern Schreibform: dialektische Erörterung: Soll die Schule später beginnen? - „Wer soll meine Antwort lesen?“ - „An der Nahtstelle steht: „Dem steht entgegen, dass …““ - „Zum Ende wird abgewogen: Was wiegt schwerer und warum?“ - „Im Schluss taucht ein neues Argument auf: Es muss raus.“ - „Was spricht alles für Ja, was für Nein?“ → Lösung: - „Wer soll meine Antwort lesen?“ → 1 Ziel und Adressat - „An der Nahtstelle steht: „Dem steht entgegen, dass …““ → 3 Schreiben - „Zum Ende wird abgewogen: Was wiegt schwerer und warum?“ → 3 Schreiben - „Im Schluss taucht ein neues Argument auf: Es muss raus.“ → 4 Überarbeiten - „Was spricht alles für Ja, was für Nein?“ → 2 Plan
   - Nr. 55: An welche Station gehört jede Karte? Anlass: Ein späterer Schulbeginn steht zur Wahl. Adressat: die Eltern Schreibform: dialektische Erörterung: Soll die Schule später beginnen? - „Sanduhr oder Reißverschluss?“ - „Wer soll meine Antwort lesen?“ - „Welche Seite ist meine?“ - „An der Nahtstelle steht: „Dem steht entgegen, dass …““ - „Ist die Gegenseite auf meinem Blatt ohne Spott dargestellt?“ → Lösung: - „Sanduhr oder Reißverschluss?“ → 2 Plan - „Wer soll meine Antwort lesen?“ → 1 Ziel und Adressat - „Welche Seite ist meine?“ → 1 Ziel und Adressat oder 2 Plan - „An der Nahtstelle steht: „Dem steht entgegen, dass …““ → 3 Schreiben - „Ist die Gegenseite auf meinem Blatt ohne Spott dargestellt?“ → 4 Überarbeiten
   - Nr. 56: An welche Station gehört jede Karte? Anlass: Die Schülervertretung berät ein Handyverbot. Adressat: die Schulkonferenz Schreibform: dialektische Erörterung: Sollen Handys in der Pause verboten sein? - „An der Nahtstelle steht: „Dem steht entgegen, dass …““ - „Welche Seite ist meine?“ - „Was spricht alles für Ja, was für Nein?“ - „Im Schluss taucht ein neues Argument auf: Es muss raus.“ - „Wer soll meine Antwort lesen?“ → Lösung: - „An der Nahtstelle steht: „Dem steht entgegen, dass …““ → 3 Schreiben - „Welche Seite ist meine?“ → 1 Ziel und Adressat oder 2 Plan - „Was spricht alles für Ja, was für Nein?“ → 2 Plan - „Im Schluss taucht ein neues Argument auf: Es muss raus.“ → 4 Überarbeiten - „Wer soll meine Antwort lesen?“ → 1 Ziel und Adressat
-  - Nr. 57: An welche Station gehört jede Karte? Anlass: Die Schülervertretung berät ein Handyverbot. Adressat: die Schulkonferenz Schreibform: dialektische Erörterung: Sollen Handys in der Pause verboten sein? - „Sanduhr oder Reißverschluss?“ - „Im Schluss taucht ein neues Argument auf: Es muss raus.“ - „Ist die Gegenseite auf meinem Blatt ohne Spott dargestellt?“ - „Wer soll meine Antwort lesen?“ - „Zum Ende wird abgewogen: Was wiegt schwerer und warum?“ → Lösung: - „Sanduhr oder Reißverschluss?“ → 2 Plan - „Im Schluss taucht ein neues Argument auf: Es muss raus.“ → 4 Überarbeiten - „Ist die Gegenseite auf meinem Blatt ohne Spott dargestellt?“ → 4 Überarbeiten - „Wer soll meine Antwort lesen?“ → 1 Ziel und Adressat - „Zum Ende wird abgewogen: Was wiegt schwerer und warum?“ → 3 Schreiben
-  - Nr. 58: An welche Station gehört jede Karte? Anlass: Ein späterer Schulbeginn steht zur Wahl. Adressat: die Eltern Schreibform: dialektische Erörterung: Soll die Schule später beginnen? - „An der Nahtstelle steht: „Dem steht entgegen, dass …““ - „Was spricht alles für Ja, was für Nein?“ - „Ist die Gegenseite auf meinem Blatt ohne Spott dargestellt?“ - „Welche Seite ist meine?“ - „Wer soll meine Antwort lesen?“ → Lösung: - „An der Nahtstelle steht: „Dem steht entgegen, dass …““ → 3 Schreiben - „Was spricht alles für Ja, was für Nein?“ → 2 Plan - „Ist die Gegenseite auf meinem Blatt ohne Spott dargestellt?“ → 4 Überarbeiten - „Welche Seite ist meine?“ → 1 Ziel und Adressat oder 2 Plan - „Wer soll meine Antwort lesen?“ → 1 Ziel und Adressat
-- Hier stehen die Nummern 1 bis 58 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 56 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ab-fehler
 
@@ -197,6 +221,6 @@ Eingeständnis, Gewicht, Urteil, Bedingung.
   - P2 (Inhalt) Der Hauptteil folgt Sanduhr oder Reißverschluss. Quelle: [/dialektisch/muster/#prinzip](../../../dialektisch/muster/#prinzip)
   - P3 (Inhalt) Überleitungen führen von Seite zu Seite. Quelle: [/dialektisch/abwaegen-schreiben/#prinzip](../../../dialektisch/abwaegen-schreiben/#prinzip)
   - P4 (Inhalt) Der Schluss wägt ab und begründet das Urteil. Quelle: [/dialektisch/abwaegen-schreiben/#prinzip](../../../dialektisch/abwaegen-schreiben/#prinzip)
-- Musterantwort: An vielen Schulen sitzt man den ganzen Vormittag. Deshalb wird gefragt: Soll es eine Stunde Sport mehr geben? Dagegen spricht vor allem, dass der Stundenplan dann noch voller wird und für Hobbys weniger Zeit bleibt. Manche treiben außerdem schon im Verein Sport. Dem steht entgegen, dass nicht alle im Verein sind. Außerdem lernen Kinder im Verein, sich an Zeiten zu halten. Vor allem aber sagt eine Schulärztin, dass regelmäßige Bewegung der Gesundheit nützt und das Lernen erleichtert. Zwar wird der Plan voller. Schwerer wiegt jedoch die Gesundheit. Deshalb sollte die Stunde kommen, am besten am Vormittag.
+- Musterantwort: [Einleitung] An unserer Schule wird über eine zusätzliche Sportstunde gesprochen. Soll sie kommen? [Contra] Gegen die Stunde spricht, dass der Stundenplan schon voll ist und ein Nachmittag länger würde. Manche wenden außerdem ein, wer im Verein spiele, brauche sie nicht. [Pro] Dem steht entgegen, dass längst nicht alle im Verein sind und nur der Schulsport wirklich alle erreicht. Vor allem aber hält regelmäßige Bewegung gesund. [Schluss] Zwar wird ein Nachmittag länger. Schwerer wiegt jedoch die Gesundheit, weil Bewegungsmangel jeden Schultag und viele Jahre nachwirkt. Die Stunde sollte kommen, wenn sie nicht am späten Nachmittag liegt.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ab-offen](../?via=tutor#ab-offen)

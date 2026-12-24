@@ -69,6 +69,8 @@ Interaktiv: Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schr
 
 ### Deine Erörterung
 
+- Aufgabe `ls-absatz` (unten)
+
 - Aufgabe `ls-offen` (unten)
 
 ### Aufgabe ls-vorher
@@ -79,7 +81,7 @@ Interaktiv: Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schr
   - ✓ Die Frage lesen und klären, wen ich überzeugen will. – Das ist Station 1.
   - ✓ Argumente sammeln, gewichten und gliedern. – Das ist Station 2.
   - ✗ Die Rechtschreibung des ganzen Textes prüfen. – Geprüft wird, was schon dasteht.
-  - ✗ Einen schönen Schlusssatz auswendig lernen. – Der Schluss entsteht aus deinen Argumenten.
+  - ✗ Den ersten Absatz schreiben und die Ordnung dabei finden. – Ohne Plan steigt das Gewicht selten.
 - Lösung: Die Frage lesen und klären, wen ich überzeugen will.; Argumente sammeln, gewichten und gliedern.
 - Erklärung: Ziel und Plan kommen vor dem Schreiben. Überarbeiten kommt danach.
 - Link: [../?via=tutor#ls-vorher](../?via=tutor#ls-vorher)
@@ -149,9 +151,7 @@ Interaktiv: Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schr
   - Nr. 53: An welche Station gehört jede Karte? Anlass: Viele finden die Mittagspause zu kurz. Adressat: die Schulkonferenz Schreibform: lineare Erörterung: Warum wäre eine längere Pause sinnvoll? - „Verlangt die Frage eine Seite oder beide?“ - „Am Anfang stehen Anlass und Frage.“ - „Welche Nummer bekommt jedes Argument?“ - „Aus jedem Gliederungspunkt wird ein Absatz mit Überleitung.“ - „Dreimal „außerdem“ klingt eintönig: Eines muss weg.“ → Lösung: - „Verlangt die Frage eine Seite oder beide?“ → 1 Ziel und Adressat - „Am Anfang stehen Anlass und Frage.“ → 3 Schreiben - „Welche Nummer bekommt jedes Argument?“ → 2 Plan - „Aus jedem Gliederungspunkt wird ein Absatz mit Überleitung.“ → 3 Schreiben - „Dreimal „außerdem“ klingt eintönig: Eines muss weg.“ → 4 Überarbeiten
   - Nr. 54: An welche Station gehört jede Karte? Anlass: Viele finden die Mittagspause zu kurz. Adressat: die Schulkonferenz Schreibform: lineare Erörterung: Warum wäre eine längere Pause sinnvoll? - „Wen will ich eigentlich überzeugen?“ - „Am Anfang stehen Anlass und Frage.“ - „Aus jedem Gliederungspunkt wird ein Absatz mit Überleitung.“ - „Dreimal „außerdem“ klingt eintönig: Eines muss weg.“ - „Welche Nummer bekommt jedes Argument?“ → Lösung: - „Wen will ich eigentlich überzeugen?“ → 1 Ziel und Adressat - „Am Anfang stehen Anlass und Frage.“ → 3 Schreiben - „Aus jedem Gliederungspunkt wird ein Absatz mit Überleitung.“ → 3 Schreiben - „Dreimal „außerdem“ klingt eintönig: Eines muss weg.“ → 4 Überarbeiten - „Welche Nummer bekommt jedes Argument?“ → 2 Plan
   - Nr. 55: An welche Station gehört jede Karte? Anlass: Viele finden die Mittagspause zu kurz. Adressat: die Schulkonferenz Schreibform: lineare Erörterung: Warum wäre eine längere Pause sinnvoll? - „Welche Nummer bekommt jedes Argument?“ - „Verlangt die Frage eine Seite oder beide?“ - „Welche Argumente wiegen wie viel?“ - „Am Anfang stehen Anlass und Frage.“ - „Hat jedes Argument auf dem Papier Begründung und Beispiel?“ → Lösung: - „Welche Nummer bekommt jedes Argument?“ → 2 Plan - „Verlangt die Frage eine Seite oder beide?“ → 1 Ziel und Adressat - „Welche Argumente wiegen wie viel?“ → 2 Plan - „Am Anfang stehen Anlass und Frage.“ → 3 Schreiben - „Hat jedes Argument auf dem Papier Begründung und Beispiel?“ → 4 Überarbeiten
-  - Nr. 56: An welche Station gehört jede Karte? Anlass: Hinter der Turnhalle liegt eine Fläche brach. Adressat: die Schulleitung Schreibform: lineare Erörterung: Warum ist ein Schulgarten sinnvoll? - „Am Anfang stehen Anlass und Frage.“ - „Verlangt die Frage eine Seite oder beide?“ - „Welche Nummer bekommt jedes Argument?“ - „Dreimal „außerdem“ klingt eintönig: Eines muss weg.“ - „Wen will ich eigentlich überzeugen?“ → Lösung: - „Am Anfang stehen Anlass und Frage.“ → 3 Schreiben - „Verlangt die Frage eine Seite oder beide?“ → 1 Ziel und Adressat - „Welche Nummer bekommt jedes Argument?“ → 2 Plan - „Dreimal „außerdem“ klingt eintönig: Eines muss weg.“ → 4 Überarbeiten - „Wen will ich eigentlich überzeugen?“ → 1 Ziel und Adressat
-  - Nr. 57: An welche Station gehört jede Karte? Anlass: Hinter der Turnhalle liegt eine Fläche brach. Adressat: die Schulleitung Schreibform: lineare Erörterung: Warum ist ein Schulgarten sinnvoll? - „Welche Nummer bekommt jedes Argument?“ - „Dreimal „außerdem“ klingt eintönig: Eines muss weg.“ - „Hat jedes Argument auf dem Papier Begründung und Beispiel?“ - „Wen will ich eigentlich überzeugen?“ - „Aus jedem Gliederungspunkt wird ein Absatz mit Überleitung.“ → Lösung: - „Welche Nummer bekommt jedes Argument?“ → 2 Plan - „Dreimal „außerdem“ klingt eintönig: Eines muss weg.“ → 4 Überarbeiten - „Hat jedes Argument auf dem Papier Begründung und Beispiel?“ → 4 Überarbeiten - „Wen will ich eigentlich überzeugen?“ → 1 Ziel und Adressat - „Aus jedem Gliederungspunkt wird ein Absatz mit Überleitung.“ → 3 Schreiben
-- Hier stehen die Nummern 1 bis 57 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 55 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ls-check1
 
@@ -159,7 +159,7 @@ Interaktiv: Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schr
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Hat jedes Argument Begründung und Beispiel oder Beleg? – Keiner der drei Sätze sagt, warum, oder zeigt es.
-  - ✗ Verbinden passende Überleitungen die Argumente miteinander? – „Außerdem“ und „Vor allem“ sind da.
+  - ✗ Verbinden Überleitungen die Argumente? – „Außerdem“ und „Vor allem“ sind da.
   - ✗ Führt die Einleitung zur Frage hin? – Eine Einleitung zeigt der Ausschnitt gar nicht.
 - Lösung: Hat jedes Argument Begründung und Beispiel oder Beleg?
 - Erklärung: Überleitungen allein genügen nicht. Ohne Begründung und Beispiel steht nur eine Behauptung da.
@@ -177,6 +177,18 @@ Interaktiv: Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schr
 - Erklärung: In der linearen Erörterung antworten alle Argumente in dieselbe Richtung.
 - Link: [../?via=tutor#ls-check2](../?via=tutor#ls-check2)
 
+### Aufgabe ls-absatz
+
+- Aufgabe: Mach aus dem Gliederungspunkt „2.2 Lernen in der Pause“ (Frage: Warum sollte die Schulbibliothek mittags öffnen?) einen Absatz mit drei bis vier Sätzen.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Der Absatz beginnt mit einer Überleitung. Quelle: [/gliedern/einleitung-schluss/#prinzip](../../../gliedern/einleitung-schluss/#prinzip)
+  - P2 (Inhalt) Eine Begründung sagt, warum. Quelle: [/gliedern/lineare-schreiben/#prinzip](../../../gliedern/lineare-schreiben/#prinzip)
+  - P3 (Inhalt) Ein Beispiel oder Beleg zeigt, dass es stimmt. Quelle: [/gliedern/lineare-schreiben/#prinzip](../../../gliedern/lineare-schreiben/#prinzip)
+- Musterantwort: [Überleitung] Außerdem [Argument] könnten viele die Pause zum Lernen nutzen, [Begründung] weil es dort ruhig ist und Nachschlagewerke bereitstehen. [Beispiel] Wer nachmittags Training hat, erledigt so schon mittags die Vokabeln. So wird die Pause auch zur Lernzeit.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#ls-absatz](../?via=tutor#ls-absatz)
+
 ### Aufgabe ls-offen
 
 - Aufgabe: Schreib eine lineare Erörterung zur Frage „Welche Vorteile hätte eine Bücherecke in der Pausenhalle?“ mit Einleitung, drei Argumenten und Schluss. Überarbeite sie beim Vergleichen mit den Prüfpunkten.
@@ -186,6 +198,6 @@ Interaktiv: Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schr
   - P2 (Inhalt) Jedes Argument hat Begründung und Beispiel oder Beleg. Quelle: [/gliedern/lineare-schreiben/#prinzip](../../../gliedern/lineare-schreiben/#prinzip)
   - P3 (Inhalt) Die Argumente steigen im Gewicht und sind durch Überleitungen verbunden. Quelle: [/gliedern/gliederung/#prinzip](../../../gliedern/gliederung/#prinzip)
   - P4 (Inhalt) Der Schluss beantwortet die Frage und gibt einen Ausblick. Quelle: [/gliedern/einleitung-schluss/#prinzip](../../../gliedern/einleitung-schluss/#prinzip)
-- Musterantwort: In unserer Pausenhalle stehen nur Bänke. Deshalb wird über eine Bücherecke gesprochen. Welche Vorteile hätte sie? Zunächst sähe die Halle gemütlicher aus, weil ein Regal und zwei Sitzsäcke den kahlen Raum füllen. Außerdem könnten viele in der Pause in Ruhe lesen, denn die Bibliothek ist mittags geschlossen. So könnte man ein angefangenes Kapitel gleich zu Ende lesen. Vor allem aber kämen Kinder an Bücher, die zu Hause keine haben. Eine Befragung an unserer Schule zeigt, dass jede fünfte Person daheim weniger als zehn Bücher hat. Eine Bücherecke lohnt sich also besonders für diese Kinder. Ein Tauschregal wäre ein günstiger Anfang.
+- Musterantwort: [Einleitung] In unserer Pausenhalle steht eine Ecke leer. Welche Vorteile hätte dort eine Bücherecke? [2.1] Zunächst sähe die Halle gemütlicher aus, weil Regale und Sitzkissen die kahle Ecke füllen. Heute stehen dort zum Beispiel nur zwei Mülleimer. [2.2] Außerdem gäbe es einen ruhigen Platz für die Pause, weil wer liest, leise ist. An Regentagen könnten sich Kinder dorthin zurückziehen, statt im Gedränge zu stehen. [2.3] Vor allem aber kämen auch Kinder an Bücher, die zu Hause kaum welche haben, und das gibt allen gleiche Chancen. In einer Befragung unserer Klasse gaben 6 von 28 an, zu Hause fast keine Bücher zu haben. [Schluss] Eine Bücherecke brächte also Gemütlichkeit, Ruhe und vor allem gleiche Chancen. Die Schule könnte zunächst mit einem Regal beginnen.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ls-offen](../?via=tutor#ls-offen)

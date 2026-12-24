@@ -63,13 +63,19 @@ Absicht und Sprache:
 - überzeugen | These, Gründe, Antwort auf Einwände
 - appellieren | Aufforderung („Kommt!“), du oder wir
 
-**Sprachliche Mittel** sind Werkzeuge der Sprache, etwa die **rhetorische Frage** (eine Frage, auf die niemand antworten soll), die **Wiederholung** oder die **Wir-Form**. Nenne immer Mittel, Zitat und Wirkung.
+**Sprachliche Mittel** sind Werkzeuge der Sprache. Eine **rhetorische Frage** erwartet keine Antwort. Eine **Wiederholung** hämmert einen Gedanken ein. Die **Wir-Form** macht die Leser zu Beteiligten. Nenne immer Mittel, Zitat und Wirkung.
+
+**So:** „‚Wir alle‘ (Z. 2) holt die Leser ins Boot.“ **So nicht:** „Der Text benutzt tolle Mittel.“
+
+Schon ein kleines Wort wie „immerhin“, „nur“ oder „endlich“ **wertet**. Und ein Satz, der nichts stützt und nichts belegt, ist eine **bloße Behauptung**, kein Argument.
 
 ### Lesen und bestimmen
 
 Interaktiv: Habt ihr auch genug von harten Bänken? Wir alle verbringen hier jeden Tag viele Stunden. Niemand soll am Boden sitzen müssen, niemand! Die Ergotherapeutin Frau Berger sagt: „Wer mittags entspannt sitzt, lernt am Nachmittag ruhiger.“ Gute Sofas halten viele Jahre, und gebrauchte bekommt man oft geschenkt. Also: Kommt zur Sitzung am Freitag und stimmt für das Sofa!
 
 - Aufgabe `abs-arten` (unten)
+
+- Aufgabe `abs-absichten` (unten)
 
 - Aufgabe `abs-mark` (unten)
 
@@ -97,9 +103,17 @@ Interaktiv: Habt ihr auch genug von harten Bänken? Wir alle verbringen hier jed
 
 - Aufgabe: Welche Art Argument ist es?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Gebrauchte Sofas kosten oft nichts.“ – Faktenargument; „Die Ergotherapeutin Frau Berger sagt …“ – Autoritätsargument; „Niemand soll am Boden sitzen müssen.“ – normatives Argument
+- Lösung: „45 von 120 Kindern haben nichts zu trinken dabei.“ – Faktenargument; „Die Ergotherapeutin Frau Berger sagt …“ – Autoritätsargument; „Niemand soll am Boden sitzen müssen.“ – normatives Argument; „Gebraucht ist sowieso immer besser.“ – bloße Behauptung
 - Erklärung: Frag, worauf sich der Satz stützt.
 - Link: [../?via=tutor#abs-arten](../?via=tutor#abs-arten)
+
+### Aufgabe abs-absichten
+
+- Aufgabe: Welche Absicht hat der Ausschnitt?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: „Das Hallenbad soll ab März werktags schließen. Entschieden ist noch nichts.“ – informieren; „Wer Kinder draußen haben will, braucht Schatten, denn Beton heizt sich auf.“ – überzeugen; „Bringt am Freitag eure Unterschrift mit!“ – appellieren
+- Erklärung: Frag, was die Leser danach tun, denken oder wissen sollen.
+- Link: [../?via=tutor#abs-absichten](../?via=tutor#abs-absichten)
 
 ### Aufgabe abs-mark
 
@@ -132,7 +146,7 @@ Interaktiv: Habt ihr auch genug von harten Bänken? Wir alle verbringen hier jed
 - Aufgabe: Welche Deutung der Wir-Form in Z. 2 passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Wir alle“ beweist, dass wirklich jede Person so denkt. – Die Form beweist nichts, sie wirkt nur.
+  - ✗ „Wir alle“ beweist als Beleg, dass wirklich jede einzelne Person im Haus so denkt. – Die Form beweist nichts, sie wirkt nur.
   - ✓ „Wir alle“ holt die Leser ins Boot, als ginge es sie alle an. – Mittel, Stelle und Wirkung sind genannt.
   - ✗ „Wir alle“ ist eine Zahl und damit ein Faktenargument. – Es ist keine gezählte Angabe.
 - Lösung: „Wir alle“ holt die Leser ins Boot, als ginge es sie alle an.
