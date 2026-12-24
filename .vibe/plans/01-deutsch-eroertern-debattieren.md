@@ -42,6 +42,8 @@ Sachtexte, schreiben Kommentar und Rezension und leiten Diskussion und Debatte.
 - Bleibt offen: Reihenfolge-Aufgaben sind bei 360 px sehr schmal (89 px Textspalte) und melden wie Zuordnen nur die Anzahl (Plattform). Die Verbindungswörter in den Reihenfolge-Karten sind entfernt. Die dritte Gliederungsebene (2.3.1) wird nur in einer Frage geprüft, nicht im Baustein. Texte und Musterlösungen sind kurz (höchstens rund 22 Zeilen); Material als Tabelle, ohne Grafik.
 - Nicht geprüft: Bildschirmleser, Dunkelmodus, Markieren mit dem Finger auf einem echten Gerät, Fotoweg der offenen Aufgaben, Tutor, alle Zufallsfälle von Hand.
 
+- Freigabe zur Veröffentlichung, Worte des Creators (über den Orchestrator): „Alles darf nach den letzten Überarbeitungen nach Fable Review Live gehen“. PR #1 ist gemergt (1ad353c). Veröffentlichung prüfen und Katalogeintrag übernimmt der Orchestrator.
+
 **Bausteine** (Lernlandkarte Deutsch, deutsch.json, geöffnet 2026-12-24), je Kapitel:
 
 1. gliederung-erstellen, lineare-eroerterung (schreiben)
@@ -260,12 +262,12 @@ page, which a link. -->
 - [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
       Creator: Orchestrator: Danach CI grün melden, dann merge ich (stehendes Ja des Creators).
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+- [x] (skipped: übernimmt der Orchestrator) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] (skipped: übernimmt der Orchestrator) Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] (skipped: Plan kommt über einen kleinen PR auf main, kein Push auf main) Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
@@ -283,11 +285,11 @@ page, which a link. -->
 
 ### Phases reached
 
-Commit begonnen. Bestanden: Recherche, Plan, Musterseite. Veröffentlichen steht noch aus.
+Commit. Bestanden: Recherche, Plan, Musterseite, Veröffentlichen (bestätigt, PR #1 gemergt). Katalogeintrag beim Orchestrator.
 
 ### Creator turns after the plan
 
-Eine (über den Orchestrator): Musterseite bestätigt, mit Vorgaben zu den Fragearten.
+Keine direkten. Über den Orchestrator: Musterseite bestätigt (mit Vorgaben zu den Fragearten), Nacharbeit zu den Reihenfolge-Aufgaben, Freigabe zum Veröffentlichen.
 
 ### Where I had to guess
 
