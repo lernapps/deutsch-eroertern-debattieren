@@ -38,6 +38,10 @@ Sachtexte, schreiben Kommentar und Rezension und leiten Diskussion und Debatte.
 
 - Lern- und Fachprüfung der ganzen App (zwei getrennte Prüfer): falsche Zitate, erfundene Angaben in Zusammenfassungen und Musterlösungen, Widersprüche (Redezeit, Rezensionstext) behoben; absurde falsche Antworten durch knappe ersetzt; Karten des Schreibfahrplans neu formuliert; zweiter Baukasten auf „Material sichten“ entfernt. Offen: Zuordnen und Reihenfolge sagen bei Fehlern nur die Anzahl (Plattform); Reihenfolge-Aufgaben brechen Wörter auf 360 px (Plattform).
 
+- Abschlussprüfung (dritter Prüfer) und zweite Runde beider Prüfer: Sachfehler, Musterlösungen gegen die eigene Checkliste, Gewichte am Wortlaut ablesbar, karikierte Gesprächsszenen, sechsfaches Karten-Sortieren behoben; neuer Kommentartext für die Analyse, zweites Materialpaket, zwei weitere Zerlege-Texte.
+- Bleibt offen: Reihenfolge-Aufgaben sind bei 360 px sehr schmal (89 px Textspalte) und melden wie Zuordnen nur die Anzahl (Plattform). Einige Reihenfolgen lassen sich an Verbindungswörtern erkennen (erster Übungsschritt). Die dritte Gliederungsebene (2.3.1) wird nur in einer Frage geprüft, nicht im Baustein. Texte und Musterlösungen sind kurz (höchstens rund 22 Zeilen); Material als Tabelle, ohne Grafik.
+- Nicht geprüft: Bildschirmleser, Dunkelmodus, Markieren mit dem Finger auf einem echten Gerät, Fotoweg der offenen Aufgaben, Tutor, alle Zufallsfälle von Hand.
+
 **Bausteine** (Lernlandkarte Deutsch, deutsch.json, geöffnet 2026-12-24), je Kapitel:
 
 1. gliederung-erstellen, lineare-eroerterung (schreiben)
@@ -278,12 +282,15 @@ page, which a link. -->
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit begonnen. Bestanden: Recherche, Plan, Musterseite. Veröffentlichen steht noch aus.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Eine (über den Orchestrator): Musterseite bestätigt, mit Vorgaben zu den Fragearten.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Suchwörter zum Finden der App: selbst gewählt.
+- Alle Sachtexte, Materialien, Werke und Personen: selbst erfunden.
+- Gewichtsregel: Schwere der Folge vor Zahl der Betroffenen und Beleg.
+- Werkzeug-Befund: `lernapps check` kann zwischengespeicherte Testergebnisse nutzen; lokal grün, in der CI rot.

@@ -51,7 +51,10 @@ Debatte: Rollen und Redezeiten im Text beschrieben, keine Namen geschützter For
 - Gespräche: `Gespraechsszene`, `finden` (`szenen-leitung.yaml`, `szenen-debatte.yaml`, Arten in `arten-*.yaml`) und
   `weiter` (`szenen-leitung-weiter.yaml`); je Szene vier Blasen, die Leitung spricht zweimal (gut und schlecht), damit
   ihr Name die Lösung nicht verrät.
-- Schreibwege: `Schreibfahrplan` mit `schreibformen-{linear,dialektisch,material,analyse,kommentar,rezension}.yaml`.
+- Schreibwege: Karten-Sortieren mit `Schreibfahrplan` nur in Kapitel 1 und 2 (`schreibformen-{linear,dialektisch}.yaml`).
+  Ab Kapitel 3 zeigt `SchreibfahrplanAnzeige` die Station, dazu eine Aufgabe zum Überarbeiten eines Entwurfs.
+- Gewicht: Zuerst zählt die Schwere der Folge, dann wie viele, dann der Beleg. Beleg-Wörter und Mengenwörter stehen
+  bei allen Gewichten, damit man das Gewicht nicht am Satzanfang abliest.
 - Lesen und Markieren: `TextReader` und `MarkingExercise` (dünne Hüllen) mit Texten in `src/texts/*.md`; jeder Text
   braucht `source` und `licence`.
 - Pflichtübung je Seite: eine feste Frage der Runtime. Offene Aufgabe: `open-task`, `source` als `/kapitel/seite/#abschnitt`.
@@ -84,4 +87,6 @@ und Zahlen sind erfunden und auf der Seite als erfunden gekennzeichnet. Echte Ta
 - Zitate auf anderen Seiten und in Musterlösungen wörtlich am Text prüfen; Zeilenangaben an der angezeigten Zählung.
 - Eine „richtige“ Zusammenfassung nennt nur, was im Gespräch wirklich gesagt wurde.
 - Falsche Antworten sind knapp daneben (schiefe Zusammenfassung, neues Argument im Schluss), nicht unhöflich oder absurd.
+- Musterlösungen erfüllen jeden Punkt ihrer Checkliste und antworten genau auf die gestellte Frage.
+- Wer eine Lösung oder Frage ändert, prüft, ob die Aufgaben darüber noch zum selben Text passen.
 - Karten im Schreibfahrplan sind als Frage oder Moment formuliert, damit nicht das erste Wort die Station verrät.
