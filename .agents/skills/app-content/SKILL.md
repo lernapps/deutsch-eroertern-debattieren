@@ -5,59 +5,69 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
-
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Deutsch, Richtstufe 9-10 laut Bauauftrag lernapps/apps#1504 (keine Klassenstufe in Titeln und Texten der App).
+Orientierung: Lernlandkarte Deutsch. KMK-Bildungsstandards nicht selbst gelesen.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+| Kapitel | Baustein | Seite (Datei) |
+|---|---|---|
+| gliedern | gliederung-erstellen | gliedern/gliederung |
+| gliedern | lineare-eroerterung | gliedern/einleitung-schluss, gliedern/lineare-schreiben |
+| dialektisch | dialektische-eroerterung | dialektisch/muster, dialektisch/abwaegen-schreiben |
+| material | materialgestuetzt-argumentieren | material/sichten, material/aus-material-schreiben |
+| untersuchen | argumentation-untersuchen | untersuchen/zerlegen, untersuchen/absicht |
+| untersuchen | sachtextanalyse-schreiben | untersuchen/analyse-schreiben |
+| urteilen | kommentar-schreiben | urteilen/kommentar |
+| urteilen | rezension | urteilen/rezension |
+| leiten | gespraech-leiten | leiten/diskussionsleitung |
+| leiten | debatte | leiten/debatte |
+
+Wiederholungsseiten `das-brauchst-du` in gliedern, material, untersuchen, urteilen, leiten.
+Die „Ich kann“-Sätze stehen in der Karte (deutsch.json) und im Bauauftrag.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Je Seite: Abschnitt `einstieg` (eine Aufgabe zum Ausprobieren), `prinzip` (Regel, Beispiel, Gegenbeispiel, typischer
+Fehler), `ueben` (leicht zu schwer), am Kapitelende `schreiben` mit `open-task` (2 bis 5 Prüfpunkte, Musterlösung).
+Jede Seite eine eigene Streitfrage oder ein eigener Text; keine durchgehende Geschichte. Höchstens 350 Wörter Lesetext.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+These, Begründung, Beispiel, Beleg, Gegenargument, Entkräftung, Überredung, Information, Gliederung, Schreibfahrplan.
+Anrede „du“. Anführungszeichen „…“. „Verfasserin oder Verfasser“ statt nur „Autor“.
+Debatte: Rollen und Redezeiten im Text beschrieben, keine Namen geschützter Formate.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Gewichten, Ordnen, Gliedern: generiert in `Argumentbaukasten` (Modi `ordnen`, `dialektik`) und `Gliederung`
+  (Daten `src/data/gliederungen.yaml`, `streitfragen.yaml`).
+- Zerlegen: `Argumentbaukasten` Modus `zerlegen` mit festen Texten.
+- Gespräche: `Gespraechsszene` mit Szenen in `src/data/szenen-*.yaml`.
+- Schreibwege: `Schreibfahrplan` mit `src/data/schreibformen-*.yaml`.
+- Markieren: annotierter Text und Markierübung aus app-templates (dünne Hülle).
+- Pflichtübung je Seite: eine feste Frage der Runtime (Probe oder typischer Fehler). Offene Aufgabe: `open-task`.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Selbst gezeichnete SVG in `src/images/` (Gliederung, Sanduhr, Reißverschluss), Beschriftung mit Wörtern, nie nur
+Farbe; `source: eigene Zeichnung`, `licence: CC-BY-4.0`.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Lernlandkarte Deutsch (lernapps.net); Amtliches Regelwerk für Anführungszeichen. Sachtexte, Material, Personen, Werke
+und Zahlen sind erfunden und auf der Seite als erfunden gekennzeichnet. Echte Tatsachen nur mit genannter Quelle.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Baustein aus der Karte wählen. 2. Ordner unter `src/` mit `chapter.yaml` und Seiten; in `src/app.yaml` eintragen.
+3. Daten in `src/data/`, Meldungen der Komponenten dort. 4. `npx --no -- lernapps check`. 5. Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Die richtige Option steht nicht immer an derselben Stelle; gleich viele Optionen je Aufgabe (Funde Welle 1).
+- Der Generator lehnt keine zulässige Lösung ab; ein Test geht alle Aufgaben durch (Funde Welle 1).
+- Absurde Sätze nur in generierten Übungen, etwa einer von sieben (Nachtrag 6).
+- Eigene Komponenten speichern nichts und fragen nie nach Namen (Nachtrag 6).
