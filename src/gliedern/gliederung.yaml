@@ -19,8 +19,7 @@ blocks:
       - type: single-choice
         id: gl-start
         text: Du schreibst für ein Schulgartenprojekt. Welches Argument stellst du ans Ende, damit es am längsten wirkt?
-        explanation: Am Ende steht das stärkste Argument. Schwer wiegt, was viele betrifft, ernste Folgen hat und belegt
-          ist.
+        explanation: Am Ende steht das stärkste Argument. Zuerst zählt, wie ernst die Folge ist.
         options:
           - text: 90 von 100 Befragten fänden den Schulhof dann viel schöner.
             correct: false
@@ -36,7 +35,7 @@ blocks:
     title: So sieht eine Gliederung aus
     blocks:
       - type: text
-        text: |
+        text: |-
           Eine **numerische Gliederung** ist ein Plan, der jedem Teil eine Nummer gibt. Du schreibst sie kurz, in Stichworten oder knappen Sätzen,
           also in kurzen Wortgruppen. Hier übst du die **lineare** Erörterung: Du gehst nur in eine Richtung, von
           leicht nach schwer. Die dialektische mit Pro und Contra kommt im nächsten Kapitel.
@@ -45,8 +44,7 @@ blocks:
           „Welche Folgen hat …?“) verlangt Antworten in eine Richtung: linear. Eine **Entscheidungsfrage** („Sollen …?“)
           verlangt Ja oder Nein und deshalb beide Seiten: dialektisch.
 
-          Ein Argument wiegt schwer, wenn es viele betrifft und ernste Folgen hat, etwa für Gesundheit, Sicherheit,
-          Geld oder gleiche Chancen. Ein Beleg, also eine Zählung, Befragung oder Fachperson, macht es noch stärker.
+          Zuerst zählt, wie ernst die Folge ist, etwa für Gesundheit, Sicherheit oder gleiche Chancen. Viele Betroffene und ein Beleg machen ein Argument stärker, ersetzen aber keine ernste Folge. Ein Beleg ist eine Zählung, Befragung oder Fachperson.
       - type: multiple-choice
         id: gl-form
         text: Welche Fragen beantwortest du mit einer linearen Erörterung?
@@ -145,7 +143,7 @@ blocks:
             info: Gesundheit und Befragung wiegen schwerer als ein Geschmack.
       - type: text
         text: |
-          Jetzt drei Argumente. Frag bei jedem: Wie viele betrifft es? Wie ernst ist die Folge? Ist es belegt?
+          Jetzt drei Argumente. Frag bei jedem: Wie ernst ist die Folge? Wie viele betrifft es? Ist es belegt?
       - type: vue-component
         id: gl-schaetzen
         component: Gliederung

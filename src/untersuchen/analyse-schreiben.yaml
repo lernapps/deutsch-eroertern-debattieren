@@ -109,7 +109,7 @@ blocks:
         component: SchreibfahrplanAnzeige
         props:
           auftrag:
-            anlass: In der Schülerzeitung steht ein Aufruf zum Sofa.
+            anlass: In der Schülerzeitung steht der Kommentar „Hitzefrei ist keine Lösung“.
             adressat: deine Lehrkraft und die Klasse
             schreibform: Sachtextanalyse
           texte:
@@ -142,22 +142,6 @@ blocks:
           Autorin oder Autor, Titel, Textsorte, Quelle und Thema? Ist die Inhaltswiedergabe knapp und im Präsens? Sind
           These, Argumente und Absicht benannt? Ist jedes sprachliche Mittel mit Zitat und Wirkung belegt? Zieht der
           Schluss ein Fazit?"
-      - type: single-choice
-        id: an-revision
-        text:
-          "Ein Entwurf: „Die Autorin findet Rollos gut. Ich finde das auch, denn im Sommer schwitzt man.“ Wie überarbeitest
-          du ihn?"
-        explanation: Die Analyse zeigt, wie der Text argumentiert.
-        options:
-          - text: Ich nenne These und Begründung der Autorin mit Zeile und streiche meine Meinung.
-            correct: true
-            info: So wird aus Zustimmung eine Untersuchung.
-          - text: Ich ergänze noch zwei eigene Gründe, warum Rollos im Sommer nützen.
-            correct: false
-            info: Dann streitest du mit, statt zu untersuchen.
-          - text: Ich ersetze „findet gut“ durch „liebt“, damit die Haltung deutlicher wird.
-            correct: false
-            info: Das verfälscht den Text.
   - type: section
     id: schreiben
     title: Deine Analyse
@@ -180,6 +164,22 @@ blocks:
             as: credit
         nojs:
           file: hitze
+      - type: single-choice
+        id: an-revision
+        text:
+          "Ein Entwurf: „Die Autorin findet Rollos gut. Ich finde das auch, denn im Sommer schwitzt man.“ Wie überarbeitest
+          du ihn?"
+        explanation: Die Analyse zeigt, wie der Text argumentiert.
+        options:
+          - text: Ich nenne These und Begründung der Autorin mit Zeile und streiche meine Meinung.
+            correct: true
+            info: So wird aus Zustimmung eine Untersuchung.
+          - text: Ich ergänze noch zwei eigene Gründe, warum Rollos im Sommer nützen.
+            correct: false
+            info: Dann streitest du mit, statt zu untersuchen.
+          - text: Ich ersetze „findet gut“ durch „liebt“, damit die Haltung deutlicher wird.
+            correct: false
+            info: Das verfälscht den Text.
       - type: open-task
         id: an-offen
         task: Lies den Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff. Schreib dazu eine Sachtextanalyse und
@@ -194,7 +194,7 @@ blocks:
           - text: Jedes Mittel hat Zitat, Zeile und Wirkung, der Schluss zieht ein Fazit.
             source: /untersuchen/analyse-schreiben/#prinzip
         solution: |-
-          Im Kommentar „Hitzefrei ist keine Lösung“, den Jana Wolff aus Klasse 10 für diese App als erfundene Figur schreibt, geht es um heiße Klassenräume.
+          Der Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff aus Klasse 10 (erfunden), ein eigener Text dieser App, behandelt heiße Klassenräume.
 
           Die Verfasserin schildert zuerst einen Tag mit 31 Grad, lehnt Hitzefrei ab und fordert kühle Räume. Danach begründet sie dies, antwortet auf den Einwand der Kosten und ruft die Stadt zum Handeln auf.
 

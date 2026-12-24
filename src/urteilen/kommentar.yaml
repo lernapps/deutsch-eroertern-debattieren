@@ -58,7 +58,7 @@ blocks:
         rowHeaders: true
         rows:
           - - Anlass
-            - "in einem Satz: Worum geht es? · „an fünf Tagen dunkel“"
+            - "in einem Satz: Worum geht es? · „Das Hallenbad soll ab März werktags schließen.“"
           - - Position
             - was hältst du davon? · „spart an der falschen Stelle“
           - - Argumente
@@ -142,7 +142,7 @@ blocks:
           - text: Ein neues Dach fürs Bad würde die Stadt noch viel mehr Geld kosten.
             correct: false
             info: Das ist ein neues Argument.
-          - text: Wer jetzt schließt, spart am Ende an der Sicherheit.
+          - text: Wer jetzt schließt, spart am Ende am Schwimmenlernen.
             correct: true
             info: Er spitzt die Argumente zu.
           - text: Man kann das so oder so sehen, beides hat etwas für sich.

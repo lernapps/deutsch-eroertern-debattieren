@@ -3,14 +3,14 @@
   frage: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel.
   zeilen:
     - wer: Leitung
-      text: Erin, deine Zeit ist um.
-    - wer: Ben
-      text: Dann bin ich dran.
+      text: Erin, du hast zwei Minuten für die Eröffnung.
+    - wer: Erin
+      text: Wir sagen Ja, weil Pausen erholen.
+    - wer: Leitung
+      text: Die zwei Minuten sind um.
     - wer: Erin
       text: "Nur ganz kurz noch: Unser dritter Punkt ist das Essen."
-    - wer: Noah
-      text: Gern danach.
-  zeile: 3
+  zeile: 4
   regel: zeit
   hinweis: Wer redet länger, als er darf?
 - id: z2

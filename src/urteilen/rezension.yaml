@@ -133,7 +133,7 @@ blocks:
           - text: Ich habe es in zwei Tagen gelesen, mehr sage ich nicht.
             correct: false
             info: Das Tempo begründet nichts.
-          - text: Spannend, weil man lange nicht weiß, wer die Briefe schreibt, etwa beim dritten.
+          - text: Spannend, weil man lange nicht weiß, wer die Briefe schreibt, etwa beim dritten Brief.
             correct: true
             info: Kriterium, Grund und Stelle.
       - type: matching

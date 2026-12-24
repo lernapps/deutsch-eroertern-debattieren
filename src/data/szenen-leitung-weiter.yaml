@@ -13,8 +13,8 @@
     - „Lena, bist du wirklich dagegen? Die meisten hier wollen die Bänke doch.“
   gruende:
     - So zählt der Einwand, und das Gespräch geht weiter.
-    - So wird der Einwand einfach übergangen.
-    - So wird Lena in eine Ecke gedrängt.
+    - So kommt die Gruppe schneller zu einem Ergebnis.
+    - So muss Lena ihre Meinung klar verteidigen.
 - id: still
   frage: Was sagt Samira als Leitung jetzt?
   zeilen:
@@ -31,8 +31,8 @@
     - „Ist jemand dagegen? Nein? Dann machen wir beim nächsten Punkt weiter.“
   gruende:
     - So bekommen auch Stille eine Gelegenheit.
-    - So reden wieder nur die, die schon geredet haben.
-    - So traut sich niemand, der noch überlegt.
+    - So bleibt das Gespräch lebhaft und ohne Pausen.
+    - So spart die Gruppe Zeit für die Abstimmung.
 - id: abschluss
   frage: Was sagt Samira als Leitung jetzt?
   zeilen:
@@ -49,8 +49,8 @@
     - „Gut, darüber reden wir beim nächsten Mal noch einmal ganz von vorn.“
   gruende:
     - So weiß jede Person, was beschlossen ist.
-    - So wertet die Leitung, und das Ergebnis bleibt ungenau.
-    - So geht das Ergebnis verloren.
+    - So bekommt die Gruppe auch die Sicht der Leitung.
+    - So kann beim nächsten Mal jeder neu entscheiden.
 - id: abschweifen
   frage: Was sagt Samira als Leitung jetzt?
   zeilen:
@@ -67,8 +67,8 @@
     - „Wer jetzt noch ein Wort über das Spiel sagt, ist für heute raus.“
   gruende:
     - So führt die Leitung zur Sache zurück, ohne zu kränken.
-    - So schweift die Leitung selbst mit ab.
-    - So droht die Leitung, statt zu lenken.
+    - So zeigt die Leitung Interesse und schafft gute Laune.
+    - So merken alle, dass die Regeln ernst gemeint sind.
 - id: vielredner
   frage: Was sagt Samira als Leitung jetzt?
   zeilen:
@@ -85,5 +85,5 @@
     - „Erzähl ruhig alles zu Ende, wir haben ja noch etwas Zeit.“
   gruende:
     - So wird Tom gehört, und andere kommen dran.
-    - So wird Tom bloßgestellt.
-    - So kommen die anderen nicht zu Wort.
+    - So bekommen die anderen sofort wieder Ruhe.
+    - So fühlt sich Tom ernst genommen und bleibt dabei.

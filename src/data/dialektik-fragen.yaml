@@ -5,21 +5,21 @@
   contra: Nein.
   bausteine:
     - id: handy-p1
-      text: Laut einer Zählung lägen danach etwas weniger Geräte auf den Tischen.
+      text: Die Tische in der Pause wären etwas aufgeräumter.
       typ: begruendung
       seite: pro
       argumentId: handy-p1
       gewicht: 1
       warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
     - id: handy-p2
-      text: Man würde in der Pause wieder miteinander reden, statt auf Bildschirme zu schauen.
+      text: Laut Umfrage würde man in der Pause wieder mehr miteinander reden.
       typ: begruendung
       seite: pro
       argumentId: handy-p2
       gewicht: 2
       warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
     - id: handy-p3
-      text: Einzelne werden heimlich gefilmt, und die Bilder bleiben für immer im Netz.
+      text: Heimliche Fotos von Mitschülern, die für immer im Netz bleiben, gäbe es kaum noch.
       typ: begruendung
       seite: pro
       argumentId: handy-p3
@@ -40,7 +40,7 @@
       gewicht: 2
       warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
     - id: handy-c3
-      text: Einige Kinder mit Allergie könnten im Notfall niemanden mehr schnell anrufen.
+      text: Kinder mit Allergie könnten im Notfall niemanden mehr schnell anrufen.
       typ: begruendung
       seite: contra
       argumentId: handy-c3
@@ -52,14 +52,14 @@
   contra: Nein.
   bausteine:
     - id: beginn-p1
-      text: Laut Umfrage würden viele dann gemütlicher frühstücken.
+      text: Man könnte gemütlicher frühstücken.
       typ: begruendung
       seite: pro
       argumentId: beginn-p1
       gewicht: 1
       warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
     - id: beginn-p2
-      text: Die Busse wären morgens weniger voll.
+      text: Laut Verkehrsbetrieb wären die Busse morgens spürbar leerer.
       typ: begruendung
       seite: pro
       argumentId: beginn-p2
@@ -71,7 +71,7 @@
       seite: pro
       argumentId: beginn-p3
       gewicht: 3
-      warum: Es geht um Gesundheit, Sicherheit oder gleiche Chancen. Das wiegt schwer, auch bei wenigen.
+      warum: Es geht um das Lernen selbst. Das wiegt schwer, mehr als Bequemlichkeit oder Geschmack.
     - id: beginn-c1
       text: Laut Umfrage stehen viele gern früh auf.
       typ: begruendung
@@ -87,7 +87,7 @@
       gewicht: 2
       warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
     - id: beginn-c3
-      text: Einige kleine Geschwister wären morgens allein zu Hause.
+      text: Kleine Geschwister wären morgens allein zu Hause.
       typ: begruendung
       seite: contra
       argumentId: beginn-c3
@@ -113,21 +113,21 @@
       gewicht: 2
       warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
     - id: garten-p3
-      text: Einige unter starkem Stress fänden endlich einen Ort, um zur Ruhe zu kommen.
+      text: Wer unter starkem Stress leidet, fände endlich einen Ort zur Ruhe.
       typ: begruendung
       seite: pro
       argumentId: garten-p3
       gewicht: 3
       warum: Es geht um Gesundheit, Sicherheit oder gleiche Chancen. Das wiegt schwer, auch bei wenigen.
     - id: garten-c1
-      text: Laut Umfrage mögen viele keine Erde an den Händen.
+      text: Manche mögen keine Erde an den Händen.
       typ: begruendung
       seite: contra
       argumentId: garten-c1
       gewicht: 1
       warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
     - id: garten-c2
-      text: In den Ferien müsste jemand gießen, und niemand hat sich gemeldet.
+      text: Laut Hausmeisterin müsste in den Ferien jemand gießen, und niemand hat sich gemeldet.
       typ: begruendung
       seite: contra
       argumentId: garten-c2
@@ -146,21 +146,21 @@
   contra: Nein.
   bausteine:
     - id: kleidung-p1
-      text: Laut Umfrage würden viele morgens schneller fertig.
+      text: Morgens würde man etwas schneller fertig.
       typ: begruendung
       seite: pro
       argumentId: kleidung-p1
       gewicht: 1
       warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
     - id: kleidung-p2
-      text: Markenkleidung würde kaum noch eine Rolle spielen.
+      text: Laut Umfrage würde Markenkleidung kaum noch eine Rolle spielen.
       typ: begruendung
       seite: pro
       argumentId: kleidung-p2
       gewicht: 2
       warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
     - id: kleidung-p3
-      text: Einzelne würden nicht mehr wegen ihrer Kleidung ausgeschlossen.
+      text: Niemand würde mehr wegen seiner Kleidung ausgeschlossen.
       typ: begruendung
       seite: pro
       argumentId: kleidung-p3
@@ -181,7 +181,7 @@
       gewicht: 2
       warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
     - id: kleidung-c3
-      text: Einige Familien könnten sich die zusätzliche Kleidung nicht leisten.
+      text: Laut Elternbeirat könnten manche Familien die zusätzliche Kleidung nicht bezahlen.
       typ: begruendung
       seite: contra
       argumentId: kleidung-c3
@@ -193,7 +193,7 @@
   contra: Nein.
   bausteine:
     - id: mensa-p1
-      text: Laut Küchenleitung ließen sich viele neue Rezepte ausprobieren.
+      text: Laut Küchenleitung sähe der Speiseplan etwas bunter aus.
       typ: begruendung
       seite: pro
       argumentId: mensa-p1
@@ -207,7 +207,7 @@
       gewicht: 2
       warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
     - id: mensa-p3
-      text: Einige, die zu Hause kein Gemüse bekommen, äßen endlich welches.
+      text: Wer zu Hause kein Gemüse bekommt, äße endlich welches.
       typ: begruendung
       seite: pro
       argumentId: mensa-p3
@@ -228,7 +228,7 @@
       gewicht: 2
       warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
     - id: mensa-c3
-      text: Einige bekämen dann am ganzen Tag nichts Warmes.
+      text: Laut Küchenleitung bekämen manche dann am ganzen Tag nichts Warmes.
       typ: begruendung
       seite: contra
       argumentId: mensa-c3
@@ -240,21 +240,21 @@
   contra: Nein.
   bausteine:
     - id: hausaufgaben-p1
-      text: Nachgewogen wären alle Schultaschen ein paar Gramm leichter.
+      text: Die Schultaschen wären ein paar Gramm leichter.
       typ: begruendung
       seite: pro
       argumentId: hausaufgaben-p1
       gewicht: 1
       warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
     - id: hausaufgaben-p2
-      text: Am Nachmittag bliebe mehr Zeit für Sport und Freunde.
+      text: Laut Umfrage bliebe am Nachmittag mehr Zeit für Sport und Freunde.
       typ: begruendung
       seite: pro
       argumentId: hausaufgaben-p2
       gewicht: 2
       warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
     - id: hausaufgaben-p3
-      text: Einige ohne ruhigen Platz zu Hause hätten dieselben Chancen wie alle.
+      text: Wer zu Hause keinen ruhigen Platz hat, hätte dieselben Chancen wie alle.
       typ: begruendung
       seite: pro
       argumentId: hausaufgaben-p3
@@ -280,28 +280,28 @@
       seite: contra
       argumentId: hausaufgaben-c3
       gewicht: 3
-      warum: Es geht um Gesundheit, Sicherheit oder gleiche Chancen. Das wiegt schwer, auch bei wenigen.
+      warum: Es geht um das Lernen selbst. Das wiegt schwer, mehr als Bequemlichkeit oder Geschmack.
 - id: fluegel
   frage: Sollen Schulranzen Flügel bekommen?
   pro: Ja.
   contra: Nein.
   bausteine:
     - id: fluegel-p1
-      text: Viele könnten die Schule von oben sehen.
+      text: Man könnte die Schule von oben sehen.
       typ: begruendung
       seite: pro
       argumentId: fluegel-p1
       gewicht: 1
       warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
     - id: fluegel-p2
-      text: Der Schulweg wird kürzer.
+      text: Der Schulweg wird für viele deutlich kürzer.
       typ: begruendung
       seite: pro
       argumentId: fluegel-p2
       gewicht: 2
       warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
     - id: fluegel-p3
-      text: Einige mit Rückenschmerzen würden spürbar entlastet.
+      text: Kinder mit Rückenschmerzen würden spürbar entlastet.
       typ: begruendung
       seite: pro
       argumentId: fluegel-p3
@@ -315,14 +315,14 @@
       gewicht: 1
       warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
     - id: fluegel-c2
-      text: Man müsste erst monatelang fliegen lernen.
+      text: Laut Flugschule müsste man erst monatelang fliegen üben.
       typ: begruendung
       seite: contra
       argumentId: fluegel-c2
       gewicht: 2
       warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
     - id: fluegel-c3
-      text: Einzelne könnten abstürzen und sich schwer verletzen.
+      text: Man könnte abstürzen und sich schwer verletzen.
       typ: begruendung
       seite: contra
       argumentId: fluegel-c3

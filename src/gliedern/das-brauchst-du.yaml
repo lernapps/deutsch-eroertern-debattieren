@@ -18,14 +18,14 @@ blocks:
   - type: table
     caption: Wie schwer ein Argument wiegt
     header:
-      - Frage
-      - Schwer ist es, wenn …
+      - Frage (die erste zählt am meisten)
+      - Schwerer ist es, wenn …
     rowHeaders: true
     rows:
+      - - Wie ernst ist die Folge?
+        - es um Gesundheit, Sicherheit oder gleiche Chancen geht
       - - Wie viele betrifft es?
         - viele betroffen sind
-      - - Wie schwer wiegt die Folge?
-        - es um Gesundheit, Sicherheit oder Geld geht
       - - Ist es belegt?
         - eine Zählung, Befragung oder Fachperson es stützt
   - type: self-test

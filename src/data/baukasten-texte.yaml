@@ -62,7 +62,7 @@
   fragebelegt: Ist es belegt?
   falschStaerker:
     "Der Satz, den du gewählt hast, ist nicht der stärkere. Stell beiden Sätzen die drei Fragen nacheinander:
-    Wie viele betrifft es? Wie schwer wiegt die Folge? Ist es belegt?"
+    Wie ernst ist die Folge? Wie viele betrifft es? Ist es belegt?"
   falschFrage: Bei dieser Frage unterscheiden sich die beiden kaum. Vergleich sie Frage für Frage.
   aufgabeOrdnen: "These: „{these}“ Ordne die Argumente so, dass das stärkste zuletzt kommt."
   hoch: nach oben
@@ -92,8 +92,8 @@
   dagegen: dagegen
   falschMusterSeite: "{muster}: An Stelle {stelle} steht ein Argument der falschen Seite („{text}“). Sanduhr: erst
     alle Argumente der Gegenseite, dann deine. Reißverschluss: immer abwechselnd, die Gegenseite beginnt."
-  falschMusterGewicht: "{muster}: An Stelle {stelle} stimmt die Stärke nicht („{text}“). Frag: Wie viele betrifft
-    es, wie ernst ist die Folge, ist es belegt?"
+  falschMusterGewicht: "{muster}: An Stelle {stelle} stimmt die Stärke nicht („{text}“). Frag: Wie ernst ist die
+    Folge, wie viele betrifft es, ist es belegt?"
   unbeantwortetZerlegen: Wähle für jeden Teil einen Typ.
   waehleTyp: Typ wählen
   typInformation: Information
