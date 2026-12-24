@@ -155,7 +155,7 @@ Interaktiv: Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeite
 
 - Aufgabe: Bring die Sätze einer kurzen Rezension in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. „Die letzte Fähre“ ist ein Jugendroman von S. Brandt (erfunden)., 2. Er erzählt von zwei Geschwistern, die auf dem Festland festsitzen., 3. Überzeugend sind die knappen Dialoge, weil man den Streit fast hört., 4. Wer Familiengeschichten mag, sollte zugreifen.
+- Lösung: 1. „Die letzte Fähre“ ist ein Jugendroman von S. Brandt (erfunden)., 2. Zwei Geschwister sitzen nach einem Streit auf dem Festland fest., 3. Überzeugend sind die knappen Dialoge, weil man den Streit fast hört., 4. Wer Familiengeschichten mag, sollte zugreifen.
 - Erklärung: Angaben, Inhalt, Urteil, Empfehlung.
 - Link: [../?via=tutor#re-aufbau](../?via=tutor#re-aufbau)
 

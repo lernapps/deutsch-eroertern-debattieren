@@ -146,8 +146,8 @@ N1 als Zahlen: Was haben 120 Kinder in der Pause zu trinken? (erfunden):
 
 - Aufgabe: Bring den Absatz aus Material in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Gegen eine längere Pause spricht der Heimweg., 2. Laut Fahrplan fährt der letzte Schulbus nämlich, bevor der Unterricht dann enden würde., 3. Das wiegt schwer, weil Kinder sonst festsitzen., 4. Deshalb müsste zuerst der Fahrplan geändert werden.
-- Erklärung: Begründung, Beleg mit Quelle, Abwägung, Urteil.
+- Lösung: 1. Gegen eine längere Pause spricht der Heimweg., 2. Laut Fahrplan fährt der letzte Schulbus ab, bevor der Unterricht dann endet., 3. Kinder säßen ohne Heimweg an der Schule fest, und das wiegt schwer., 4. Eine längere Pause kommt nur infrage, wenn der Fahrplan geändert wird.
+- Erklärung: Behauptung, Beleg mit Quelle, Gewicht, Urteil mit Bedingung.
 - Link: [../?via=tutor#am-absatz](../?via=tutor#am-absatz)
 
 ### Aufgabe am-revision

@@ -128,8 +128,8 @@ Fair ist die Gegenseite so dargestellt, dass sie selbst zustimmen würde.
 
 - Aufgabe: Ordne den Hauptteil nach der Sanduhr. Du bist gegen ein Handyverbot.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Für ein Verbot spricht vor allem, dass heimliche Fotos viele belasten., 2. Außerdem würde man wieder miteinander reden., 3. Dem steht entgegen, dass manche in der Pause nur Musik hören möchten., 4. Schwerer wiegt, dass Kinder in Notfällen ihre Eltern erreichen müssen.
-- Erklärung: Zuerst die Seite für das Verbot von stark nach schwach, dann deine von schwach nach stark.
+- Lösung: 1. Heimliche Fotos in der Pause belasten viele., 2. In der Pause würde man wieder mehr miteinander reden., 3. Manche möchten in der Pause nur Musik hören., 4. Kinder müssen in Notfällen ihre Eltern erreichen.
+- Erklärung: Erst die Gründe für das Verbot von stark nach schwach: Belastung durch Fotos wiegt mehr als mehr Gespräche. Dann deine von schwach nach stark: Sicherheit wiegt mehr als Musik.
 - Link: [../?via=tutor#ab-ordnen](../?via=tutor#ab-ordnen)
 
 ### Aufgabe ab-fahrplan

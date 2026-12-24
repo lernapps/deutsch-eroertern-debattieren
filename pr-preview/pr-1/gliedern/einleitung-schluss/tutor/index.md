@@ -115,8 +115,8 @@ Wörter für die Überleitung:
 
 - Aufgabe: Bring die Sätze eines kurzen linearen Textes in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. An unserer Schule wird über einen späteren Beginn gesprochen. Warum wäre er sinnvoll?, 2. Zunächst könnten einige in Ruhe frühstücken., 3. Außerdem wären die Busse am Morgen weniger voll., 4. Vor allem aber wären viele ausgeschlafen und könnten sich besser konzentrieren., 5. Ein späterer Beginn lohnt sich also. Ein Probehalbjahr könnte es zeigen.
-- Erklärung: Signalwörter zeigen die Steigerung: „Zunächst“, „Außerdem“, „Vor allem aber“.
+- Lösung: 1. An unserer Schule wird über einen späteren Beginn gesprochen. Warum wäre er sinnvoll?, 2. Einige könnten in Ruhe frühstücken., 3. Die Busse wären am Morgen weniger voll., 4. Viele wären ausgeschlafen und könnten sich besser konzentrieren., 5. Ein Probehalbjahr könnte zeigen, ob sich der spätere Beginn bewährt.
+- Erklärung: Die Frage führt hin, der Ausblick schließt. Dazwischen steigt das Gewicht: angenehmes Frühstück, spürbar leerere Busse, besseres Lernen.
 - Link: [../?via=tutor#es-ordnen](../?via=tutor#es-ordnen)
 
 ### Aufgabe es-ueberleitung

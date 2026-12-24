@@ -98,7 +98,7 @@ Interaktiv: Im Juni stand in Raum 14 ein Thermometer auf 31 Grad. Wir saßen sti
 
 - Aufgabe: Ordne die Sätze einer kurzen Analyse.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Aufruf „Neues Sofa für die Pausenhalle?“ aus der Schülerzeitung wirbt für neue Sitzmöbel., 2. Zuerst beklagt er die harten Bänke, dann nennt er Gründe und ruft zur Sitzung auf., 3. Als Stütze dient die Aussage der Ergotherapeutin, ein Autoritätsargument., 4. Die Wiederholung „Niemand … niemand!“ verstärkt die Forderung., 5. Insgesamt will der Text weniger informieren als zum Abstimmen bewegen.
+- Lösung: 1. Der Aufruf „Neues Sofa für die Pausenhalle?“ aus der Schülerzeitung wirbt für neue Sitzmöbel., 2. Der Text beklagt die harten Bänke, nennt Gründe und lädt zur Sitzung ein., 3. Die Aussage der Ergotherapeutin stützt die Forderung, ein Autoritätsargument., 4. Die Wiederholung „Niemand … niemand!“ macht die Forderung eindringlich., 5. Der Text will weniger informieren als zum Abstimmen bewegen.
 - Erklärung: Einleitung, Inhalt, Argumentation, Sprache, Fazit.
 - Link: [../?via=tutor#an-teile](../?via=tutor#an-teile)
 
