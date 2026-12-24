@@ -85,7 +85,7 @@
     - wer: Tom
       text: Sehe ich auch so.
     - wer: Samira
-      text: Gibt es jemanden, der einen Nachteil sieht?
+      text: Welche Nachteile könnten wir noch übersehen?
   zeile: 4
   regel: impuls
   hinweis: Alle stimmen zu. Wo bringt die Leitung eine neue Sicht hinein?
@@ -94,13 +94,13 @@
     tut.
   zeilen:
     - wer: Tom
-      text: Also Bänke.
+      text: Bänke wären gut, aber wer bezahlt sie?
+    - wer: Aylin
+      text: Vielleicht vom Geld aus dem Basar.
+    - wer: Samira
+      text: "Bisher: Tom will Bänke, Aylin schlägt den Basar vor, offen ist, ob das Geld reicht."
     - wer: Samira
       text: Toms Idee ist die beste, das halten wir fest.
-    - wer: Samira
-      text: "Bisher: Bänke ja, aber nicht am Tor, offen ist das Geld."
-    - wer: Aylin
-      text: Das Geld könnte vom Basar kommen.
   zeile: 3
   regel: zusammen
   hinweis: Wo fasst die Leitung zusammen, was klar ist und was offen ist?
@@ -109,13 +109,13 @@
     tut.
   zeilen:
     - wer: Aylin
-      text: Ich will den Basar.
-    - wer: Samira
-      text: Zwei wollen den Basar, eine Person fragt nach den Kosten.
-    - wer: Tom
-      text: Genau.
+      text: Ich will den Basar, aber was kostet er?
     - wer: Samira
       text: Und ich finde den Basar überflüssig.
-  zeile: 2
+    - wer: Tom
+      text: Ich will ihn auch.
+    - wer: Samira
+      text: Aylin und Tom wollen den Basar, offen sind die Kosten.
+  zeile: 4
   regel: zusammen
   hinweis: Such die Blase, die beide Seiten ohne eigene Meinung wiedergibt.

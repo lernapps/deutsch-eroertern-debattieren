@@ -3,8 +3,8 @@
   frage: Sollen Smartphones in der Pause verboten sein?
   frageProW: Warum wäre ein Handyverbot in der Pause sinnvoll?
   frageContraW: Warum wäre ein Handyverbot in der Pause problematisch?
-  einleitung: "Anlass und Frage: In der Schülervertretung wird über ein Handyverbot gestritten."
-  schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
+  einleitung: In der Schülervertretung wird über ein Handyverbot gestritten.
+  schluss: Die Frage wird beantwortet, und es steht da, was nun geschehen soll.
   argumente:
     - id: handy-p1
       text: Viele Tische wären in der Pause etwas aufgeräumter.
@@ -25,7 +25,7 @@
       text: Manche möchten in der Pause Musik hören.
       seite: contra
       gewicht: 1
-      warum: Das betrifft einzelne und lässt sich leicht anders lösen.
+      warum: Das betrifft Einzelne und lässt sich leicht anders lösen.
     - id: handy-c2
       text: Viele brauchen das Handy, um den Vertretungsplan zu sehen.
       seite: contra
@@ -40,8 +40,8 @@
   frage: Soll die Schule später beginnen?
   frageProW: Warum wäre ein späterer Schulbeginn sinnvoll?
   frageContraW: Warum wäre ein späterer Schulbeginn problematisch?
-  einleitung: "Anlass und Frage: An unserer Schule wird diskutiert, den Beginn auf neun Uhr zu legen."
-  schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
+  einleitung: An unserer Schule wird diskutiert, den Beginn auf neun Uhr zu legen.
+  schluss: Die Frage wird beantwortet, und es steht da, was nun geschehen soll.
   argumente:
     - id: beginn-p1
       text: Einige könnten etwas gemütlicher frühstücken.
@@ -54,7 +54,8 @@
       gewicht: 2
       warum: Das betrifft viele Fahrten jeden Morgen.
     - id: beginn-p3
-      text: "Wer ausgeschlafen ist, lernt besser: In einer Befragung an unserer Schule gaben 70 von 100 an, vor neun Uhr manchmal einzunicken."
+      text: "Wer ausgeschlafen ist, lernt besser: In einer Befragung an unserer Schule gaben 70 von 100 an, vor neun
+        Uhr manchmal einzunicken."
       seite: pro
       gewicht: 3
       warum: Es geht ums Lernen fast aller, und eine Befragung belegt es.
@@ -62,7 +63,7 @@
       text: Einige stehen gern früh auf.
       seite: contra
       gewicht: 1
-      warum: Das betrifft einzelne.
+      warum: Das betrifft Einzelne.
     - id: beginn-c2
       text: Der Nachmittag wird für viele kürzer.
       seite: contra
@@ -77,8 +78,8 @@
   frage: Soll unsere Schule einen Garten anlegen?
   frageProW: Warum ist ein Schulgarten sinnvoll?
   frageContraW: Welche Probleme bringt ein Schulgarten mit sich?
-  einleitung: "Anlass und Frage: Hinter der Turnhalle liegt eine Fläche brach."
-  schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
+  einleitung: Hinter der Turnhalle liegt eine Fläche brach.
+  schluss: Die Frage wird beantwortet, und es steht da, was nun geschehen soll.
   argumente:
     - id: garten-p1
       text: Der Hof sähe freundlicher aus.
@@ -91,7 +92,8 @@
       gewicht: 2
       warum: Das betrifft viele Klassen und ihren Unterricht.
     - id: garten-p3
-      text: Laut einer Befragung an unserer Schule leidet jede zweite Person unter Stress und wünscht sich einen ruhigen Ort im Grünen.
+      text: Laut einer Befragung an unserer Schule leidet jede zweite Person unter Stress und wünscht sich einen ruhigen
+        Ort im Grünen.
       seite: pro
       gewicht: 3
       warum: Es geht um die Gesundheit vieler, und eine Befragung belegt es.
@@ -99,7 +101,7 @@
       text: Manche mögen keine Erde an den Händen.
       seite: contra
       gewicht: 1
-      warum: Das betrifft einzelne und lässt sich mit Handschuhen lösen.
+      warum: Das betrifft Einzelne und lässt sich mit Handschuhen lösen.
     - id: garten-c2
       text: In den Ferien müsste jemand gießen, und bisher hat sich niemand gemeldet.
       seite: contra
@@ -114,8 +116,8 @@
   frage: Soll es an unserer Schule einheitliche Kleidung geben?
   frageProW: Warum wäre einheitliche Kleidung an unserer Schule sinnvoll?
   frageContraW: Welche Nachteile hätte einheitliche Kleidung an unserer Schule?
-  einleitung: "Anlass und Frage: Ein Elternbrief schlägt Schulkleidung vor."
-  schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
+  einleitung: Ein Elternbrief schlägt Schulkleidung vor.
+  schluss: Die Frage wird beantwortet, und es steht da, was nun geschehen soll.
   argumente:
     - id: kleidung-p1
       text: Morgens ginge das Anziehen schneller.
@@ -136,23 +138,24 @@
       text: Einige finden die Farbe unschön.
       seite: contra
       gewicht: 1
-      warum: Das ist Geschmack einzelner.
+      warum: Das ist Geschmack Einzelner.
     - id: kleidung-c2
       text: Viele zeigen mit Kleidung, wer sie sind.
       seite: contra
       gewicht: 2
       warum: Das betrifft viele persönlich.
     - id: kleidung-c3
-      text: Laut einer Befragung an unserer Schule könnte sich jede dritte Familie die zusätzliche Kleidung nur schwer leisten.
+      text: Laut einer Befragung an unserer Schule könnte sich jede dritte Familie die zusätzliche Kleidung nur schwer
+        leisten.
       seite: contra
       gewicht: 3
-      warum: "Geld, das vielen Familien fehlen würde, und eine Befragung belegt es."
+      warum: Geld, das vielen Familien fehlen würde, und eine Befragung belegt es.
 - id: mensa
   frage: Soll es in der Mensa einen Tag ohne Fleisch geben?
   frageProW: Warum ist ein fleischfreier Tag in der Mensa sinnvoll?
   frageContraW: Welche Nachteile hätte ein fleischfreier Tag in der Mensa?
-  einleitung: "Anlass und Frage: Die Mensa plant einen neuen Speiseplan."
-  schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
+  einleitung: Die Mensa plant einen neuen Speiseplan.
+  schluss: Die Frage wird beantwortet, und es steht da, was nun geschehen soll.
   argumente:
     - id: mensa-p1
       text: Die Küche könnte neue Rezepte ausprobieren.
@@ -173,7 +176,7 @@
       text: Manche essen nun einmal gern Schnitzel.
       seite: contra
       gewicht: 1
-      warum: Das betrifft Vorlieben einzelner.
+      warum: Das betrifft Vorlieben Einzelner.
     - id: mensa-c2
       text: Viele würden an diesem Tag lieber beim Bäcker essen.
       seite: contra
@@ -188,8 +191,8 @@
   frage: Sollen Hausaufgaben abgeschafft werden?
   frageProW: Warum wäre eine Schule ohne Hausaufgaben gut?
   frageContraW: Welche Folgen hätte es, Hausaufgaben abzuschaffen?
-  einleitung: "Anlass und Frage: Eine Lehrkraft hat vorgeschlagen, Hausaufgaben abzuschaffen."
-  schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
+  einleitung: Eine Lehrkraft hat vorgeschlagen, Hausaufgaben abzuschaffen.
+  schluss: Die Frage wird beantwortet, und es steht da, was nun geschehen soll.
   argumente:
     - id: hausaufgaben-p1
       text: Die Schultasche wäre ein bisschen leichter.
@@ -210,7 +213,7 @@
       text: Manche üben abends gern.
       seite: contra
       gewicht: 1
-      warum: Das betrifft einzelne.
+      warum: Das betrifft Einzelne.
     - id: hausaufgaben-c2
       text: Viele Eltern sehen dann nicht mehr, was in der Schule gelernt wird.
       seite: contra
@@ -225,8 +228,8 @@
   frage: Sollen Schulranzen Flügel bekommen?
   frageProW: Warum wären Schulranzen mit Flügeln praktisch?
   frageContraW: Welche Gefahren bringen Schulranzen mit Flügeln?
-  einleitung: "Anlass und Frage: Ein Erfinder stellt Schulranzen mit Flügeln vor."
-  schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
+  einleitung: Ein Erfinder stellt Schulranzen mit Flügeln vor.
+  schluss: Die Frage wird beantwortet, und es steht da, was nun geschehen soll.
   argumente:
     - id: fluegel-p1
       text: Man sieht von oben die Schule.

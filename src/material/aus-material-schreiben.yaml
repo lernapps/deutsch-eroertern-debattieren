@@ -22,17 +22,17 @@ blocks:
           - - M1 Umfrage an der Schule (erfunden)
             - "82 von 200 Befragten sagen: Ich habe in der Mittagspause keine Zeit, in Ruhe zu essen."
           - - M2 Schulärztin Dr. Aydın, Gespräch in der Schülerzeitung (erfunden)
-            - „Wer sich mittags bewegt, kann sich danach besser konzentrieren.“
+            - „Wer in einer längeren Mittagspause rausgeht und sich bewegt, kann sich danach besser konzentrieren.“
           - - M3 Leserbrief eines Vaters (erfunden)
             - „Kommen die Kinder später heim, fällt für viele das Training im Verein weg.“
           - - M4 Fahrplan der Linie 7 (erfunden)
-            - Der letzte Schulbus fährt um 15.45 Uhr. Bei längerer Pause endet der Unterricht um 15.55 Uhr.
+            - Der letzte Schulbus fährt um 15.45 Uhr. Bei längerer Pause würde der Unterricht erst um 15.55 Uhr enden.
       - type: single-choice
         id: am-start
         text: Welcher Satz gibt M2 sinngemäß und richtig wieder?
         explanation: "Wiedergabe heißt: eigene Worte, gleicher Inhalt, Quelle vorne."
         options:
-          - text: Laut M2 lernt man nach einer Bewegungspause leichter.
+          - text: Laut M2 kann man sich nach Bewegung in der Pause besser konzentrieren.
             correct: true
             info: Eigene Worte, gleicher Inhalt, Quelle genannt.
           - text: Wer sich mittags bewegt, kann sich danach besser konzentrieren.
@@ -62,8 +62,9 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: Aus dem Text muss klar sein, was aus dem Material stammt und was du meinst. Das eigene Urteil steht
-              am Schluss in eigenen Worten.
+            text: "Aus dem Text muss klar sein, was aus dem Material stammt und was du meinst. Das eigene Urteil steht
+              am Schluss in eigenen Worten. Wiedergegebene Rede steht oft im Konjunktiv I: Ein Vater schreibt, das Training
+              **falle** weg."
       - type: example
         title: Ein Absatz aus Material
         blocks:
@@ -126,7 +127,7 @@ blocks:
                 name: Überarbeiten
                 frage: Erfüllt mein Text jede Frage der Checkliste?
             vorrat: Schritte
-            station: Station {nr}, {name}, {n} Karten
+            station: "Station {nr}, {name}, Karten: {n}"
             leer: Noch keine Karte
             gelegt: liegt an Station {nr}
             zurueck: Zurücklegen
@@ -184,7 +185,7 @@ blocks:
         solution: |-
           Seit Wochen wird über eine längere Mittagspause gestritten. Soll sie kommen?
 
-          Dagegen spricht der Heimweg: Der letzte Schulbus fährt um 15.45 Uhr, der Unterricht endete erst um 15.55 Uhr (M4). Außerdem schreibt ein Vater, für viele falle das Training weg (M3).
+          Dagegen spricht der Heimweg: Der letzte Schulbus fährt um 15.45 Uhr, bei längerer Pause würde der Unterricht erst um 15.55 Uhr enden (M4). Außerdem schreibt ein Vater, für viele falle das Training weg (M3).
 
           Dem steht entgegen, dass laut Umfrage 82 von 200 Befragten die Zeit zum Essen fehlt (M1). Die Schulärztin meint, man könne sich nach Bewegung „danach besser konzentrieren“ (M2).
 

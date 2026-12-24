@@ -2,7 +2,7 @@
 - id: analyse
   name: Sachtextanalyse
   checkliste:
-    - Nennt die Einleitung Autorin oder Autor, Titel, Textsorte, Quelle und Thema?
+    - Nennt die Einleitung Titel, Textsorte, Quelle, Thema und wer schreibt (Name oder Zeitung)?
     - Ist die Inhaltswiedergabe knapp und im Präsens?
     - Sind These, Argumente und Absicht benannt?
     - Ist jedes sprachliche Mittel mit Zitat und Wirkung belegt?
@@ -14,30 +14,30 @@
       schreibform: Sachtextanalyse
   karten:
     - id: was
-      text: Ich kläre, dass ich untersuche und nicht selbst mitstreite.
+      text: "Untersuchen oder mitstreiten: Was ist hier verlangt?"
       stationen:
         - 1
     - id: lesen
-      text: Ich markiere These, Argumente und auffällige Sprache.
+      text: Wo stecken These, Argumente und auffällige Sprache?
       stationen:
         - 2
     - id: gliedern
-      text: Ich gliedere in Einleitung, Inhalt, Aufbau, Argumentation, Sprache und Fazit.
+      text: Welche Teile bekommt meine Analyse, in welcher Reihenfolge?
       stationen:
         - 2
     - id: einl
-      text: Ich nenne in der Einleitung Titel, Textsorte, Quelle und Thema.
+      text: Am Anfang stehen Titel, Textsorte, Quelle und Thema.
       stationen:
         - 3
     - id: praesens
-      text: Ich schreibe den Inhalt knapp im Präsens auf.
+      text: Der Inhalt kommt knapp und im Präsens aufs Papier.
       stationen:
         - 3
     - id: zitate
-      text: Ich prüfe jedes Mittel auf Zitat, Zeile und Wirkung.
+      text: Hat auf meinem Blatt jedes Mittel Zitat, Zeile und Wirkung?
       stationen:
         - 4
     - id: eigene
-      text: Ich streiche Sätze, in denen ich nur meine Meinung zum Sofa sage.
+      text: "Ein Satz verrät nur, was ich vom Sofa halte: Er muss raus."
       stationen:
         - 4

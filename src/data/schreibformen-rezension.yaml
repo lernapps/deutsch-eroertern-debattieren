@@ -14,30 +14,30 @@
       schreibform: Rezension
   karten:
     - id: wer
-      text: Ich kläre, für wen ich schreibe.
+      text: Für wen ist mein Tipp gedacht?
       stationen:
         - 1
     - id: kriterien
-      text: Ich wähle Kriterien wie Spannung oder Sprache.
+      text: Worauf will ich achten, etwa Spannung oder Sprache?
       stationen:
         - 2
     - id: beispiele
-      text: Ich suche zu jedem Kriterium eine Stelle als Beispiel.
+      text: Welche Stelle im Buch zeigt das?
       stationen:
         - 2
     - id: angaben
-      text: Ich nenne zuerst Titel und wer das Buch geschrieben hat.
+      text: Am Anfang stehen Titel und Name.
       stationen:
         - 3
     - id: urteil
-      text: Ich schreibe Urteile mit „weil“ und einem Beispiel.
+      text: Jedes Urteil kommt mit „weil“ und Beispiel aufs Papier.
       stationen:
         - 3
     - id: ende
-      text: Ich prüfe, ob ich das Ende nicht verrate.
+      text: Verrät mein Text das Ende?
       stationen:
         - 4
     - id: tipp
-      text: Ich prüfe, ob eine Empfehlung am Schluss steht.
+      text: Steht am Schluss eine Empfehlung?
       stationen:
         - 4

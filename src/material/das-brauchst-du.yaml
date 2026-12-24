@@ -17,9 +17,9 @@ blocks:
     rowHeaders: true
     rows:
       - - wörtlich zitieren
-        - „Bewegung hilft beim Lernen“ (M2, Z. 3).
+        - „Wer liest, findet leichter Wörter“ (Frau Kern im Interview, Z. 3).
       - - sinngemäß wiedergeben
-        - Laut M2 lernt man mit Bewegung leichter.
+        - Laut Frau Kern fällt Lesenden das Formulieren leichter.
   - type: self-test
     question: Du übernimmst einen Satz Wort für Wort. Was gehört dazu?
     options:

@@ -15,18 +15,18 @@ blocks:
           spricht sie dich an? Danach kannst du Art, Absicht und Mittel bestimmen."
       - type: single-choice
         id: abs-start
-        text: „Die Stadt hat 2024 vier neue Spielplätze gebaut.“ Was will der Satz vor allem?
-        explanation: Er teilt eine Tatsache mit, ohne zu werten oder zu fordern.
+        text: „Die Stadt hat immerhin vier neue Spielplätze gebaut.“ Was tut das Wort „immerhin“?
+        explanation: Ein einziges Wort kann aus einer Meldung eine Wertung machen.
         options:
-          - text: Er will zum Handeln auffordern.
+          - text: Es macht die Zahl genauer, sodass man sie prüfen kann.
             correct: false
-            info: Es steht keine Forderung darin.
-          - text: Er will informieren.
+            info: Die Zahl bleibt gleich.
+          - text: Es lobt die Zahl und macht aus der Meldung eine Wertung.
             correct: true
-            info: Er nennt nur, was geschehen ist.
-          - text: Er will von einer Meinung überzeugen.
+            info: Ohne das Wort bliebe nur die Tatsache.
+          - text: Es fordert die Leser auf, selbst Spielplätze zu nutzen.
             correct: false
-            info: Es wird keine Meinung geäußert.
+            info: Eine Aufforderung steht nicht da.
   - type: section
     id: prinzip
     title: Drei Fragen an den Text
@@ -89,7 +89,7 @@ blocks:
         pairs:
           - left: „Gebrauchte Sofas kosten oft nichts.“
             right: Faktenargument
-          - left: „Die Schulärztin rät zum bequemen Sitzen.“
+          - left: „Die Ergotherapeutin Frau Berger sagt …“
             right: Autoritätsargument
           - left: „Niemand soll am Boden sitzen müssen.“
             right: normatives Argument
@@ -174,6 +174,6 @@ blocks:
           - text: Die Wirkung des Mittels ist erklärt.
             source: /untersuchen/absicht/#prinzip
         solution: "Der Text will die Leser dazu bringen, am Freitag für das Sofa zu stimmen (Z. 8 f.). Er stützt sich
-          unter anderem auf eine Fachperson, Dr. Aydın, also auf ein Autoritätsargument. Mit der rhetorischen Frage
+          unter anderem auf eine Fachperson, Frau Berger, also auf ein Autoritätsargument. Mit der rhetorischen Frage
           „Habt ihr auch genug von harten Bänken?“ (Z. 1) holt er die Leser ab: Sie nicken innerlich, bevor ein Grund
           genannt ist."

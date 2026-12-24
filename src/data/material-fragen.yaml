@@ -26,7 +26,7 @@
       seite: pro
       argumentId: konz
     - id: p2b
-      text: Die Schulärztin sagt, Bewegung am Mittag helfe beim Konzentrieren.
+      text: Die Schulärztin sagt, Bewegung in einer längeren Pause helfe beim Konzentrieren.
       typ: beleg
       seite: pro
       argumentId: konz
@@ -58,7 +58,7 @@
       seite: contra
       argumentId: bus
     - id: c2b
-      text: Der letzte Schulbus fährt um 15.45 Uhr, der Unterricht endete erst um 15.55 Uhr.
+      text: Der letzte Schulbus fährt um 15.45 Uhr, bei längerer Pause würde der Unterricht erst um 15.55 Uhr enden.
       typ: beleg
       seite: contra
       argumentId: bus

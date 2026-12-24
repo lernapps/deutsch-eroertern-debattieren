@@ -6,15 +6,15 @@
       text: Alle wollen Bänke.
     - wer: Lena
       text: Ich nicht, sie versperren den Weg.
-  hinweis: Die Leitung nimmt beide Seiten auf und fragt weiter.
+  hinweis: Überleg, was die Leitung mit Lenas Einwand tun soll.
   saetze:
     - „Lena sieht ein Problem mit dem Weg. Wo wäre Platz, ohne ihn zu versperren?“
-    - „Lena, da liegst du falsch, denn Bänke sind für alle gut, das sieht doch jede Person.“
-    - „Gut, dann reden wir über etwas anderes.“
+    - „Tom meint, alle wollen Bänke. Dann stimmen wir doch gleich ab, wo sie stehen.“
+    - „Lena, bist du wirklich dagegen? Die meisten hier wollen die Bänke doch.“
   gruende:
     - So zählt der Einwand, und das Gespräch geht weiter.
-    - So ist die Leitung Partei.
-    - So wird der Einwand übergangen.
+    - So wird der Einwand einfach übergangen.
+    - So wird Lena in eine Ecke gedrängt.
 - id: still
   frage: Was sagt Samira als Leitung jetzt?
   zeilen:
@@ -24,15 +24,15 @@
       text: Ich auch.
     - wer: Jonas
       text: Dann ist alles klar.
-  hinweis: Aylin hat noch nichts gesagt.
+  hinweis: Überleg, ob schon alle gehört wurden.
   saetze:
     - „Aylin, du hast noch nichts gesagt. Wie siehst du das?“
-    - „Dann sind wir fertig, Jonas hat recht.“
-    - „Ich sage euch jetzt mal, was ich persönlich nach allem für das Richtige halte.“
+    - „Jonas, fass noch einmal zusammen, warum der Basar deiner Meinung nach reicht.“
+    - „Ist jemand dagegen? Nein? Dann machen wir beim nächsten Punkt weiter.“
   gruende:
     - So bekommen auch Stille eine Gelegenheit.
-    - So endet es, bevor alle gehört wurden.
-    - So redet die Leitung selbst mit.
+    - So reden wieder nur die, die schon geredet haben.
+    - So traut sich niemand, der noch überlegt.
 - id: abschluss
   frage: Was sagt Samira als Leitung jetzt?
   zeilen:
@@ -40,12 +40,14 @@
       text: Basar im Mai.
     - wer: Tom
       text: Und Bänke an der Mauer.
-  hinweis: Die Zeit ist um. Die Leitung sichert das Ergebnis.
+    - wer: Aylin
+      text: Ich frage nach, was das kostet.
+  hinweis: Die Zeit ist um. Was braucht die Gruppe jetzt?
   saetze:
     - "„Wir halten fest: Basar im Mai, Bänke an der Mauer, die Kosten klärt Aylin.“"
-    - „Gut, Schluss, mir reicht es für heute.“
-    - „Ich finde übrigens den Basar im Juni besser.“
+    - „Basar und Bänke finde ich auch gut. Danke euch, das war eine schöne Runde!“
+    - „Gut, darüber reden wir beim nächsten Mal noch einmal ganz von vorn.“
   gruende:
     - So weiß jede Person, was beschlossen ist.
+    - So wertet die Leitung, und das Ergebnis bleibt ungenau.
     - So geht das Ergebnis verloren.
-    - So macht die Leitung die Einigung wieder auf.

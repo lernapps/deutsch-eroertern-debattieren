@@ -11,8 +11,9 @@ blocks:
     title: Lies zuerst
     blocks:
       - type: text
-        text: Eine Nachricht meldet, was geschieht. Ein Kommentar sagt, was davon zu halten ist. Danach kannst du beides
-          unterscheiden und selbst kommentieren.
+        text: "Du hast fremde Argumente untersucht, jetzt beziehst du selbst Position. Eine Nachricht (hier: Meldung)
+          sagt, was geschieht. Ein Kommentar sagt, was davon zu halten ist. Danach kannst du beides unterscheiden und
+          selbst kommentieren."
       - type: vue-component
         id: ko-lesen
         component: TextReader
@@ -36,13 +37,13 @@ blocks:
         text: Welcher Satz steht in der Meldung und nicht im Kommentar?
         explanation: Die Meldung berichtet ohne Wertung.
         options:
-          - text: Wer das Bad unter der Woche schließt, spart falsch.
+          - text: Wer das Bad unter der Woche schließt, spart an der falschen Stelle.
             correct: false
-            info: „spart falsch“ ist eine Wertung.
+            info: „an der falschen Stelle“ ist eine Wertung.
           - text: Entschieden ist noch nichts.
             correct: true
             info: Er stellt nur fest, wie es steht.
-          - text: Der Stadtrat sollte Nein sagen, bevor es zu spät ist.
+          - text: Der Stadtrat sollte Nein sagen, bevor das Wasser abgelassen ist.
             correct: false
             info: „sollte“ zeigt eine Meinung.
   - type: section
@@ -57,7 +58,7 @@ blocks:
         rowHeaders: true
         rows:
           - - Anlass
-            - "in einem Satz: worum geht es? · Das Bad soll werktags schließen."
+            - "in einem Satz: Worum geht es? · Das Bad soll werktags schließen."
           - - Position
             - was hältst du davon? · „spart an der falschen Stelle“
           - - Argumente
@@ -84,7 +85,7 @@ blocks:
             file: hallenbad
             as: credit
           tasks:
-            - task: Markiere, wo die Person des Kommentars Position bezieht.
+            - task: Markiere den Satz, in dem die Position zum ersten Mal steht.
               category: Position
               passages:
                 - Wer das Bad unter der Woche schließt, spart an der falschen Stelle.
@@ -126,10 +127,10 @@ blocks:
             info: Ein Bild, das urteilt.
       - type: ordering
         id: ko-steigern
-        text: Ordne die Argumente für einen Kommentar, vom schwächsten zum stärksten.
+        text: Ordne diese Argumente gegen die Schließung, vom schwächsten zum stärksten.
         explanation: "Wer steigert, endet auf dem, was am meisten zählt: Sicherheit vor Bequemlichkeit."
         items:
-          - Am Wochenende ist das Bad sowieso voll.
+          - Am Wochenende wird das Bad dann sehr voll.
           - Der Verein kann unter der Woche nicht trainieren.
           - Kinder lernen ohne Unterrichtszeit nicht schwimmen.
       - type: single-choice
@@ -137,13 +138,13 @@ blocks:
         text: Welcher Schluss passt zum Kommentar?
         explanation: Ein Schluss spitzt zu und bringt nichts Neues.
         options:
-          - text: Übrigens ist auch die Bibliothek oft geschlossen.
+          - text: Außerdem kostet ein neues Dach fürs Bad noch viel Geld.
             correct: false
-            info: Das ist ein neues Thema.
+            info: Das ist ein neues Argument.
           - text: Wer jetzt schließt, spart am Ende an der Sicherheit.
             correct: true
             info: Er spitzt die Argumente zu.
-          - text: Alles hat eben seine Vorteile und auch Nachteile.
+          - text: Man kann das so oder so sehen, beides hat etwas für sich.
             correct: false
             info: Er bezieht keine Position.
       - type: vue-component
@@ -172,7 +173,7 @@ blocks:
                 name: Überarbeiten
                 frage: Erfüllt mein Text jede Frage der Checkliste?
             vorrat: Schritte
-            station: Station {nr}, {name}, {n} Karten
+            station: "Station {nr}, {name}, Karten: {n}"
             leer: Noch keine Karte
             gelegt: liegt an Station {nr}
             zurueck: Zurücklegen

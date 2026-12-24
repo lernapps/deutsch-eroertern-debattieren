@@ -11,8 +11,7 @@ blocks:
     title: Probier zuerst
     blocks:
       - type: text
-        text: Deine Gliederung steht. Jetzt wird aus den Punkten ein Text. Danach kannst du hinführen, verbinden und
-          abschließen.
+        text: Hast du eine Gliederung, aus den Punkten ein Text. Danach kannst du hinführen, verbinden und abschließen.
       - type: single-choice
         id: es-start
         text: "Frage: Warum ist ein Schulgarten sinnvoll? Welche Einleitung führt am besten zur Frage hin?"

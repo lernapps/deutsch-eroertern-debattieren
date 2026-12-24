@@ -3,8 +3,9 @@
   titel: Fahrradständer vor die Schule
   teile:
     - id: r1
-      text: Vor unserer Schule stehen seit Jahren nur acht Fahrradständer.
+      text: Seit August hat unsere Schule einen neuen Hausmeister.
       typ: information
+      signal: Seit
     - id: r2
       text: Die Stadt sollte deshalb mindestens dreißig neue aufstellen.
       typ: these
@@ -29,7 +30,7 @@
   titel: Ein leiser Raum in der Pause
   teile:
     - id: l1
-      text: In unserer Schule gibt es in der Mittagspause keinen leisen Ort.
+      text: Unsere Schule hat drei Gebäude und eine Turnhalle.
       typ: information
     - id: l2
       text: Deshalb braucht die Schule einen Ruheraum.
@@ -40,7 +41,7 @@
       typ: begruendung
       signal: weil
     - id: l4
-      text: Gestern saß Ayla mit Kopfhörern auf der Treppe, um zu lesen.
+      text: Gestern saß Kim mit Kopfhörern auf der Treppe, um zu lesen.
       typ: beispiel
       signal: Gestern
     - id: l5

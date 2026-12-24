@@ -7,7 +7,7 @@ licence: CC-BY-4.0
 Habt ihr auch genug von harten Bänken?
 Wir alle verbringen hier jeden Tag viele Stunden.
 Niemand soll am Boden sitzen müssen, niemand!
-Die Schulärztin Dr. Aydın sagt:
+Die Ergotherapeutin Frau Berger sagt:
 „Wer mittags entspannt sitzt, lernt am Nachmittag ruhiger.“
 Gute Sofas halten viele Jahre,
 und gebrauchte bekommt man oft geschenkt.

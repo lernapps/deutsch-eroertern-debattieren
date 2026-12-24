@@ -84,9 +84,9 @@ blocks:
         props:
           modus: dialektik
           muster: sanduhr
-          streitfragen: &id001
+          streitfragen:
             data: dialektik-fragen
-          texte: &id002
+          texte:
             data: baukasten-texte
           anzahl: 2
         examples:
@@ -110,8 +110,10 @@ blocks:
         props:
           modus: dialektik
           muster: reissverschluss
-          streitfragen: *id001
-          texte: *id002
+          streitfragen:
+            data: dialektik-fragen
+          texte:
+            data: baukasten-texte
           anzahl: 2
         examples:
           accepted:
@@ -135,9 +137,9 @@ blocks:
         component: Gliederung
         props:
           muster: sanduhr
-          themen: &id003
+          themen:
             data: gliederungen
-          texte: &id004
+          texte:
             data: gliederung-texte
         examples:
           accepted:
@@ -165,8 +167,10 @@ blocks:
         component: Gliederung
         props:
           muster: reissverschluss
-          themen: *id003
-          texte: *id004
+          themen:
+            data: gliederungen
+          texte:
+            data: gliederung-texte
         examples:
           accepted:
             - seed: 1

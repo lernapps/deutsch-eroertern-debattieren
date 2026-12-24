@@ -11,7 +11,7 @@ blocks:
     blocks:
       - type: text
         text: Du hast Gliederung, Einleitung, Überleitungen und Schluss geübt. Jetzt schreibst du alles am Stück. Danach
-          weißt du, was du in welcher Reihenfolge tust.
+          weißt du, was du in welcher Reihenfolge tust. Dein **Adressat** ist, wer den Text liest.
       - type: multiple-choice
         id: ls-vorher
         text: Was erledigst du, bevor du den ersten Satz der Erörterung schreibst?
@@ -45,7 +45,7 @@ blocks:
             adressat: Adressat
             schreibform: Schreibform
             duBistHier: Du bist hier
-            stationen: &id001
+            stationen:
               - nr: 1
                 name: Ziel und Adressat
                 frage: Für wen schreibe ich, und wozu?
@@ -94,9 +94,21 @@ blocks:
             anlass: Anlass
             adressat: Adressat
             schreibform: Schreibform
-            stationen: *id001
+            stationen:
+              - nr: 1
+                name: Ziel und Adressat
+                frage: Für wen schreibe ich, und wozu?
+              - nr: 2
+                name: Plan
+                frage: Welche Ideen brauche ich, und in welcher Reihenfolge?
+              - nr: 3
+                name: Schreiben
+                frage: Wie sage ich meinen Plan in Sätzen?
+              - nr: 4
+                name: Überarbeiten
+                frage: Erfüllt mein Text jede Frage der Checkliste?
             vorrat: Schritte
-            station: Station {nr}, {name}, {n} Karten
+            station: "Station {nr}, {name}, Karten: {n}"
             leer: Noch keine Karte
             gelegt: liegt an Station {nr}
             zurueck: Zurücklegen
@@ -157,7 +169,7 @@ blocks:
       - type: open-task
         id: ls-offen
         task: Schreib eine lineare Erörterung zur Frage „Welche Vorteile hätte eine Bücherecke in der Pausenhalle?“
-          mit Einleitung, drei Argumenten und Schluss. Überarbeite sie danach mit der Checkliste.
+          mit Einleitung, drei Argumenten und Schluss. Überarbeite sie beim Vergleichen mit den Prüfpunkten.
         points:
           - text: Die Einleitung führt zur Frage hin, ohne sie zu beantworten.
             source: /gliedern/einleitung-schluss/#prinzip

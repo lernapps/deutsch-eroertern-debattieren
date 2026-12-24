@@ -1,6 +1,6 @@
 ---
 title: Mehr Bäume auf den Schulhof
-author: R. Demir (erfunden)
+author: R. Demir aus Klasse 10 (erfunden)
 source: eigener Text für diese App, Person und Zahlen erfunden
 licence: CC-BY-4.0
 ---

@@ -11,8 +11,8 @@ blocks:
     title: Probier zuerst
     blocks:
       - type: text
-        text: Bisher hast du Belege selbst gewusst. Jetzt kommen sie aus Material, und du sagst, woher. Danach kannst
-          du sichten, zustecken und prüfen.
+        text: Bisher hast du Belege aus dem Gedächtnis genommen. Jetzt kommen sie aus Material, und du sagst, woher.
+          Danach kannst du Material sichten, Belege zuordnen und prüfen.
       - type: table
         caption: "Material zur Frage: Soll die Mittagspause länger werden?"
         header:
@@ -23,11 +23,11 @@ blocks:
           - - M1 Umfrage an der Schule (erfunden)
             - "82 von 200 Befragten sagen: Ich habe in der Mittagspause keine Zeit, in Ruhe zu essen."
           - - M2 Schulärztin Dr. Aydın, Gespräch in der Schülerzeitung (erfunden)
-            - „Wer sich mittags bewegt, kann sich danach besser konzentrieren.“
+            - „Wer in einer längeren Mittagspause rausgeht und sich bewegt, kann sich danach besser konzentrieren.“
           - - M3 Leserbrief eines Vaters (erfunden)
             - „Kommen die Kinder später heim, fällt für viele das Training im Verein weg.“
           - - M4 Fahrplan der Linie 7 (erfunden)
-            - Der letzte Schulbus fährt um 15.45 Uhr. Bei längerer Pause endet der Unterricht um 15.55 Uhr.
+            - Der letzte Schulbus fährt um 15.45 Uhr. Bei längerer Pause würde der Unterricht erst um 15.55 Uhr enden.
       - type: single-choice
         id: si-start
         text: Welches Material spricht gegen eine längere Mittagspause, weil der Heimweg schwierig würde?
@@ -62,12 +62,12 @@ blocks:
               **Klingt nur ähnlich:** 82 von 200 haben keine Zeit zum Essen (M1). Da geht es ums Essen, nicht um Konzentration.
   - type: section
     id: ueben
-    title: Zustecken und prüfen
+    title: Belege zuordnen und prüfen
     blocks:
       - type: matching
         id: si-zuordnen
         text: Was tut das Material für die Frage?
-        explanation: "Lies, was wirklich dasteht, und frag: für Ja, für Nein, oder gar nicht?"
+        explanation: "Lies, was wirklich dasteht, und frag: für Ja, für Nein oder gar nicht?"
         pairs:
           - left: M1 Umfrage
             right: "stützt Ja: Zeit zum Essen"
@@ -84,9 +84,9 @@ blocks:
           modus: stecken
           quellePflicht: true
           seiteVorgeben: true
-          streitfragen: &id001
+          streitfragen:
             data: material-fragen
-          texte: &id002
+          texte:
             data: baukasten-texte
         examples:
           accepted:
@@ -115,38 +115,17 @@ blocks:
           - text: Ein Vater schreibt, dass dann für viele das Training wegfalle (M3).
             correct: true
             info: Er nennt genau das Training und die Quelle.
-      - type: vue-component
-        id: si-zweit
-        component: Argumentbaukasten
-        props:
-          modus: stecken
-          quellePflicht: true
-          streitfragen: *id001
-          texte: *id002
-        examples:
-          accepted:
-            - seed: 1
-              answer:
-                these: these-pro
-                begruendung: p1
-                beispiel: p1b
-          rejected:
-            - seed: 1
-              answer:
-                these: these-pro
-                begruendung: p1b
-                beispiel: p1
       - type: single-choice
         id: si-zahl
-        text: "Ein Text behauptet: „Bewegung macht 30 Prozent schlauer.“ Was fehlt?"
-        explanation: Eine Zahl ohne Herkunft ist kein Beleg.
+        text: Ein Vater schreibt, für viele falle das Training weg (M3). Was zeigt dieser Leserbrief wirklich?
+        explanation: Ein Leserbrief ist die Aussage einer Person. Wie viele betroffen sind, müsste erst jemand zählen.
         options:
-          - text: Ein stärkeres Wort als „schlauer“, damit es wirkt.
+          - text: Dass viele Kinder ihr Training verlieren, denn so steht es ja gedruckt.
             correct: false
-            info: Stärkere Wörter machen die Zahl nicht wahrer.
-          - text: Ein zweiter Satz, der die Zahl noch einmal nennt.
+            info: Gedruckt ist noch nicht gezählt.
+          - text: Dass alle Vereine ihre Zeiten nach der Schule richten müssten.
             correct: false
-            info: Wiederholen belegt nichts.
-          - text: Wer das gezählt hat und wo man es nachlesen kann.
+            info: Davon steht nichts im Brief.
+          - text: Dass eine Person diese Sorge hat. Wie viele betroffen sind, ist offen.
             correct: true
-            info: Erst mit Quelle kann man die Zahl prüfen.
+            info: Mehr steht nicht fest.

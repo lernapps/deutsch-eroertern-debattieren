@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 1
-failedChecks: { checks-pass: 6 }
+failedChecks: { checks-pass: 7 }
 ---
 
 # Plan: deutsch-eroertern-debattieren, first version
@@ -35,6 +35,8 @@ Sachtexte, schreiben Kommentar und Rezension und leiten Diskussion und Debatte.
 - Sachtexte in Kapitel 4 mit `AnnotatedText` und Markierübung aus app-templates (Orchestrator).
 
 ## Notes
+
+- Lern- und Fachprüfung der ganzen App (zwei getrennte Prüfer): falsche Zitate, erfundene Angaben in Zusammenfassungen und Musterlösungen, Widersprüche (Redezeit, Rezensionstext) behoben; absurde falsche Antworten durch knappe ersetzt; Karten des Schreibfahrplans neu formuliert; zweiter Baukasten auf „Material sichten“ entfernt. Offen: Zuordnen und Reihenfolge sagen bei Fehlern nur die Anzahl (Plattform); Reihenfolge-Aufgaben brechen Wörter auf 360 px (Plattform).
 
 **Bausteine** (Lernlandkarte Deutsch, deutsch.json, geöffnet 2026-12-24), je Kapitel:
 
@@ -232,9 +234,9 @@ page, which a link. -->
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
 - [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit

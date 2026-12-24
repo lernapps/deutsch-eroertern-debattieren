@@ -22,22 +22,22 @@ blocks:
         explanation: Am Ende steht das stärkste Argument. Schwer wiegt, was viele betrifft, ernste Folgen hat und belegt
           ist.
         options:
-          - text: Die Schule käme damit in die Zeitung, und alle in der Stadt würden staunen.
+          - text: 90 von 100 Befragten fänden den Hof dann schöner.
             correct: false
-            info: Das klingt groß, hat aber kaum Folgen für die Menschen an der Schule.
-          - text: Drei Biologielehrkräfte wollen dort jede Woche mit acht Klassen arbeiten.
+            info: Eine große Zahl, aber die Folge ist klein.
+          - text: Acht Klassen würden dort jede Woche Biologie lernen.
             correct: true
-            info: Viele Klassen sind betroffen, ihr Unterricht ändert sich, und die Lehrkräfte sagen es selbst.
-          - text: Die Hausmeisterin liebt Blumen und hat selbst zu Hause einen schönen Garten.
+            info: Viele, regelmäßig und fürs Lernen wichtig.
+          - text: Wer gern gärtnert, hätte dort ein neues Hobby.
             correct: false
-            info: Eine Person zu kennen ist kein Grund. Wen an der Schule betrifft es?
+            info: Es betrifft nur einige.
   - type: section
     id: prinzip
     title: So sieht eine Gliederung aus
     blocks:
       - type: text
         text: |
-          Eine **numerische Gliederung** ist ein Plan, der jedem Teil eine Nummer gibt. Du schreibst sie in Stichworten,
+          Eine **numerische Gliederung** ist ein Plan, der jedem Teil eine Nummer gibt. Du schreibst sie kurz, in Stichworten oder knappen Sätzen,
           also in kurzen Wortgruppen. Hier übst du die **lineare** Erörterung: Du gehst nur in eine Richtung, von
           leicht nach schwer. Die dialektische mit Pro und Contra kommt im nächsten Kapitel.
 
@@ -130,8 +130,8 @@ blocks:
       - type: single-choice
         id: gl-fehler
         text: "Frage: Warum ist ein Wasserspender an der Schule sinnvoll? Gliederung: 1 Anlass und Frage, 2 Argumente,
-          2.1 Laut Befragung hat jede zweite Person Kopfweh, weil sie zu wenig trinkt, 2.2 Viele mögen Sprudel lieber,
-          3 Fazit und Ausblick. Was ist falsch?"
+          2.1 Laut Befragung hat jede zweite Person Kopfweh, weil sie zu wenig trinkt, 2.2 Manchen schmeckt Sprudel
+          besser, 3 Fazit und Ausblick. Was ist falsch?"
         explanation: Im Hauptteil steigt das Gewicht. Das Argument mit Folge und Beleg gehört ans Ende.
         options:
           - text: Unter Punkt 2 steht ein Unterpunkt ganz allein.

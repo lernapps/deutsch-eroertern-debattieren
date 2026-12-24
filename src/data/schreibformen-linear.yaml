@@ -18,34 +18,34 @@
       schreibform: "lineare Erörterung: Warum wäre eine längere Pause sinnvoll?"
   karten:
     - id: leser
-      text: Ich kläre, wen ich überzeugen will.
+      text: Wen will ich eigentlich überzeugen?
       stationen:
         - 1
     - id: frage
-      text: "Ich lese die Frage genau: Verlangt sie eine oder beide Seiten?"
+      text: Verlangt die Frage eine Seite oder beide?
       stationen:
         - 1
     - id: stoff
-      text: Ich sammle Argumente und schätze ihr Gewicht.
+      text: Welche Argumente wiegen wie viel?
       stationen:
         - 2
     - id: nummern
-      text: Ich ordne die Argumente in einer numerischen Gliederung.
+      text: Welche Nummer bekommt jedes Argument?
       stationen:
         - 2
     - id: hinfuehren
-      text: Ich schreibe die Einleitung mit Anlass und Frage.
+      text: Am Anfang stehen Anlass und Frage.
       stationen:
         - 3
     - id: ausformen
-      text: Ich mache aus jedem Gliederungspunkt einen Absatz mit Überleitung.
+      text: Aus jedem Gliederungspunkt wird ein Absatz mit Überleitung.
       stationen:
         - 3
     - id: beleg
-      text: Ich prüfe, ob jedes Argument Begründung und Beispiel oder Beleg hat.
+      text: Hat jedes Argument auf dem Papier Begründung und Beispiel?
       stationen:
         - 4
     - id: und-dann
-      text: Ich ersetze das dritte „außerdem“ durch eine andere Überleitung.
+      text: "Dreimal „außerdem“ klingt eintönig: Eines muss weg."
       stationen:
         - 4

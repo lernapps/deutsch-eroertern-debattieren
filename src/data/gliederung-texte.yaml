@@ -1,24 +1,30 @@
 - aufgabeLinear: "Frage: {frage} Gib jedem Baustein seine Nummer. Alle Argumente antworten in dieselbe Richtung."
   aufgabeSanduhr: "Frage: {frage} Deine Seite: {seite}. Gliedere nach dem Muster Sanduhr."
   aufgabeReissverschluss: "Frage: {frage} Deine Seite: {seite}. Gliedere nach dem Muster Reißverschluss."
-  hauptteil: "Die Argumente (Hauptteil)"
-  nummer: "Nummer für"
-  waehle: "Nummer?"
-  vorschau: "So sieht deine Gliederung aus"
-  gewicht1: "leicht"
-  gewicht2: "mittel"
-  gewicht3: "schwer"
-  seitePro: "dafür"
-  seiteContra: "dagegen"
-  unbeantwortet: "Gib jedem Baustein eine Nummer."
-  falschDoppelt: "Die Nummer {nummer} hast du zweimal vergeben. Jeder Baustein braucht seine eigene Nummer."
+  hauptteil: Die Argumente (Hauptteil)
+  nummer: Nummer für
+  waehle: Nummer?
+  vorschau: So sieht deine Gliederung aus
+  gewicht1: leicht
+  gewicht2: mittel
+  gewicht3: schwer
+  seitePro: dafür
+  seiteContra: dagegen
+  unbeantwortet: Gib jedem Baustein eine Nummer.
+  falschDoppelt: Die Nummer {nummer} hast du zweimal vergeben. Jeder Baustein braucht seine eigene Nummer.
   falschAllein: "{nummer} steht allein. Ein Punkt wird nur geteilt, wenn es mindestens zwei Unterpunkte gibt."
   falschLuecke: "Die Unterpunkte zählst du ohne Lücke: Nach 2.1 kommt 2.2."
-  falschEinleitung: "Die Einleitung steht ganz am Anfang. Sie bekommt die erste Nummer."
-  falschSchluss: "Der Schluss steht ganz am Ende. Er bekommt die letzte Nummer, ohne Unterpunkt."
-  falschHauptteil: "Der Hauptteil ist ein eigener Punkt: Er steht zwischen Einleitung und Schluss und fasst die Argumente unter sich zusammen."
-  falschArgument: "„{text}“ ist ein Argument. Argumente sind Unterpunkte des Hauptteils und haben eine Nummer mit Punkt."
-  falschSteigt: "„{schwer}“ wiegt schwerer als „{leicht}“, steht aber davor. {warum} Das stärkste Argument kommt zuletzt."
-  falschFaellt: "Bei der Gegenseite steht das stärkste Argument zuerst. „{schwer}“ wiegt schwerer als „{leicht}“. {warum}"
-  falschSeiteSanduhr: "Sanduhr: Erst stehen alle Argumente der Gegenseite, dann alle deiner Seite. „{text}“ steht an {nummer} und bricht das."
-  falschSeiteReissverschluss: "Reißverschluss: Die Seiten wechseln sich ab, die Gegenseite beginnt. „{text}“ steht an {nummer} und bricht das."
+  falschEinleitung: Die Einleitung steht ganz am Anfang. Sie bekommt die erste Nummer.
+  falschSchluss: Der Schluss steht ganz am Ende. Er bekommt die letzte Nummer, ohne Unterpunkt.
+  falschHauptteil: "Der Hauptteil ist ein eigener Punkt: Er steht zwischen Einleitung und Schluss und fasst die
+    Argumente unter sich zusammen."
+  falschArgument: „{text}“ ist ein Argument. Argumente sind Unterpunkte des Hauptteils und haben eine Nummer mit
+    Punkt.
+  falschSteigt: „{schwer}“ wiegt schwerer als „{leicht}“, steht aber davor. {warum} Das stärkste Argument kommt
+    zuletzt.
+  falschFaellt: Bei der Gegenseite steht das stärkste Argument zuerst. „{schwer}“ wiegt schwerer als „{leicht}“.
+    {warum}
+  falschSeiteSanduhr: "Sanduhr: Erst stehen alle Argumente der Gegenseite, dann alle deiner Seite. „{text}“ steht
+    an {nummer} und bricht das."
+  falschSeiteReissverschluss: "Reißverschluss: Die Seiten wechseln sich ab, die Gegenseite beginnt. „{text}“ steht
+    an {nummer} und bricht das."

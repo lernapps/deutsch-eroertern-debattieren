@@ -14,31 +14,31 @@
       schreibform: Kommentar
   karten:
     - id: leser
-      text: Ich kläre, wen ich überzeugen will.
+      text: Wen will ich überzeugen?
       stationen:
         - 1
     - id: position
-      text: Ich entscheide, was ich für richtig halte.
+      text: Was halte ich selbst für richtig?
       stationen:
         - 1
         - 2
     - id: ordnen
-      text: Ich ordne die Argumente, sodass das stärkste zuletzt kommt.
+      text: Welches Argument ist das stärkste und kommt zuletzt?
       stationen:
         - 2
     - id: anlass
-      text: Ich nenne zuerst in einem Satz, was passiert ist.
+      text: Der erste Satz sagt, was passiert ist.
       stationen:
         - 3
     - id: spitze
-      text: Ich schreibe einen zugespitzten Schlusssatz.
+      text: Ganz am Ende steht ein zugespitzter Satz.
       stationen:
         - 3
     - id: nachricht
-      text: Ich prüfe, ob Meinung und Meldung getrennt sind.
+      text: Sind auf meinem Blatt Meldung und Meinung getrennt?
       stationen:
         - 4
     - id: neu
-      text: Ich streiche Argumente, die erst im Schluss neu auftauchen.
+      text: "Im Schluss taucht ein neues Argument auf: Es muss raus."
       stationen:
         - 4

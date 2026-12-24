@@ -93,7 +93,7 @@ blocks:
             file: baeume
             as: credit
           tasks:
-            - task: Markiere die These.
+            - task: Markiere den Satz, in dem die These zum ersten Mal steht.
               category: These
               passages:
                 - Die Stadt sollte dort endlich Bäume pflanzen.
@@ -149,7 +149,7 @@ blocks:
                 r6: entkraeftung
       - type: single-choice
         id: ze-beispiel
-        text: „Gestern saß Ayla mit Kopfhörern auf der Treppe.“ Warum ist das kein Beleg?
+        text: „Gestern saß Kim mit Kopfhörern auf der Treppe.“ Warum ist das kein Beleg?
         explanation: Ein Beispiel erzählt einen Fall. Ein Beleg nennt, woher man etwas weiß, etwa eine Zählung.
         options:
           - text: Er steht nicht am Anfang des Textes, sondern weiter unten.

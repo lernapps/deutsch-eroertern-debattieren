@@ -17,12 +17,12 @@
   frage: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel.
   zeilen:
     - wer: Leitung
-      text: "Die Schlussrede: 30 Sekunden."
+      text: "Die Schlussrede: eine Minute."
     - wer: Ben
-      text: Wir bleiben bei Nein, und ich rede einfach weiter, auch wenn die Glocke klingelt.
+      text: Wir bleiben bei Nein, und ich rede einfach weiter, auch wenn meine Zeit um ist.
     - wer: Erin
       text: Wir sagen Ja.
-    - wer: Mira
+    - wer: Noah
       text: "Zum Schluss: Ja."
   zeile: 2
   regel: zeit
@@ -35,7 +35,7 @@
     - wer: Erin
       text: Ja, denn Pausen helfen.
     - wer: Ben
-      text: Stopp, das ist falsch, lass mich sofort!
+      text: Stopp, das ist falsch, lass mich sofort reden!
     - wer: Leitung
       text: Danach kommt Ben.
   zeile: 3
@@ -44,10 +44,10 @@
 - id: r2
   frage: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel.
   zeilen:
-    - wer: Mira
+    - wer: Noah
       text: Ich bin noch nicht dran, aber ich fange schon an.
     - wer: Leitung
-      text: Mira, warte bitte.
+      text: Noah, warte bitte.
     - wer: Erin
       text: Ja, weil Ruhe nützt.
     - wer: Ben
@@ -59,12 +59,12 @@
   frage: Wo wird eine Regel der Debatte gebrochen? Tippe die Blase an und wähle die Regel.
   zeilen:
     - wer: Leitung
-      text: Mira spricht für die Ja-Seite.
+      text: Noah spricht für die Ja-Seite.
     - wer: Ben
-      text: Die Glocke ist gleich dran.
+      text: Gleich ist die Zeit um.
     - wer: Erin
       text: Wir sagen Ja.
-    - wer: Mira
+    - wer: Noah
       text: Eigentlich finde ich die Nein-Seite besser und argumentiere jetzt für sie.
   zeile: 4
   regel: seite
@@ -78,7 +78,7 @@
       text: Ja, ich bin doch auch dafür, die Pause länger zu machen.
     - wer: Erin
       text: Danke.
-    - wer: Mira
+    - wer: Noah
       text: Wir sagen Ja.
   zeile: 2
   regel: seite
@@ -92,7 +92,7 @@
       text: Ja, weil man dann isst.
     - wer: Ben
       text: Du hast doch nie Ahnung von irgendwas.
-    - wer: Mira
+    - wer: Noah
       text: Nein, weil der Bus fährt.
   zeile: 3
   regel: person
@@ -106,7 +106,7 @@
       text: Das sagst du nur, weil du langsam bist.
     - wer: Leitung
       text: Bitte zum Argument.
-    - wer: Mira
+    - wer: Noah
       text: Ja, weil Pausen erholen.
   zeile: 2
   regel: person

@@ -13,31 +13,31 @@
       schreibform: materialgestützter Text
   karten:
     - id: wer
-      text: Ich kläre, wer entscheidet und was diese Leute wissen müssen.
+      text: Wer entscheidet, und was müssen diese Leute wissen?
       stationen:
         - 1
     - id: sichten
-      text: Ich markiere in jedem Material, ob es für Ja oder Nein spricht.
+      text: Spricht dieses Material für Ja oder für Nein?
       stationen:
         - 2
     - id: gliedern
-      text: Ich ordne die Belege den Argumenten zu und gliedere.
+      text: Welcher Beleg gehört zu welchem Argument?
       stationen:
         - 2
     - id: wieder
-      text: Ich schreibe „Laut M1 …“ und gebe die Zahl mit eigenen Worten wieder.
+      text: Aus der Zahl in M1 wird ein Satz mit „Laut M1 …“.
       stationen:
         - 3
     - id: zitat
-      text: Ich setze wörtlich Übernommenes in Anführungszeichen.
+      text: Um wörtlich Übernommenes kommen Anführungszeichen.
       stationen:
         - 3
         - 4
     - id: quellen
-      text: Ich prüfe, ob jeder Beleg eine Quelle hat.
+      text: Steht auf meinem Blatt bei jedem Beleg eine Quelle?
       stationen:
         - 4
     - id: urteil
-      text: Ich prüfe, ob mein eigenes Urteil erkennbar bleibt.
+      text: Ist mein eigenes Urteil noch zu erkennen?
       stationen:
         - 4

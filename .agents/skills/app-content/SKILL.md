@@ -81,3 +81,7 @@ und Zahlen sind erfunden und auf der Seite als erfunden gekennzeichnet. Echte Ta
 - Tabellen höchstens zwei Spalten, sonst scrollen sie auf dem Handy.
 - Reihenfolge-Aufgaben ohne Zahlen in den Teilen.
 - Eigene Komponenten speichern nichts und fragen nie nach Namen (Nachtrag 6).
+- Zitate auf anderen Seiten und in Musterlösungen wörtlich am Text prüfen; Zeilenangaben an der angezeigten Zählung.
+- Eine „richtige“ Zusammenfassung nennt nur, was im Gespräch wirklich gesagt wurde.
+- Falsche Antworten sind knapp daneben (schiefe Zusammenfassung, neues Argument im Schluss), nicht unhöflich oder absurd.
+- Karten im Schreibfahrplan sind als Frage oder Moment formuliert, damit nicht das erste Wort die Station verrät.

@@ -31,7 +31,7 @@
       seite: contra
       argumentId: handy-c1
       gewicht: 1
-      warum: Das betrifft einzelne und lässt sich leicht anders lösen.
+      warum: Das betrifft Einzelne und lässt sich leicht anders lösen.
     - id: handy-c2
       text: Viele brauchen das Handy, um den Vertretungsplan zu sehen.
       typ: begruendung
@@ -79,7 +79,7 @@
       seite: contra
       argumentId: beginn-c1
       gewicht: 1
-      warum: Das betrifft einzelne.
+      warum: Das betrifft Einzelne.
     - id: beginn-c2
       text: Der Nachmittag wird für viele kürzer.
       typ: begruendung
@@ -127,7 +127,7 @@
       seite: contra
       argumentId: garten-c1
       gewicht: 1
-      warum: Das betrifft einzelne und lässt sich mit Handschuhen lösen.
+      warum: Das betrifft Einzelne und lässt sich mit Handschuhen lösen.
     - id: garten-c2
       text: In den Ferien müsste jemand gießen, und bisher hat sich niemand gemeldet.
       typ: begruendung
@@ -174,7 +174,7 @@
       seite: contra
       argumentId: kleidung-c1
       gewicht: 1
-      warum: Das ist Geschmack einzelner.
+      warum: Das ist Geschmack Einzelner.
     - id: kleidung-c2
       text: Viele zeigen mit Kleidung, wer sie sind.
       typ: begruendung
@@ -222,7 +222,7 @@
       seite: contra
       argumentId: mensa-c1
       gewicht: 1
-      warum: Das betrifft Vorlieben einzelner.
+      warum: Das betrifft Vorlieben Einzelner.
     - id: mensa-c2
       text: Viele würden an diesem Tag lieber beim Bäcker essen.
       typ: begruendung
@@ -269,7 +269,7 @@
       seite: contra
       argumentId: hausaufgaben-c1
       gewicht: 1
-      warum: Das betrifft einzelne.
+      warum: Das betrifft Einzelne.
     - id: hausaufgaben-c2
       text: Viele Eltern sehen dann nicht mehr, was in der Schule gelernt wird.
       typ: begruendung

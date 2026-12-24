@@ -36,13 +36,13 @@ blocks:
         text: Was ist in dieser Rezension ein Urteil und keine Inhaltsangabe?
         explanation: Der Inhalt erzählt, was geschieht. Das Urteil sagt, wie gut es gemacht ist.
         options:
-          - text: Die Figuren überzeugen, weil Mira auch Fehler macht.
+          - text: Die Figuren überzeugen, weil Mira Fehler macht.
             correct: true
             info: Hier wird bewertet und begründet.
           - text: Die Schülerin Mira zieht auf eine kleine Insel.
             correct: false
             info: Das erzählt die Handlung.
-          - text: Ein alter Leuchtturmwärter schreibt nur noch Briefe.
+          - text: Im alten Leuchtturm liegen Briefe ohne Absender.
             correct: false
             info: Auch das gehört zum Inhalt.
   - type: section
@@ -56,6 +56,8 @@ blocks:
           - Frage und Beispiel
         rowHeaders: true
         rows:
+          - - Vier Kriterien
+            - Figuren · Spannung · Sprache · Gestaltung (Bild, Karte, Schrift)
           - - Kriterium
             - Worauf schaust du? · Sprache
           - - Begründung
@@ -67,7 +69,7 @@ blocks:
         blocks:
           - type: text
             text:
-              "Verrate das Ende nicht. „Spannend“ allein ist kein Urteil: sag, was spannend macht. Am Schluss empfiehlst
+              "Verrate das Ende nicht. „Spannend“ allein ist kein Urteil: Sag, was spannend macht. Am Schluss empfiehlst
               du oder rätst ab, und für wen."
   - type: section
     id: ueben
@@ -97,8 +99,8 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                - from: 54
-                  to: 64
+                - from: 58
+                  to: 68
           rejected:
             - seed: 1
               answer:
@@ -109,13 +111,13 @@ blocks:
         text: Welches Urteil ist begründet?
         explanation: Ohne „weil“ und Beispiel bleibt es Schwärmen.
         options:
-          - text: Total spannend und wirklich das beste Buch überhaupt!
+          - text: Spannend, weil die Sätze so kurz sind, etwa auf der ersten Seite.
             correct: false
-            info: Nur Schwärmen ohne Grund.
+            info: Kurze Sätze begründen die Sprache, nicht die Spannung.
           - text: Ich habe es in zwei Tagen gelesen, mehr sage ich nicht.
             correct: false
             info: Das Tempo begründet nichts.
-          - text: Spannend, weil man erst im dritten Brief erfährt, wer schreibt.
+          - text: Spannend, weil man lange nicht weiß, wer die Briefe schreibt.
             correct: true
             info: Kriterium, Grund und Stelle sind da.
       - type: matching
@@ -129,7 +131,7 @@ blocks:
             right: Spannung
           - left: „Die Sätze klingen wie Wellen.“
             right: Sprache
-          - left: „Die Karte der Insel vorn hilft beim Lesen.“
+          - left: „Vorn zeigt eine Karte die Insel.“
             right: Gestaltung
       - type: single-choice
         id: re-ende
@@ -139,10 +141,10 @@ blocks:
           - text: Lange weiß Mira nicht, wer die Briefe schickt.
             correct: false
             info: Das baut Spannung auf, ohne zu lösen.
-          - text: Der Wärter lebt allein am äußersten Rand der Insel.
+          - text: Mira lebt am äußersten Rand der kleinen Insel.
             correct: false
             info: Das gehört zur Ausgangslage.
-          - text: Am Schluss entpuppt sich der Wärter als Miras Großvater.
+          - text: Am Schluss stellt sich heraus, dass Miras Großvater die Briefe schrieb.
             correct: true
             info: Das ist die Auflösung.
       - type: vue-component
@@ -171,7 +173,7 @@ blocks:
                 name: Überarbeiten
                 frage: Erfüllt mein Text jede Frage der Checkliste?
             vorrat: Schritte
-            station: Station {nr}, {name}, {n} Karten
+            station: "Station {nr}, {name}, Karten: {n}"
             leer: Noch keine Karte
             gelegt: liegt an Station {nr}
             zurueck: Zurücklegen
@@ -212,7 +214,7 @@ blocks:
           - text: Am Schluss steht eine klare Empfehlung.
             source: /urteilen/rezension/#prinzip
         solution: |-
-          Der Roman „Der Leuchtturm der leisen Wörter“ von N. Kaya (erfunden) erzählt von Mira, die auf einer Insel Briefe von Unbekannten findet.
+          Der Roman „Der Leuchtturm der leisen Wörter“ von N. Kaya (erfunden) erzählt von Mira, die in einem alten Leuchtturm Briefe ohne Absender findet.
 
           Gelungen ist die Sprache: Die kurzen Sätze klingen wie Wellen, etwa beim ersten Brief. Auch Mira überzeugt, weil sie Fehler macht und daraus lernt. Schwächer ist die Mitte, in der drei Kapitel lang wenig passiert.
 

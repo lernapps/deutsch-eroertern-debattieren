@@ -21,7 +21,9 @@ blocks:
           - text: Es gibt Gründe dafür und Gründe dagegen, jede Person sieht das anders.
             correct: false
             info: Das entscheidet nichts.
-          - text: Ja, denn Ausgeschlafensein wiegt mehr als ein kürzerer Nachmittag.
+          - text:
+              Ja, denn Ausgeschlafensein wiegt mehr als ein kürzerer Nachmittag, weil ohne Schlaf der ganze Vormittag
+              leidet.
             correct: true
             info: Zwei Gewichte werden verglichen, und das Urteil hat einen Grund.
           - text: Ja, weil man ausgeschlafen besser lernt, wie ich oben schon schrieb.
@@ -106,7 +108,7 @@ blocks:
                 name: Überarbeiten
                 frage: Erfüllt mein Text jede Frage der Checkliste?
             vorrat: Schritte
-            station: Station {nr}, {name}, {n} Karten
+            station: "Station {nr}, {name}, Karten: {n}"
             leer: Noch keine Karte
             gelegt: liegt an Station {nr}
             zurueck: Zurücklegen
@@ -117,16 +119,16 @@ blocks:
             - seed: 1
               answer:
                 neu: 4
-                eigene: 2
                 muster: 2
+                eigene: 1
                 leser: 1
                 urteil: 3
           rejected:
             - seed: 1
               answer:
                 neu: 1
-                eigene: 2
                 muster: 2
+                eigene: 1
                 leser: 1
                 urteil: 3
       - type: single-choice
@@ -152,7 +154,7 @@ blocks:
       - type: open-task
         id: ab-offen
         task: Schreib eine dialektische Erörterung zur Frage „Soll es eine Stunde Sport mehr in der Woche geben?“. Wähle
-          ein Muster und je zwei Argumente. Prüfe sie mit der Checkliste.
+          ein Muster und je zwei Argumente. Überarbeite sie beim Vergleichen mit den Prüfpunkten.
         points:
           - text: Beide Seiten kommen fair zu Wort.
             source: /dialektisch/abwaegen-schreiben/#prinzip
@@ -167,6 +169,6 @@ blocks:
 
           Dagegen spricht vor allem, dass der Stundenplan dann noch voller wird und für Hobbys weniger Zeit bleibt. Manche treiben außerdem schon im Verein Sport.
 
-          Dem steht entgegen, dass nicht alle im Verein sind. Vor allem aber sagt unsere erfundene Schulärztin, dass regelmäßige Bewegung der Gesundheit nützt und das Lernen erleichtert.
+          Dem steht entgegen, dass nicht alle im Verein sind. Außerdem lernen Kinder im Verein, sich an Zeiten zu halten. Vor allem aber sagt eine Schulärztin, dass regelmäßige Bewegung der Gesundheit nützt und das Lernen erleichtert.
 
           Zwar wird der Plan voller. Schwerer wiegt jedoch die Gesundheit. Deshalb sollte die Stunde kommen, am besten am Vormittag.

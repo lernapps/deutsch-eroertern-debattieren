@@ -17,34 +17,35 @@
       schreibform: "dialektische Erörterung: Soll die Schule später beginnen?"
   karten:
     - id: leser
-      text: Ich kläre, wer meine Antwort lesen soll.
+      text: Wer soll meine Antwort lesen?
       stationen:
         - 1
     - id: sammeln
-      text: Ich sammle Argumente für Ja und für Nein.
+      text: Was spricht alles für Ja, was für Nein?
       stationen:
         - 2
     - id: muster
-      text: Ich wähle Sanduhr oder Reißverschluss und gliedere.
+      text: Sanduhr oder Reißverschluss?
       stationen:
         - 2
     - id: eigene
-      text: Ich entscheide, welche Seite meine ist, bevor ich ordne.
+      text: Welche Seite ist meine?
       stationen:
+        - 1
         - 2
     - id: wechsel
-      text: Ich schreibe „Dem steht entgegen, dass …“ an die Nahtstelle.
+      text: "An der Nahtstelle steht: „Dem steht entgegen, dass …“"
       stationen:
         - 3
     - id: urteil
-      text: Ich schreibe im Schluss, welche Seite schwerer wiegt und warum.
+      text: "Zum Ende wird abgewogen: Was wiegt schwerer und warum?"
       stationen:
         - 3
     - id: fair
-      text: Ich prüfe, ob ich die Gegenseite ohne Spott darstelle.
+      text: Ist die Gegenseite auf meinem Blatt ohne Spott dargestellt?
       stationen:
         - 4
     - id: neu
-      text: Ich streiche im Schluss ein Argument, das vorher nicht vorkam.
+      text: "Im Schluss taucht ein neues Argument auf: Es muss raus."
       stationen:
         - 4
