@@ -1,0 +1,196 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Arten, Absicht und Sprache
+description: Argumentarten, die Absicht und sprachliche Mittel bestimmen.
+competencies:
+  - argumentation-untersuchen
+scope: "Faktenargument, Autoritätsargument, normatives Argument. Absicht: informieren, überzeugen, appellieren.
+  Sprachliche Mittel (rhetorische Frage, Wiederholung, Wir-Form, Aufforderung) mit Zitat und Wirkung."
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier zuerst
+    blocks:
+      - type: text
+        text: "Du findest These und Argumente. Jetzt fragst du: Womit argumentiert die Person, was will sie, und wie
+          spricht sie dich an? Danach kannst du Art, Absicht und Mittel bestimmen."
+      - type: single-choice
+        id: abs-start
+        text: „Die Stadt hat immerhin vier neue Spielplätze gebaut.“ Was tut das Wort „immerhin“?
+        explanation: Ein einziges Wort kann aus einer Meldung eine Wertung machen.
+        options:
+          - text: Es macht die Zahl genauer, sodass man sie prüfen kann.
+            correct: false
+            info: Die Zahl bleibt gleich.
+          - text: Es lobt die Zahl und macht aus der Meldung eine Wertung.
+            correct: true
+            info: Ohne das Wort bliebe nur die Tatsache.
+          - text: Es fordert die Leser auf, die neuen Spielplätze zu nutzen.
+            correct: false
+            info: Eine Aufforderung steht nicht da.
+  - type: section
+    id: prinzip
+    title: Drei Fragen an den Text
+    blocks:
+      - type: table
+        caption: Art des Arguments
+        header:
+          - Art
+          - Stützt sich auf
+        rowHeaders: true
+        rows:
+          - - Faktenargument
+            - "Tatsachen, Zahlen: „30 von 200 stehen draußen.“"
+          - - Autoritätsargument
+            - "eine Fachperson: „Die Ärztin rät dazu.“"
+          - - normatives Argument
+            - "einen Wert: „Gerecht ist, wenn alle sitzen können.“"
+      - type: table
+        caption: Absicht und Sprache
+        header:
+          - Absicht
+          - Zeichen im Text
+        rowHeaders: true
+        rows:
+          - - informieren
+            - sachliche Aussagen, keine Wertung
+          - - überzeugen
+            - These, Gründe, Antwort auf Einwände
+          - - appellieren
+            - Aufforderung („Kommt!“), du oder wir
+      - type: text
+        text: |-
+          **Sprachliche Mittel** sind Werkzeuge der Sprache. Eine **rhetorische Frage** erwartet keine Antwort. Eine **Wiederholung** hämmert einen Gedanken ein. Die **Wir-Form** macht die Leser zu Beteiligten. Nenne immer Mittel, Zitat und Wirkung.
+
+          **So:** „‚Wir alle‘ (Z. 2) holt die Leser ins Boot.“ **So nicht:** „Der Text benutzt tolle Mittel.“
+
+          Schon ein kleines Wort wie „immerhin“, „nur“ oder „endlich“ **wertet**. Und ein Satz, der nichts stützt und nichts belegt, ist eine **bloße Behauptung**, kein Argument.
+  - type: section
+    id: ueben
+    title: Lesen und bestimmen
+    blocks:
+      - type: vue-component
+        id: abs-lesen
+        component: TextReader
+        props:
+          id: sofa
+          name: Neues Sofa für die Pausenhalle, Schülerzeitung
+          categories:
+            - id: mittel
+              name: Sprachliches Mittel
+            - id: appell
+              name: Appell
+          text:
+            file: sofa
+          credit:
+            file: sofa
+            as: credit
+        nojs:
+          file: sofa
+      - type: matching
+        id: abs-arten
+        text: Welche Art Argument ist es?
+        explanation: Frag, worauf sich der Satz stützt.
+        pairs:
+          - left: „45 von 120 Kindern haben nichts zu trinken dabei.“
+            right: Faktenargument
+          - left: „Die Ergotherapeutin Frau Berger sagt …“
+            right: Autoritätsargument
+          - left: „Niemand soll am Boden sitzen müssen.“
+            right: normatives Argument
+          - left: „Gebraucht ist sowieso immer besser.“
+            right: bloße Behauptung
+      - type: matching
+        id: abs-absichten
+        text: Welche Absicht hat der Ausschnitt?
+        explanation: Frag, was die Leser danach tun, denken oder wissen sollen.
+        pairs:
+          - left: „Das Hallenbad soll ab März werktags schließen. Entschieden ist noch nichts.“
+            right: informieren
+          - left: „Wer Kinder draußen haben will, braucht Schatten, denn Beton heizt sich auf.“
+            right: überzeugen
+          - left: „Bringt am Freitag eure Unterschrift mit!“
+            right: appellieren
+      - type: vue-component
+        id: abs-mark
+        component: MarkingExercise
+        props:
+          text:
+            file: sofa
+          credit:
+            file: sofa
+            as: credit
+          tasks:
+            - task: Markiere die Stelle, die zum Handeln auffordert.
+              category: Appell
+              passages:
+                - Kommt zur Sitzung am Freitag und stimmt für das Sofa!
+              share: 0.5
+            - task: Markiere die rhetorische Frage.
+              category: Sprachliches Mittel
+              passages:
+                - Habt ihr auch genug von harten Bänken?
+            - task: Markiere die Wiederholung, die Nachdruck gibt.
+              category: Sprachliches Mittel
+              passages:
+                - Niemand soll am Boden sitzen müssen, niemand!
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - from: 47
+                  to: 56
+          rejected:
+            - seed: 1
+              answer:
+                - from: 0
+                  to: 0
+      - type: single-choice
+        id: abs-absicht
+        text: Was ist die Absicht des Sofa-Textes?
+        explanation: Die Aufforderungen am Ende verraten den Appell. Die Gründe davor bereiten ihn vor.
+        options:
+          - text: Er will, dass die Leser zur Sitzung kommen und für das Sofa stimmen.
+            correct: true
+            info: „Kommt“ und „stimmt“ sind Aufforderungen.
+          - text: Er will nur darüber berichten, dass es in der Halle harte Bänke gibt.
+            correct: false
+            info: Er fordert deutlich etwas.
+          - text: Er will prüfen, ob Sofas für die Halle überhaupt taugen.
+            correct: false
+            info: Ein Einwand wird nicht geprüft.
+      - type: single-choice
+        id: abs-wirkung
+        text: Welche Deutung der Wir-Form in Z. 2 passt?
+        explanation: Wir-Form macht die Leser zu Beteiligten.
+        options:
+          - text: „Wir alle“ beweist als Beleg, dass wirklich jede einzelne Person im Haus so denkt.
+            correct: false
+            info: Die Form beweist nichts, sie wirkt nur.
+          - text: „Wir alle“ holt die Leser ins Boot, als ginge es sie alle an.
+            correct: true
+            info: Mittel, Stelle und Wirkung sind genannt.
+          - text: „Wir alle“ ist eine Zahl und damit ein Faktenargument.
+            correct: false
+            info: Es ist keine gezählte Angabe.
+  - type: section
+    id: schreiben
+    title: Deine Untersuchung
+    blocks:
+      - type: open-task
+        id: abs-offen
+        task:
+          "Untersuche den Sofa-Text in fünf bis sechs Sätzen: Absicht, ein Argument mit seiner Art und ein sprachliches
+          Mittel mit Zitat und Wirkung."
+        points:
+          - text: Die Absicht ist genannt und mit einer Stelle belegt.
+            source: /untersuchen/absicht/#prinzip
+          - text: Ein Argument und seine Art sind richtig bestimmt.
+            source: /untersuchen/absicht/#prinzip
+          - text: Ein Mittel ist mit Zitat in Anführungszeichen und Zeilenangabe belegt.
+            source: /untersuchen/absicht/#prinzip
+          - text: Die Wirkung des Mittels ist erklärt.
+            source: /untersuchen/absicht/#prinzip
+        solution: "Der Text will die Leser dazu bringen, am Freitag für das Sofa zu stimmen (Z. 8 f.). Er stützt sich
+          unter anderem auf eine Fachperson, Frau Berger, also auf ein Autoritätsargument. Mit der rhetorischen Frage
+          „Habt ihr auch genug von harten Bänken?“ (Z. 1) holt er die Leser ab: Sie nicken innerlich, bevor ein Grund
+          genannt ist."

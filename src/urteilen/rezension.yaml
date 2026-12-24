@@ -1,0 +1,264 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Eine Rezension schreiben
+description: Angaben, Inhalt ohne Ende, begründetes Urteil und Empfehlung.
+competencies:
+  - rezension
+scope: "Eine Rezension: Angaben zum Werk, knapper Inhalt ohne Ende, Urteil nach Kriterien (Figuren, Spannung, Sprache,
+  Gestaltung) mit Begründung und Beispiel, Empfehlung. Inhalt und Urteil bleiben getrennt."
+blocks:
+  - type: section
+    id: einstieg
+    title: Lies zuerst
+    blocks:
+      - type: text
+        text: Eine Rezension hilft anderen zu entscheiden. Sie erzählt kurz den Inhalt und begründet dann das Urteil.
+          Danach kannst du begründen statt nur zu schwärmen.
+      - type: vue-component
+        id: re-lesen
+        component: TextReader
+        props:
+          id: re-lesen
+          name: Rezension zum erfundenen Roman „Der Leuchtturm der leisen Wörter“
+          categories:
+            - id: inhalt
+              name: Inhalt
+            - id: urteil
+              name: Urteil
+          text:
+            file: rezension-leuchtturm
+          credit:
+            file: rezension-leuchtturm
+            as: credit
+        nojs:
+          file: rezension-leuchtturm
+      - type: single-choice
+        id: re-start
+        text: Was ist in dieser Rezension ein Urteil und keine Inhaltsangabe?
+        explanation: Der Inhalt erzählt, was geschieht. Das Urteil sagt, wie gut es gemacht ist.
+        options:
+          - text: Die Figuren überzeugen, weil Mira Fehler macht.
+            correct: true
+            info: Hier wird bewertet und begründet.
+          - text: Die Schülerin Mira zieht auf eine kleine Insel.
+            correct: false
+            info: Das erzählt die Handlung.
+          - text: Im alten Leuchtturm liegen Briefe ohne Absender.
+            correct: false
+            info: Auch das gehört zum Inhalt.
+  - type: section
+    id: prinzip
+    title: Kriterien, Begründung, Beispiel
+    blocks:
+      - type: table
+        caption: So ist eine Rezension aufgebaut
+        header:
+          - Teil
+          - Was drinsteht
+        rowHeaders: true
+        rows:
+          - - Angaben
+            - Titel, wer das Werk gemacht hat, Gattung
+          - - Inhalt
+            - knapp, ohne das Ende
+          - - Urteil
+            - nach Kriterien, mit Begründung und Beispiel
+          - - Empfehlung
+            - für wen, oder warum nicht
+      - type: text
+        text: Kriterien sind Figuren, Spannung, Sprache und Gestaltung (Bild, Karte, Schrift). Bei einem Film zählen
+          auch Kamera und Ton.
+      - type: table
+        caption: Ein Urteil hat drei Teile
+        header:
+          - Teil
+          - Frage und Beispiel
+        rowHeaders: true
+        rows:
+          - - Kriterium
+            - Worauf schaust du? · Sprache
+          - - Begründung
+            - Warum so? · kurze Sätze
+          - - Beispiel
+            - Wo merkt man das? · beim ersten Brief
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text:
+              "Verrate das Ende nicht. „Spannend“ allein ist kein Urteil: Sag, was spannend macht. Am Schluss empfiehlst
+              du oder rätst ab, und für wen."
+  - type: section
+    id: ueben
+    title: Üben
+    blocks:
+      - type: vue-component
+        id: re-mark
+        component: MarkingExercise
+        props:
+          text:
+            file: rezension-leuchtturm
+          credit:
+            file: rezension-leuchtturm
+            as: credit
+          tasks:
+            - task: Markiere die Schwäche, die genannt wird.
+              category: Kritik
+              passages:
+                - Drei Kapitel lang passiert fast nur Wetter, und die Spannung sinkt.
+              share: 0.5
+            - task: Markiere die Empfehlung.
+              category: Empfehlung
+              passages:
+                - Trotzdem lohnt sich das Buch für alle, die stille Geschichten mögen.
+              share: 0.5
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - from: 58
+                  to: 68
+          rejected:
+            - seed: 1
+              answer:
+                - from: 0
+                  to: 0
+      - type: single-choice
+        id: re-begruendet
+        text: Welches Urteil ist begründet?
+        explanation: Ohne „weil“ und Beispiel bleibt es Schwärmen.
+        options:
+          - text: Spannend, weil vorn im Buch eine sehr genaue Karte der ganzen kleinen Insel abgedruckt ist.
+            correct: false
+            info: Die Karte gehört zur Gestaltung, sie macht nicht spannend.
+          - text: Ich habe es in zwei Tagen gelesen, mehr sage ich nicht.
+            correct: false
+            info: Das Tempo begründet nichts.
+          - text: Spannend, weil man lange nicht weiß, wer die Briefe schreibt, etwa beim dritten Brief.
+            correct: true
+            info: Kriterium, Grund und Stelle.
+      - type: matching
+        id: re-kriterien
+        text: Zu welchem Kriterium gehört der Satz?
+        explanation: Frag, worüber der Satz spricht.
+        pairs:
+          - left: „Dass Mira auch einmal ungerecht ist, macht sie glaubwürdig.“
+            right: Figuren
+          - left: „Bis zuletzt rätselt man mit.“
+            right: Spannung
+          - left: „Kein Wort ist zu viel.“
+            right: Sprache
+          - left: „Dank der Zeichnung vorn findet man sich zurecht.“
+            right: Gestaltung
+      - type: single-choice
+        id: re-ende
+        text: Welcher Satz verrät das Ende?
+        explanation: Eine Rezension hört vor der Auflösung auf.
+        options:
+          - text: Mira erkennt die Handschrift ihres Großvaters.
+            correct: true
+            info: Damit ist das Rätsel gelöst.
+          - text: Am Ende der Insel steht der alte Leuchtturm.
+            correct: false
+            info: „Am Ende“ meint hier den Ort.
+          - text: Bald will Mira wissen, wer die Briefe schickt.
+            correct: false
+            info: Die Frage bleibt offen.
+      - type: ordering
+        id: re-aufbau
+        text: Bring die Sätze einer kurzen Rezension in die richtige Reihenfolge.
+        explanation: Angaben, Inhalt, Urteil, Empfehlung.
+        items:
+          - „Die letzte Fähre“ ist ein Jugendroman von S. Brandt (erfunden).
+          - Zwei Geschwister sitzen nach einem Streit auf dem Festland fest.
+          - Überzeugend sind die knappen Dialoge, weil man den Streit fast hört.
+          - Wer Familiengeschichten mag, sollte zugreifen.
+      - type: single-choice
+        id: re-vergleich
+        text: "Rezension A: „Mega Film, ich habe so gelacht, unbedingt ansehen!“ Rezension B: „Komisch ist der Film
+          durch sein Tempo, etwa wenn alle dieselbe Tür nehmen.“ Was macht B besser?"
+        explanation: Ein Urteil überzeugt, wenn andere es prüfen können.
+        options:
+          - text: B nennt ein Kriterium, einen Grund und eine Szene.
+            correct: true
+            info: So kann man das Urteil prüfen.
+          - text: B ist sachlicher, weil darin gar nicht gewertet wird.
+            correct: false
+            info: "B wertet durchaus: „Komisch“."
+          - text: B verrät mehr vom Ende und hilft so beim Wählen.
+            correct: false
+            info: Eine Szene ist nicht das Ende.
+      - type: vue-component
+        component: SchreibfahrplanAnzeige
+        props:
+          auftrag:
+            anlass: Die Schülerzeitung sucht Lesetipps.
+            adressat: andere in deinem Alter
+            schreibform: Rezension
+          texte:
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            duBistHier: Du bist hier
+            stationen:
+              - nr: 1
+                name: Ziel und Adressat
+                frage: Für wen schreibe ich, und wozu?
+              - nr: 2
+                name: Plan
+                frage: Welche Ideen brauche ich, und in welcher Reihenfolge?
+              - nr: 3
+                name: Schreiben
+                frage: Wie sage ich meinen Plan in Sätzen?
+              - nr: 4
+                name: Überarbeiten
+                frage: Erfüllt mein Text jede Frage der Checkliste?
+          station: 2
+          planHinweis: Plane zuerst, dann schreib.
+          checkliste:
+            - Stehen Titel und Autorin oder Autor oder Werkangaben da?
+            - Ist der Inhalt ohne das Ende wiedergegeben?
+            - Ist jede Wertung nach einem Kriterium begründet?
+            - Gibt es ein Beispiel zu jeder Wertung?
+            - Steht am Schluss eine klare Empfehlung?
+        nojs:
+          "Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeiten. Prüffragen: Stehen Titel und Autorin
+          oder Autor oder Werkangaben da? Ist der Inhalt ohne das Ende wiedergegeben? Ist jede Wertung nach einem Kriterium
+          begründet? Gibt es ein Beispiel zu jeder Wertung? Steht am Schluss eine klare Empfehlung?"
+      - type: single-choice
+        id: re-revision
+        text: "Ein Entwurf: „Das Buch ist gut. Am Schluss rettet Mira den Wärter. Ich gebe fünf Sterne.“ Was fehlt,
+          und was muss weg?"
+        explanation: Begründetes Urteil statt Ende.
+        options:
+          - text: Ein Grund mit Beispiel fehlt, und die Rettung am Schluss muss weg.
+            correct: true
+            info: Urteil begründen, Ende schützen.
+          - text: Die Sterne fehlen oben, und der erste Satz muss ganz nach hinten.
+            correct: false
+            info: Die Reihenfolge ist nicht das Problem.
+          - text: Mehr Handlung fehlt, und die Bewertung mit Sternen muss weg.
+            correct: false
+            info: Mehr Handlung begründet nichts.
+  - type: section
+    id: schreiben
+    title: Deine Rezension
+    blocks:
+      - type: open-task
+        id: re-offen
+        task: Schreib eine Rezension zu einem Buch, Film oder Spiel, das du kennst oder dir ausdenkst. Trenne Inhalt
+          und Urteil.
+        points:
+          - text: Titel und wer das Werk gemacht hat stehen da.
+            source: /urteilen/rezension/#prinzip
+          - text: Der Inhalt ist kurz und verrät das Ende nicht.
+            source: /urteilen/rezension/#prinzip
+          - text: Zwei Kriterien haben je Begründung und Beispiel.
+            source: /urteilen/rezension/#prinzip
+          - text: Am Schluss steht eine klare Empfehlung.
+            source: /urteilen/rezension/#prinzip
+        solution: |-
+          Der Film „Die letzte Straßenbahn“ (erfunden, Regie: M. Sommer) ist eine Komödie über eine Nachtfahrt. Der Fahrer Emil muss fünf sehr verschiedene Fahrgäste ans Ziel bringen, während die Strecke gesperrt wird.
+
+          Die Figuren überzeugen, weil jede ein eigenes Ziel hat: Die Studentin etwa will nur schlafen und wird doch zur Vermittlerin. Die Kamera macht die Enge spürbar, weil sie fast nie den Wagen verlässt, zum Beispiel im langen Streit an der Haltestelle, den man nur durch die Scheibe sieht. Schwächer ist der Ton, denn die Musik erklärt jedes Gefühl, besonders beim Abschied des alten Ehepaars.
+
+          Ich empfehle den Film allen, die leise Komik mögen und keine Verfolgungsjagd erwarten.

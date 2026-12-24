@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Argumente ordnen und der Schreibplan."
+recap:
+  - deutsch/argumente-ordnen
+  - deutsch/schreibplan
+recapTitles:
+  deutsch/argumente-ordnen: Argumente ordnen
+  deutsch/schreibplan: Schreibplan
+scope: |
+  Kurze Wiederholung: Argumente wiegen verschieden schwer, in einem Text steigert man sie von leicht nach schwer.
+  Vor dem Schreiben macht man einen Plan.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? **Argumente ordnen:** Ich kann Argumente nach ihrer Stärke ordnen und steigernd aufbauen.
+      **Schreibplan:** Ich kann Ideen sammeln und vor dem Schreiben zu einem Plan ordnen.
+  - type: table
+    caption: Wie schwer ein Argument wiegt
+    header:
+      - Frage (die erste zählt am meisten)
+      - Schwerer ist es, wenn …
+    rowHeaders: true
+    rows:
+      - - Wie ernst ist die Folge?
+        - es um Gesundheit, Sicherheit oder gleiche Chancen geht
+      - - Wie viele betrifft es?
+        - viele betroffen sind
+      - - Ist es belegt?
+        - eine Zählung, Befragung oder Fachperson es stützt
+  - type: self-test
+    question: In welcher Reihenfolge stehen drei Argumente in einem steigenden Text?
+    options:
+      - text: Von leicht nach schwer
+        correct: true
+        info: Das stärkste Argument bleibt am längsten im Kopf.
+      - text: Von schwer nach leicht
+        correct: false
+        info: Dann wäre der Schluss am schwächsten.
+      - text: In der Reihenfolge, in der sie dir einfallen
+        correct: false
+        info: Dann steht das stärkste Argument irgendwo. Ein Plan ordnet vorher von leicht nach schwer.

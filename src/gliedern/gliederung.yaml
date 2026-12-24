@@ -1,0 +1,203 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Eine Gliederung bauen
+description: Eine Erörterung mit einer numerischen Gliederung planen.
+competencies:
+  - gliederung-erstellen
+scope: |
+  Eine numerische Gliederung für eine lineare Erörterung: 1 Einleitung, 2 Hauptteil mit den Argumenten als 2.1, 2.2, 2.3
+  in steigender Stärke, 3 Schluss. Ein Punkt wird nur geteilt, wenn es mindestens zwei Unterpunkte gibt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier zuerst
+    blocks:
+      - type: text
+        text: |
+          Du kannst Argumente schon nach Stärke ordnen. Für einen langen Text brauchst du mehr: einen Plan mit Nummern.
+          Nach dieser Seite kannst du eine Erörterung so gliedern. Eine **Erörterung** ist ein Text, der eine
+          Frage mit Argumenten klärt, oft eine Streitfrage.
+      - type: single-choice
+        id: gl-start
+        text: Du schreibst für ein Schulgartenprojekt. Welches Argument stellst du ans Ende, damit es am längsten wirkt?
+        explanation: Am Ende steht das stärkste Argument. Zuerst zählt, wie ernst die Folge ist.
+        options:
+          - text: 90 von 100 Befragten fänden den Schulhof dann viel schöner.
+            correct: false
+            info: Eine große Zahl, aber die Folge ist klein.
+          - text: Acht Klassen würden dort jede Woche Biologie lernen.
+            correct: true
+            info: Viele, regelmäßig und fürs Lernen wichtig.
+          - text: Wer gern gärtnert, hätte dort ein neues Hobby.
+            correct: false
+            info: Es betrifft nur einige.
+  - type: section
+    id: prinzip
+    title: So sieht eine Gliederung aus
+    blocks:
+      - type: text
+        text: |-
+          Eine **numerische Gliederung** ist ein Plan, der jedem Teil eine Nummer gibt. Du schreibst sie kurz, in Stichworten oder knappen Sätzen,
+          also in kurzen Wortgruppen. Hier übst du die **lineare** Erörterung: Du gehst nur in eine Richtung, von
+          leicht nach schwer. Die dialektische mit Pro und Contra kommt im nächsten Kapitel.
+
+          Welche Form passt, verrät die Frage. Eine **Sachfrage** oder W-Frage („Warum ist ein Schulgarten sinnvoll?“,
+          „Welche Folgen hat …?“) verlangt Antworten in eine Richtung: linear. Eine **Entscheidungsfrage** („Sollen …?“)
+          verlangt Ja oder Nein und deshalb beide Seiten: dialektisch.
+
+          Zuerst zählt, wie ernst die Folge ist, etwa für Gesundheit, Sicherheit oder gleiche Chancen. Viele Betroffene und ein Beleg machen ein Argument stärker, ersetzen aber keine ernste Folge. Ein Beleg ist eine Zählung, Befragung oder Fachperson.
+      - type: multiple-choice
+        id: gl-form
+        text: Welche Fragen beantwortest du mit einer linearen Erörterung?
+        explanation: W-Fragen und Sachfragen fragen nach Gründen oder Folgen in eine Richtung. Sollen-Fragen verlangen
+          eine Entscheidung.
+        options:
+          - text: Welche Folgen hat es, wenn Kinder lange am Bildschirm sitzen?
+            correct: true
+            info: Gefragt sind Folgen, also Antworten in eine Richtung.
+          - text: Sollen Kinder unter zwölf Jahren ein eigenes Handy haben?
+            correct: false
+            info: Das ist eine Entscheidungsfrage. Du wägst Ja und Nein ab, also dialektisch.
+          - text: Warum lesen manche Jugendliche immer weniger Bücher?
+            correct: true
+            info: Die Frage sucht Gründe. Du zählst sie nach Gewicht auf, ohne Gegenseite.
+          - text: Soll der Schulhof am Wochenende für alle offen sein?
+            correct: false
+            info: Hier musst du dich entscheiden und beide Seiten prüfen.
+      - type: figure
+        image: images/gliederung.svg
+        alt: "Gliederung: 1 Einleitung. 2 Hauptteil mit 2.1 leichtem, 2.2 mittlerem und 2.3 schwerem Argument. 2.3 ist
+          in 2.3.1 und 2.3.2 geteilt. Die Balken neben den Argumenten werden länger. 3 Schluss."
+        caption: Je länger der Balken, desto schwerer wiegt das Argument.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+        author: Für diese App gezeichnet
+      - type: note
+        title: Regeln für die Nummern
+        blocks:
+          - type: text
+            text: |
+              - **1 Einleitung:** der Anlass (warum die Frage gerade aufkommt) und die Frage.
+              - **2 Hauptteil:** die Argumente als 2.1, 2.2, 2.3, ohne Lücke, das stärkste zuletzt.
+              - **3 Schluss:** Fazit (deine Antwort) und Ausblick (was nun geschehen soll).
+              - Teilst du einen Punkt, braucht er **mindestens zwei** Unterpunkte: 2.3.1 und 2.3.2.
+      - type: single-choice
+        id: gl-regel
+        text: Die Argumente sind schon steigernd geordnet. Welche Nummerierung hält die Regeln ein?
+        explanation: Die Nummern laufen ohne Lücke, und kein Unterpunkt steht allein.
+        options:
+          - text: 1, 2, 2.1, 2.2, 2.3, 3, 3.1
+            correct: false
+            info: 3.1 steht allein. Ein Punkt wird nur geteilt, wenn es zwei Unterpunkte gibt.
+          - text: 1, 1.1, 1.2, 2, 2.1, 2.2, 3
+            correct: true
+            info: Jeder geteilte Punkt hat zwei Unterpunkte, und keine Nummer fehlt.
+          - text: 1, 1.1, 1.2, 2, 2.1, 2.3, 3
+            correct: false
+            info: Unter 2 fehlt 2.2. Die Nummern laufen ohne Lücke.
+  - type: section
+    id: ueben
+    title: Selbst gliedern
+    blocks:
+      - type: vue-component
+        id: gl-zwei
+        component: Gliederung
+        props:
+          muster: linear
+          anzahl: 2
+          themen:
+            data: gliederungen
+          texte:
+            data: gliederung-texte
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                einleitung: "1"
+                hauptteil: "2"
+                schluss: "3"
+                kleidung-c1: "2.1"
+                kleidung-c2: "2.2"
+          rejected:
+            - seed: 1
+              answer:
+                einleitung: "3"
+                hauptteil: "2"
+                schluss: "1"
+                kleidung-c1: "2.1"
+                kleidung-c2: "2.2"
+      - type: single-choice
+        id: gl-fehler
+        text: "Frage: Warum ist ein Wasserspender an der Schule sinnvoll? Gliederung: 1 Anlass und Frage, 2 Argumente,
+          2.1 Laut Befragung hat jede zweite Person Kopfweh, weil sie zu wenig trinkt, 2.2 Manchen schmeckt Sprudel
+          besser, 3 Fazit und Ausblick. Was ist falsch?"
+        explanation: Im Hauptteil steigt das Gewicht. Das Argument mit Folge und Beleg gehört ans Ende.
+        options:
+          - text: Unter Punkt 2 steht ein Unterpunkt ganz allein.
+            correct: false
+            info: Unter 2 stehen zwei Unterpunkte. Diese Regel ist eingehalten.
+          - text: Vor dem Hauptteil fehlt die Einleitung mit Frage.
+            correct: false
+            info: Punkt 1 nennt Anlass und Frage. Die Einleitung ist da.
+          - text: Im Hauptteil steht das schwerere Argument zuerst.
+            correct: true
+            info: Gesundheit und Befragung wiegen schwerer als ein Geschmack.
+      - type: text
+        text: |
+          Jetzt drei Argumente. Frag bei jedem: Wie ernst ist die Folge? Wie viele betrifft es? Ist es belegt?
+      - type: vue-component
+        id: gl-schaetzen
+        component: Gliederung
+        props:
+          muster: linear
+          themen:
+            data: gliederungen
+          texte:
+            data: gliederung-texte
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                einleitung: "1"
+                hauptteil: "2"
+                schluss: "3"
+                kleidung-c1: "2.1"
+                kleidung-c2: "2.2"
+                kleidung-c3: "2.3"
+          rejected:
+            - seed: 1
+              answer:
+                einleitung: "3"
+                hauptteil: "2"
+                schluss: "1"
+                kleidung-c1: "2.1"
+                kleidung-c2: "2.2"
+                kleidung-c3: "2.3"
+      - type: open-task
+        id: gl-eigen
+        task: |
+          Schreib zur Frage „Warum sollte die Schulbibliothek in der Mittagspause öffnen?“ eine numerische Gliederung.
+          Sammle drei Argumente für eine Seite und ordne sie. Ein Argument darfst du in zwei Unterpunkte teilen.
+          Schreib darunter einen Satz: Warum wiegt dein letztes Argument am schwersten?
+        points:
+          - text: Meine Gliederung hat Einleitung (1), Hauptteil (2) und Schluss (3).
+            source: /gliedern/gliederung/#prinzip
+          - text: Die Argumente stehen als 2.1, 2.2, 2.3 und werden schwerer.
+            source: /gliedern/gliederung/#prinzip
+          - text: Kein Unterpunkt steht allein.
+            source: /gliedern/gliederung/#prinzip
+          - text: Die Punkte stehen in Stichworten, nur die Begründung darunter ist ein Satz.
+            kind: form
+        solution: |
+          **1** Anlass: Bibliothek mittags zu. Frage: Warum sollte sie öffnen?
+
+          **2** Argumente dafür
+
+          - **2.1** gemütlicher Ort zum Schmökern
+          - **2.2** Hilfe bei Hausaufgaben
+            - **2.2.1** Lexika und Rechner
+            - **2.2.2** ältere Jugendliche als Helfer
+          - **2.3** ruhiger Arbeitsplatz für viele ohne eigenen Schreibtisch, laut Befragung jede dritte Person
+
+          **3** Fazit: Öffnen lohnt sich vor allem für Kinder ohne Schreibtisch. Ausblick: Aufsicht durch Eltern.
+
+          2.3 wiegt am schwersten: Es betrifft viele, es geht um gleiche Chancen, und eine Befragung belegt es.

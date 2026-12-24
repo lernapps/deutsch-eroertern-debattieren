@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gliedern und linear erörtern
+summary: Aus geordneten Argumenten wird eine Gliederung und dann ein Text.
+pages:
+  - das-brauchst-du
+  - gliederung
+  - einleitung-schluss
+  - lineare-schreiben
+selfAssessment:
+  pages:
+    - exercises:
+        - /gliedern/gliederung/#gl-regel
+        - /gliedern/gliederung/#gl-schaetzen
+        - /gliedern/einleitung-schluss/#es-ueberleitung

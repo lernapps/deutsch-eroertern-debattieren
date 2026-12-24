@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: zitieren und wiedergeben."
+recap: deutsch/zitieren
+recapTitles:
+  deutsch/zitieren: Zitieren
+scope: "Kurze Wiederholung: wörtlich Übernommenes steht in „…“ mit Fundstelle, sinngemäß Wiedergegebenes wird mit
+  Quelle angekündigt."
+blocks:
+  - type: text
+    text: Kannst du das schon? **Zitieren:** Ich kann wörtlich und sinngemäß zitieren und die Stelle angeben.
+  - type: table
+    caption: Zwei Wege, etwas zu übernehmen
+    header:
+      - Weg
+      - So sieht er aus
+    rowHeaders: true
+    rows:
+      - - wörtlich zitieren
+        - „Wer liest, findet leichter Wörter“ (Frau Kern im Interview, Z. 3).
+      - - sinngemäß wiedergeben
+        - Laut Frau Kern fällt Lesenden das Formulieren leichter.
+  - type: self-test
+    question: Du übernimmst einen Satz Wort für Wort. Was gehört dazu?
+    options:
+      - text: Nur die Anführungszeichen, ohne Quelle.
+        correct: false
+        info: Dann weiß niemand, wo er steht.
+      - text: Anführungszeichen und die Angabe, woher er stammt.
+        correct: true
+        info: Sonst sieht es aus, als wäre er von dir.
+      - text: Nur der Name, ohne Zeichen um den Satz.
+        correct: false
+        info: Dann sieht man nicht, wo das Zitat beginnt und endet.

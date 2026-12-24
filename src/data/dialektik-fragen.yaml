@@ -1,0 +1,330 @@
+# Streitfragen für den Modus dialektik (K-10), dieselben Argumente wie gliederungen.yaml. Alle Zahlen und Personen sind erfunden.
+- id: handy
+  frage: Sollen Smartphones in der Pause verboten sein?
+  pro: Ja.
+  contra: Nein.
+  bausteine:
+    - id: handy-p1
+      text: Die Tische in der Pause wären etwas aufgeräumter.
+      typ: begruendung
+      seite: pro
+      argumentId: handy-p1
+      gewicht: 1
+      warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
+    - id: handy-p2
+      text: Laut Umfrage würde man in der Pause wieder mehr miteinander reden.
+      typ: begruendung
+      seite: pro
+      argumentId: handy-p2
+      gewicht: 2
+      warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
+    - id: handy-p3
+      text: Heimliche Fotos von Mitschülern, die für immer im Netz bleiben, gäbe es kaum noch.
+      typ: begruendung
+      seite: pro
+      argumentId: handy-p3
+      gewicht: 3
+      warum: Es geht um Gesundheit, Sicherheit oder gleiche Chancen. Das wiegt schwer, auch bei wenigen.
+    - id: handy-c1
+      text: Laut Umfrage hören viele in der Pause gern Musik über das Handy.
+      typ: begruendung
+      seite: contra
+      argumentId: handy-c1
+      gewicht: 1
+      warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
+    - id: handy-c2
+      text: Der Vertretungsplan steht nur auf dem Handy bereit.
+      typ: begruendung
+      seite: contra
+      argumentId: handy-c2
+      gewicht: 2
+      warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
+    - id: handy-c3
+      text: Kinder mit Allergie könnten im Notfall niemanden mehr schnell anrufen.
+      typ: begruendung
+      seite: contra
+      argumentId: handy-c3
+      gewicht: 3
+      warum: Es geht um Gesundheit, Sicherheit oder gleiche Chancen. Das wiegt schwer, auch bei wenigen.
+- id: beginn
+  frage: Soll die Schule später beginnen?
+  pro: Ja.
+  contra: Nein.
+  bausteine:
+    - id: beginn-p1
+      text: Man könnte gemütlicher frühstücken.
+      typ: begruendung
+      seite: pro
+      argumentId: beginn-p1
+      gewicht: 1
+      warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
+    - id: beginn-p2
+      text: Laut Verkehrsbetrieb wären die Busse morgens spürbar leerer.
+      typ: begruendung
+      seite: pro
+      argumentId: beginn-p2
+      gewicht: 2
+      warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
+    - id: beginn-p3
+      text: Ausgeschlafen lernt man besser, und das zählt in jeder Stunde.
+      typ: begruendung
+      seite: pro
+      argumentId: beginn-p3
+      gewicht: 3
+      warum: Es geht um das Lernen selbst. Das wiegt schwer, mehr als Bequemlichkeit oder Geschmack.
+    - id: beginn-c1
+      text: Laut Umfrage stehen viele gern früh auf.
+      typ: begruendung
+      seite: contra
+      argumentId: beginn-c1
+      gewicht: 1
+      warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
+    - id: beginn-c2
+      text: Der Nachmittag wird kürzer.
+      typ: begruendung
+      seite: contra
+      argumentId: beginn-c2
+      gewicht: 2
+      warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
+    - id: beginn-c3
+      text: Kleine Geschwister wären morgens allein zu Hause.
+      typ: begruendung
+      seite: contra
+      argumentId: beginn-c3
+      gewicht: 3
+      warum: Es geht um Gesundheit, Sicherheit oder gleiche Chancen. Das wiegt schwer, auch bei wenigen.
+- id: garten
+  frage: Soll unsere Schule einen Garten anlegen?
+  pro: Ja.
+  contra: Nein.
+  bausteine:
+    - id: garten-p1
+      text: 90 von 100 Befragten finden, der Hof sähe dann freundlicher aus.
+      typ: begruendung
+      seite: pro
+      argumentId: garten-p1
+      gewicht: 1
+      warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
+    - id: garten-p2
+      text: Der Biologieunterricht könnte draußen stattfinden.
+      typ: begruendung
+      seite: pro
+      argumentId: garten-p2
+      gewicht: 2
+      warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
+    - id: garten-p3
+      text: Wer unter starkem Stress leidet, fände endlich einen Ort zur Ruhe.
+      typ: begruendung
+      seite: pro
+      argumentId: garten-p3
+      gewicht: 3
+      warum: Es geht um Gesundheit, Sicherheit oder gleiche Chancen. Das wiegt schwer, auch bei wenigen.
+    - id: garten-c1
+      text: Manche mögen keine Erde an den Händen.
+      typ: begruendung
+      seite: contra
+      argumentId: garten-c1
+      gewicht: 1
+      warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
+    - id: garten-c2
+      text: Laut Hausmeisterin müsste in den Ferien jemand gießen, und niemand hat sich gemeldet.
+      typ: begruendung
+      seite: contra
+      argumentId: garten-c2
+      gewicht: 2
+      warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
+    - id: garten-c3
+      text: Die Fläche ist der einzige Fluchtweg aus dem Werkraum.
+      typ: begruendung
+      seite: contra
+      argumentId: garten-c3
+      gewicht: 3
+      warum: Es geht um Gesundheit, Sicherheit oder gleiche Chancen. Das wiegt schwer, auch bei wenigen.
+- id: kleidung
+  frage: Soll es an unserer Schule einheitliche Kleidung geben?
+  pro: Ja.
+  contra: Nein.
+  bausteine:
+    - id: kleidung-p1
+      text: Morgens würde man etwas schneller fertig.
+      typ: begruendung
+      seite: pro
+      argumentId: kleidung-p1
+      gewicht: 1
+      warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
+    - id: kleidung-p2
+      text: Laut Umfrage würde Markenkleidung kaum noch eine Rolle spielen.
+      typ: begruendung
+      seite: pro
+      argumentId: kleidung-p2
+      gewicht: 2
+      warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
+    - id: kleidung-p3
+      text: Niemand würde mehr wegen seiner Kleidung ausgeschlossen.
+      typ: begruendung
+      seite: pro
+      argumentId: kleidung-p3
+      gewicht: 3
+      warum: Es geht um Gesundheit, Sicherheit oder gleiche Chancen. Das wiegt schwer, auch bei wenigen.
+    - id: kleidung-c1
+      text: Laut Umfrage gefällt 90 von 100 die Farbe nicht.
+      typ: begruendung
+      seite: contra
+      argumentId: kleidung-c1
+      gewicht: 1
+      warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
+    - id: kleidung-c2
+      text: Mit Kleidung zeigt man, wer man ist.
+      typ: begruendung
+      seite: contra
+      argumentId: kleidung-c2
+      gewicht: 2
+      warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
+    - id: kleidung-c3
+      text: Laut Elternbeirat könnten manche Familien die zusätzliche Kleidung nicht bezahlen.
+      typ: begruendung
+      seite: contra
+      argumentId: kleidung-c3
+      gewicht: 3
+      warum: Es geht um Gesundheit, Sicherheit oder gleiche Chancen. Das wiegt schwer, auch bei wenigen.
+- id: mensa
+  frage: Soll es in der Mensa einen Tag ohne Fleisch geben?
+  pro: Ja.
+  contra: Nein.
+  bausteine:
+    - id: mensa-p1
+      text: Laut Küchenleitung sähe der Speiseplan etwas bunter aus.
+      typ: begruendung
+      seite: pro
+      argumentId: mensa-p1
+      gewicht: 1
+      warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
+    - id: mensa-p2
+      text: Man lernt Gerichte kennen, die man noch nie probiert hat.
+      typ: begruendung
+      seite: pro
+      argumentId: mensa-p2
+      gewicht: 2
+      warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
+    - id: mensa-p3
+      text: Wer zu Hause kein Gemüse bekommt, äße endlich welches.
+      typ: begruendung
+      seite: pro
+      argumentId: mensa-p3
+      gewicht: 3
+      warum: Es geht um Gesundheit, Sicherheit oder gleiche Chancen. Das wiegt schwer, auch bei wenigen.
+    - id: mensa-c1
+      text: Laut Umfrage essen viele am liebsten Schnitzel.
+      typ: begruendung
+      seite: contra
+      argumentId: mensa-c1
+      gewicht: 1
+      warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
+    - id: mensa-c2
+      text: An diesem Tag ginge man lieber zum Bäcker.
+      typ: begruendung
+      seite: contra
+      argumentId: mensa-c2
+      gewicht: 2
+      warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
+    - id: mensa-c3
+      text: Laut Küchenleitung bekämen manche dann am ganzen Tag nichts Warmes.
+      typ: begruendung
+      seite: contra
+      argumentId: mensa-c3
+      gewicht: 3
+      warum: Es geht um Gesundheit, Sicherheit oder gleiche Chancen. Das wiegt schwer, auch bei wenigen.
+- id: hausaufgaben
+  frage: Sollen Hausaufgaben abgeschafft werden?
+  pro: Ja.
+  contra: Nein.
+  bausteine:
+    - id: hausaufgaben-p1
+      text: Die Schultaschen wären ein paar Gramm leichter.
+      typ: begruendung
+      seite: pro
+      argumentId: hausaufgaben-p1
+      gewicht: 1
+      warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
+    - id: hausaufgaben-p2
+      text: Laut Umfrage bliebe am Nachmittag mehr Zeit für Sport und Freunde.
+      typ: begruendung
+      seite: pro
+      argumentId: hausaufgaben-p2
+      gewicht: 2
+      warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
+    - id: hausaufgaben-p3
+      text: Wer zu Hause keinen ruhigen Platz hat, hätte dieselben Chancen wie alle.
+      typ: begruendung
+      seite: pro
+      argumentId: hausaufgaben-p3
+      gewicht: 3
+      warum: Es geht um Gesundheit, Sicherheit oder gleiche Chancen. Das wiegt schwer, auch bei wenigen.
+    - id: hausaufgaben-c1
+      text: Laut Umfrage üben viele abends gern.
+      typ: begruendung
+      seite: contra
+      argumentId: hausaufgaben-c1
+      gewicht: 1
+      warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
+    - id: hausaufgaben-c2
+      text: Eltern sehen dann nicht mehr, was in der Schule gelernt wird.
+      typ: begruendung
+      seite: contra
+      argumentId: hausaufgaben-c2
+      gewicht: 2
+      warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
+    - id: hausaufgaben-c3
+      text: Wer nicht übt, vergisst den Stoff und kommt nicht mehr mit.
+      typ: begruendung
+      seite: contra
+      argumentId: hausaufgaben-c3
+      gewicht: 3
+      warum: Es geht um das Lernen selbst. Das wiegt schwer, mehr als Bequemlichkeit oder Geschmack.
+- id: fluegel
+  frage: Sollen Schulranzen Flügel bekommen?
+  pro: Ja.
+  contra: Nein.
+  bausteine:
+    - id: fluegel-p1
+      text: Man könnte die Schule von oben sehen.
+      typ: begruendung
+      seite: pro
+      argumentId: fluegel-p1
+      gewicht: 1
+      warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
+    - id: fluegel-p2
+      text: Der Schulweg wird für viele deutlich kürzer.
+      typ: begruendung
+      seite: pro
+      argumentId: fluegel-p2
+      gewicht: 2
+      warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
+    - id: fluegel-p3
+      text: Kinder mit Rückenschmerzen würden spürbar entlastet.
+      typ: begruendung
+      seite: pro
+      argumentId: fluegel-p3
+      gewicht: 3
+      warum: Es geht um Gesundheit, Sicherheit oder gleiche Chancen. Das wiegt schwer, auch bei wenigen.
+    - id: fluegel-c1
+      text: Viele Spinde sind für Flügel zu klein.
+      typ: begruendung
+      seite: contra
+      argumentId: fluegel-c1
+      gewicht: 1
+      warum: Die Folge ist klein, auch wenn es viele betrifft oder gezählt ist.
+    - id: fluegel-c2
+      text: Laut Flugschule müsste man erst monatelang fliegen üben.
+      typ: begruendung
+      seite: contra
+      argumentId: fluegel-c2
+      gewicht: 2
+      warum: Das verändert den Alltag spürbar, ist aber kein ernster Schaden.
+    - id: fluegel-c3
+      text: Man könnte abstürzen und sich schwer verletzen.
+      typ: begruendung
+      seite: contra
+      argumentId: fluegel-c3
+      gewicht: 3
+      warum: Es geht um Gesundheit, Sicherheit oder gleiche Chancen. Das wiegt schwer, auch bei wenigen.

@@ -1,0 +1,135 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Material sichten und Belege ziehen
+description: Aus Texten, Umfragen und Fahrplänen Belege mit Quelle ziehen.
+competencies:
+  - materialgestuetzt-argumentieren
+scope: Material sichten (stützt es Ja oder Nein, oder klingt es nur ähnlich), Belege mit Quelle einem Argument zuordnen.
+  Ein Beleg nennt, woher man etwas weiß.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier zuerst
+    blocks:
+      - type: text
+        text: Bisher hast du Belege aus dem Gedächtnis genommen. Jetzt kommen sie aus Material, und du sagst, woher.
+          Danach kannst du Material sichten, Belege zuordnen und prüfen.
+      - type: table
+        caption: "Material zur Frage: Soll die Mittagspause länger werden?"
+        header:
+          - Quelle
+          - Inhalt
+        rowHeaders: true
+        rows:
+          - - M1 Umfrage an der Schule (erfunden)
+            - "82 von 200 Befragten sagen: Ich habe in der Mittagspause keine Zeit, in Ruhe zu essen."
+          - - M2 Schulärztin Dr. Aydın, Gespräch in der Schülerzeitung (erfunden)
+            - „Wer in einer längeren Mittagspause rausgeht und sich bewegt, kann sich danach besser konzentrieren.“
+          - - M3 Leserbrief eines Vaters (erfunden)
+            - „Kommen die Kinder später heim, fällt für viele das Training im Verein weg.“
+          - - M4 Fahrplan der Linie 7 (erfunden)
+            - Der letzte Schulbus fährt um 15.45 Uhr. Bei längerer Pause würde der Unterricht erst um 15.55 Uhr enden.
+          - - M5 Aushang der Mensa (erfunden)
+            - Die Mensa verkauft von 11.30 bis 13.30 Uhr warme Gerichte.
+      - type: single-choice
+        id: si-start
+        text: Welches Material spricht gegen eine längere Mittagspause, weil der Heimweg schwierig würde?
+        explanation: M4 zeigt, dass der Unterricht dann nach dem letzten Bus endet.
+        options:
+          - text: M3, der Leserbrief des Vaters.
+            correct: false
+            info: Er spricht über das Training, nicht über den Heimweg.
+          - text: M4, der Fahrplan der Linie 7.
+            correct: true
+            info: Der Unterricht endet dann nach dem letzten Bus.
+          - text: M1, die Umfrage an der Schule.
+            correct: false
+            info: Sie zeigt fehlende Zeit beim Essen, spricht also dafür.
+  - type: section
+    id: prinzip
+    title: Stützt das die Begründung?
+    blocks:
+      - type: text
+        text: "Geh bei jedem Material drei Schritte: Worum geht es? Spricht es für Ja oder Nein? Stützt es wirklich
+          die Begründung, oder klingt es nur ähnlich? Schreib zu jedem Beleg die Quelle, etwa „M2“. Ohne Quelle kann
+          niemand nachsehen. Eine Umfrage zählt viele Antworten, ein Leserbrief ist nur eine Stimme."
+      - type: example
+        title: Stützt oder klingt nur ähnlich?
+        blocks:
+          - type: text
+            text: |-
+              Begründung: „Man kann sich danach besser konzentrieren.“
+
+              **Stützt:** Die Schulärztin sagt, Bewegung helfe beim Konzentrieren (M2).
+
+              **Klingt nur ähnlich:** 82 von 200 haben keine Zeit zum Essen (M1). Da geht es ums Essen, nicht um Konzentration.
+  - type: section
+    id: ueben
+    title: Belege zuordnen und prüfen
+    blocks:
+      - type: matching
+        id: si-zuordnen
+        text: Was tut das Material für die Frage?
+        explanation: "Lies, was wirklich dasteht, und frag: für Ja, für Nein oder gar nicht?"
+        pairs:
+          - left: M1 Umfrage
+            right: "für Ja: Vielen reicht die Zeit nicht."
+          - left: M2 Schulärztin
+            right: "für Ja: Danach lernt es sich leichter."
+          - left: M3 Leserbrief
+            right: "für Nein: Termine am Nachmittag leiden."
+          - left: M4 Fahrplan
+            right: "für Nein: Nicht alle kommen heim."
+          - left: M5 Aushang
+            right: passt zum Thema, stützt keine Seite
+      - type: vue-component
+        id: si-pro
+        component: Argumentbaukasten
+        props:
+          modus: stecken
+          quellePflicht: true
+          seiteVorgeben: true
+          streitfragen:
+            data: material-fragen
+          texte:
+            data: baukasten-texte
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                these: these-pro
+                begruendung: p1
+                beispiel: p1b
+          rejected:
+            - seed: 1
+              answer:
+                these: these-pro
+                begruendung: p1b
+                beispiel: p1
+      - type: single-choice
+        id: si-traegt
+        text: "Begründung: „Manche könnten ihr Training verpassen.“ Welcher Beleg trägt?"
+        explanation: Ein Beleg muss zur Begründung passen und seine Quelle nennen.
+        options:
+          - text: Laut M1 fehlt 82 von 200 Befragten die Zeit zum Essen.
+            correct: false
+            info: Richtig zitiert, aber es geht nicht ums Training.
+          - text: In M3 heißt es, dass dann nachmittags alle Vereine der Stadt leer bleiben.
+            correct: false
+            info: Das steht so nicht in M3.
+          - text: Ein Vater schreibt, dass dann für viele das Training wegfalle (M3).
+            correct: true
+            info: Er nennt genau das Training und die Quelle.
+      - type: single-choice
+        id: si-zahl
+        text: Ein Vater schreibt, für viele falle das Training weg (M3). Was zeigt dieser Leserbrief wirklich?
+        explanation: Ein Leserbrief ist die Aussage einer Person. Wie viele betroffen sind, müsste erst jemand zählen.
+        options:
+          - text: Dass viele Kinder ihr Training verlieren, denn so steht es ja gedruckt.
+            correct: false
+            info: Gedruckt ist noch nicht gezählt.
+          - text: Dass alle Vereine ihre Zeiten nach der Schule richten müssten.
+            correct: false
+            info: Davon steht nichts im Brief.
+          - text: Dass eine Person diese Sorge hat. Wie viele betroffen sind, ist offen.
+            correct: true
+            info: Mehr steht nicht fest.

@@ -1,0 +1,51 @@
+# Schreibfahrplan (K-01) der dialektischen Erörterung.
+- id: dialektisch
+  name: dialektische Erörterung
+  checkliste:
+    - Kommen beide Seiten fair zu Wort?
+    - Folgt der Hauptteil einem Muster?
+    - Leiten Überleitungen von Seite zu Seite?
+    - Wägt der Schluss ab und begründet das Urteil?
+  auftraege:
+    - id: handy
+      anlass: Die Schülervertretung berät ein Handyverbot.
+      adressat: die Schulkonferenz
+      schreibform: "dialektische Erörterung: Sollen Handys in der Pause verboten sein?"
+    - id: beginn
+      anlass: Ein späterer Schulbeginn steht zur Wahl.
+      adressat: die Eltern
+      schreibform: "dialektische Erörterung: Soll die Schule später beginnen?"
+  karten:
+    - id: leser
+      text: Wer soll meine Antwort lesen?
+      stationen:
+        - 1
+    - id: sammeln
+      text: Was spricht alles für Ja, was für Nein?
+      stationen:
+        - 2
+    - id: muster
+      text: Sanduhr oder Reißverschluss?
+      stationen:
+        - 2
+    - id: eigene
+      text: Welche Seite ist meine?
+      stationen:
+        - 1
+        - 2
+    - id: wechsel
+      text: "An der Nahtstelle steht: „Dem steht entgegen, dass …“"
+      stationen:
+        - 3
+    - id: urteil
+      text: "Zum Ende wird abgewogen: Was wiegt schwerer und warum?"
+      stationen:
+        - 3
+    - id: fair
+      text: Ist die Gegenseite auf meinem Blatt ohne Spott dargestellt?
+      stationen:
+        - 4
+    - id: neu
+      text: "Im Schluss taucht ein neues Argument auf: Es muss raus."
+      stationen:
+        - 4

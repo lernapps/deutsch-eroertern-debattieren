@@ -1,0 +1,113 @@
+# Texte des Argumentationsbaukastens (K-10). Ein Datensatz.
+- aufgabeStecken: "Steck ein Argument zur Frage „{frage}“. Entscheide dich: dafür oder dagegen. Tippe einen Baustein
+    an, dann ein Feld. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
+  aufgabeSteckenPro: "Frage: „{frage}“ Du bist dafür. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst
+    du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
+  aufgabeSteckenContra: "Frage: „{frage}“ Du bist dagegen. Tippe einen Baustein an, dann ein Feld. Ein volles Feld
+    leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
+  aufgabeWaage: "Frage: „{frage}“ Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)?"
+  aufgabePruefen: Ein Teil dieses Arguments passt nicht zu den anderen. Welcher?
+  aufgabeSortieren: "Frage: „{frage}“ Was ist jeder Satz?"
+  vorrat: Bausteine
+  argument: Dein Argument
+  leer: (leer)
+  gewaehlt: gewählt
+  slotThese: These
+  frageThese: Was meine ich?
+  slotBegruendung: Begründung
+  frageBegruendung: Warum?
+  slotBeispiel: Beispiel oder Beleg
+  frageBeispiel: Woran sieht man, dass das stimmt?
+  seiteFuer: "Das Argument soll dafür sein: „{frage}“"
+  seiteGegen: "Das Argument soll dagegen sein: „{frage}“"
+  waagePro: Pro
+  waageContra: Contra
+  waageGleich: Die Waage steht gerade.
+  waageNeigt: Die Waage neigt sich zu {seite}. Schwere Gründe zählen mehr.
+  typThese: These
+  typBegruendung: Begründung
+  typBeispiel: Beispiel
+  typStoerer: Überredung
+  typBeleg: Beleg
+  zirkel: Der Satz dreht sich im Kreis. Er sagt die These nur mit anderen Wörtern.
+  waehlen: "{slot} passt nicht"
+  unbeantwortet: Wähle erst alles aus. Dann kannst du prüfen.
+  unbeantwortetOrdnen: Verschiebe zuerst die Argumente. Dann kannst du prüfen.
+  falschTyp: "Feld {slot}: Frag dich „{frage}“. Der Satz „{text}“ beantwortet das nicht. Er gehört zu: {typ}."
+  falschStoerer: "Das ist kein Grund und kein Beispiel: {art}"
+  falschSeite: "Feld {slot}: „{text}“ spricht für die andere Seite. Frag: Passt der Satz zu dem, was du meinst?"
+  falschPaar: "Feld {slot}: „{text}“ zeigt etwas anderes als deine Begründung. Frag: Sieht man daran, dass genau
+    diese Begründung stimmt?"
+  falschWaage: "Lies noch einmal: „{text}“ Frag: Macht dieser Grund Lust, dafür zu stimmen, oder dagegen?"
+  falschPruefenThese: "Die These ist eine Meinung zur Frage, daran liegt es nicht. Frag beim nächsten Teil: Antwortet
+    er auf „Warum?“ und passt er zu dieser These?"
+  falschPruefenBegruendung: "An der Begründung liegt es nicht, sie antwortet auf „Warum?“. Prüf die anderen Teile:
+    Ist die These eine Meinung? Zeigt der letzte Satz genau diese Begründung?"
+  falschPruefenBeispiel: "Der letzte Satz gehört zum Thema. Der Fehler liegt davor: Ist die These eine Meinung?
+    Nennt die Begründung wirklich einen Grund für sie?"
+  falschSortierenDruck: "Schau dir „{text}“ noch einmal an. Frag: Nennt der Satz einen Grund, oder macht er nur
+    Druck?"
+  falschSortieren: "So viele Sätze passen noch nicht: {anzahl}. Schau zuerst auf „{text}“. These: Was meine ich?
+    Begründung: Warum, ganz allgemein? Beispiel: ein erzählter Fall. Beleg: Er sagt, woher man es weiß."
+  drohung: Der Satz droht. Er sagt nicht, warum.
+  schmeichelei: Der Satz schmeichelt. Er sagt nicht, warum.
+  versprechen: Der Satz verspricht eine Belohnung. Er sagt nicht, warum.
+  alleMachenDas: „Alle machen das“ ist kein Grund. Es sagt nicht, warum es gut ist.
+  behauptungOhneGrund: Der Satz wiederholt nur die Meinung. Er nennt keinen Grund.
+  aufgabeVergleichen: "Frage: „{frage}“ Welches Argument wiegt schwerer, und welche der drei Fragen macht den Unterschied?"
+  schwerer: wiegt schwerer
+  welcheFrage: Welche Frage entscheidet?
+  fragebetrifft: Wie viele betrifft es?
+  fragefolge: Wie schwer wiegt die Folge?
+  fragebelegt: Ist es belegt?
+  falschStaerker:
+    "Der Satz, den du gewählt hast, ist nicht der stärkere. Stell beiden Sätzen die drei Fragen nacheinander:
+    Wie ernst ist die Folge? Wie viele betrifft es? Ist es belegt?"
+  falschFrage: Bei dieser Frage unterscheiden sich die beiden kaum. Vergleich sie Frage für Frage.
+  aufgabeOrdnen: "These: „{these}“ Ordne die Argumente so, dass das stärkste zuletzt kommt."
+  hoch: nach oben
+  runter: nach unten
+  zuletzt: Oben steht, was du zuerst sagst. Ganz unten steht dein stärkstes Argument.
+  falschOrdnen: "Dieses Argument wiegt schwerer und gehört weiter nach unten: „{schwer}“ {warum} Das stärkste Argument
+    kommt zuletzt."
+  aufgabeEntkraeften: "Frage: „{frage}“ Deine These: „{these}“ Die Gegenseite widerspricht. Steck eine Entkräftung
+    und dann ein eigenes Argument."
+  gegenargument: "Die Gegenseite sagt:"
+  slotEntkraeftung: Entkräftung
+  frageEntkraeftung: Warum trägt das nicht oder wiegt weniger?
+  slotEigenes: Eigenes Argument
+  frageEigenes: Was spricht außerdem für dich?
+  falschAnderesGegen: „{text}“ antwortet auf ein anderes Gegenargument. Lies noch einmal, was die Gegenseite gerade
+    gesagt hat.
+  falschWiederholt: „{text}“ spricht zwar für deine Seite, antwortet aber nicht auf das Gegenargument. Eine Entkräftung
+    zeigt, warum es nicht trägt oder weniger wiegt.
+  falschGegenseite: „{text}“ hilft der Gegenseite, nicht dir.
+  falschKeinEigenes: „{text}“ antwortet nur auf ein Gegenargument. Ein eigenes Argument bringt etwas Neues für deine
+    These.
+  aufgabeDialektik: "Frage: {frage} Du bist {seite}. Ordne die Argumente nach dem Muster {muster}."
+  aufgabeZerlegen: "Text: {titel}. Was tut jeder Teil? Wähle für jeden Satz den Typ."
+  musterSanduhr: Sanduhr
+  musterReissverschluss: Reißverschluss
+  dafuer: dafür
+  dagegen: dagegen
+  falschMusterSeite: "{muster}: An Stelle {stelle} steht ein Argument der falschen Seite („{text}“). Sanduhr: erst
+    alle Argumente der Gegenseite, dann deine. Reißverschluss: immer abwechselnd, die Gegenseite beginnt."
+  falschMusterGewicht: "{muster}: An Stelle {stelle} stimmt die Stärke nicht („{text}“). Frag: Wie ernst ist die
+    Folge, wie viele betrifft es, ist es belegt?"
+  unbeantwortetZerlegen: Wähle für jeden Teil einen Typ.
+  waehleTyp: Typ wählen
+  typInformation: Information
+  typGegenargument: Gegenargument
+  typEntkraeftung: Entkräftung
+  falschZerlegen: "{anzahl} Teil(e) passen nicht. Teil {nr} ist nicht „{typ}“. Prüfe: {frage}"
+  signalHinweis: Achte auf „{signal}“.
+  fragethese: Sagt der Satz, was die Person meint, und streitet man darüber?
+  fragebegruendung: Beantwortet der Satz „Warum?“ zur These?
+  fragebeispiel: Erzählt der Satz einen einzelnen Fall?
+  fragebeleg: Nennt der Satz eine Zählung, Befragung oder Fachperson?
+  fragestoerer: Drängt der Satz, ohne einen Grund zu nennen?
+  frageinformation: Teilt der Satz nur etwas mit, ohne eine Meinung zu stützen?
+  fragegegenargument: Nennt der Satz, was gegen die These spricht?
+  frageentkraeftung: Zeigt der Satz, warum das Gegenargument nicht trägt?
+  falschQuelle: "Woher stammt die Zahl? Gib die Quelle an: Wähle den Beleg, bei dem steht, wer das sagt und wo."
+  quelle: "Quelle:"

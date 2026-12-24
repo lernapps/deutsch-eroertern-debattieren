@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Kommentar und Rezension
+summary: Ein begründetes Urteil schreiben, über ein Ereignis oder ein Werk.
+pages:
+  - das-brauchst-du
+  - kommentar
+  - rezension
+selfAssessment:
+  pages:
+    - exercises:
+        - /urteilen/kommentar/#ko-nachricht
+        - /urteilen/rezension/#re-begruendet
+        - /urteilen/rezension/#re-kriterien

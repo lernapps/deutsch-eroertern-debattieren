@@ -1,0 +1,9 @@
+# Aufgaben der Gesprächsleitung (Gespraechsszene, finden).
+- id: eroeffnen
+  name: Eröffnen
+- id: wort
+  name: Wort erteilen
+- id: impuls
+  name: Impuls geben
+- id: zusammen
+  name: Zusammenfassen

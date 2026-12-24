@@ -1,0 +1,183 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Argumentation zerlegen
+description: These, Begründungen, Belege und Gegenargumente in fremden Texten finden.
+competencies:
+  - argumentation-untersuchen
+scope:
+  "Fremde Sachtexte zerlegen: These, Begründung, Beispiel, Beleg, Gegenargument, Entkräftung, Überredung, Information.
+  Signalwörter wie „denn“, „zwar … aber“, „laut“."
+blocks:
+  - type: section
+    id: einstieg
+    title: Lies zuerst
+    blocks:
+      - type: text
+        text: Bisher hast du Argumente gebaut. Jetzt liest du den Text einer anderen Person und suchst die Bausteine.
+          Danach kannst du These und Argumente herausarbeiten.
+      - type: vue-component
+        id: ze-lesen
+        component: TextReader
+        props:
+          id: baeume
+          name: Mehr Bäume auf den Schulhof, Kommentar von R. Demir
+          categories:
+            - id: these
+              name: These
+            - id: begr
+              name: Begründung
+            - id: beleg
+              name: Beleg
+            - id: gegen
+              name: Gegenargument
+          text:
+            file: baeume
+          credit:
+            file: baeume
+            as: credit
+        nojs:
+          file: baeume
+      - type: single-choice
+        id: ze-start
+        text: Was will R. Demir in diesem Text erreichen?
+        explanation: Die These ist der Satz, um den gestritten wird. Alles andere stützt oder prüft ihn.
+        options:
+          - text: Die Stadt soll Bäume auf den Schulhof pflanzen.
+            correct: true
+            info: Das sagt der zweite Satz, und darauf läuft alles hinaus.
+          - text: Die Kinder sollen an heißen Tagen im Flur bleiben.
+            correct: false
+            info: Das beklagt die Person gerade.
+          - text: Die Gartengruppe soll ab sofort Bäume gießen.
+            correct: false
+            info: Das ist eine Antwort auf einen Einwand, nicht das Ziel.
+  - type: section
+    id: prinzip
+    title: Frag jeden Satz
+    blocks:
+      - type: table
+        caption: Acht Typen und ihre Fragen
+        header:
+          - Typ
+          - Frage und Signal
+        rowHeaders: true
+        rows:
+          - - These
+            - "Worüber streitet man? Signal: sollte, muss"
+          - - Begründung
+            - "Warum? Signal: denn, weil"
+          - - Beispiel
+            - "Welcher Fall? Signal: gestern, neulich"
+          - - Beleg
+            - "Wer hat es gezählt oder gesagt? Signal: laut, Befragung"
+          - - Gegenargument
+            - "Was spricht dagegen? Signal: zwar, manche sagen"
+          - - Entkräftung
+            - "Warum trägt das nicht? Signal: aber, doch"
+          - - Überredung
+            - "Wird gedrängt statt begründet? Signal: sonst, alle"
+          - - Information
+            - "Teilt der Satz nur mit? Signal: gibt, seit"
+      - type: text
+        text: Ein Signalwort ist nur ein Hinweis. Entscheidend ist, was der Satz im Text tut.
+  - type: section
+    id: ueben
+    title: Markieren und zerlegen
+    blocks:
+      - type: vue-component
+        id: ze-mark
+        component: MarkingExercise
+        props:
+          text:
+            file: baeume
+          credit:
+            file: baeume
+            as: credit
+          tasks:
+            - task: Markiere den Satz, in dem die These zum ersten Mal steht.
+              category: These
+              passages:
+                - Die Stadt sollte dort endlich Bäume pflanzen.
+            - task: Markiere den Beleg.
+              category: Beleg
+              passages:
+                - An sonnigen Tagen stehen nur 30 von 200 Kindern draußen.
+            - task: Markiere das Gegenargument.
+              category: Gegenargument
+              passages:
+                - Manche sagen, Bäume kosten zu viel Pflege.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - from: 8
+                  to: 14
+          rejected:
+            - seed: 1
+              answer:
+                - from: 0
+                  to: 0
+      - type: vue-component
+        id: ze-zerlegen
+        component: Argumentbaukasten
+        props:
+          modus: zerlegen
+          typen: these,begruendung,beispiel,beleg,gegenargument,entkraeftung,stoerer,information
+          fremdtexte:
+            data: fremdtexte
+          streitfragen:
+            data: dialektik-fragen
+          texte:
+            data: baukasten-texte
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                r1: information
+                r2: these
+                r3: begruendung
+                r4: beleg
+                r5: gegenargument
+                r6: entkraeftung
+          rejected:
+            - seed: 1
+              answer:
+                r1: these
+                r2: these
+                r3: begruendung
+                r4: beleg
+                r5: gegenargument
+                r6: entkraeftung
+      - type: single-choice
+        id: ze-beispiel
+        text: „Gestern saß Kim mit Kopfhörern auf der Treppe.“ Warum ist das kein Beleg?
+        explanation: Ein Beispiel erzählt einen Fall. Ein Beleg nennt, woher man etwas weiß, etwa eine Zählung.
+        options:
+          - text: Weil Kim keine Fachperson ist und ihre Meinung darum nicht zählt.
+            correct: false
+            info: Es geht nicht um eine Meinung, sondern um einen einzelnen Fall.
+          - text: Er erzählt nur einen einzelnen Fall, ohne Zählung oder Fachperson.
+            correct: true
+            info: Das ist ein Beispiel.
+          - text: Weil vor dem Satz kein Wort wie „laut“ steht, das ihn ankündigt.
+            correct: false
+            info: Ein Signalwort allein macht noch keinen Beleg.
+  - type: section
+    id: schreiben
+    title: Kurz erklärt
+    blocks:
+      - type: open-task
+        id: ze-offen
+        task: "Erkläre in vier bis fünf Sätzen, wie R. Demir im Text „Mehr Bäume auf den Schulhof“ argumentiert: These,
+          Begründung, Beleg, Einwand."
+        points:
+          - text: Die These ist mit eigenen Worten und richtig genannt.
+            source: /untersuchen/zerlegen/#prinzip
+          - text: Begründung und Beleg sind unterschieden.
+            source: /untersuchen/zerlegen/#prinzip
+          - text: Das Gegenargument und die Antwort darauf sind genannt.
+            source: /untersuchen/zerlegen/#prinzip
+          - text: Mindestens eine Stelle ist mit Zeilenangabe belegt.
+            kind: form
+        solution: R. Demir fordert, dass die Stadt Bäume auf den Schulhof pflanzt (Z. 2). Begründet wird das damit,
+          dass der Beton an heißen Tagen viele im Flur hält (Z. 3 f.). Als Beleg dient eine Zählung der Klasse 10. Den
+          Einwand, Bäume machten Arbeit, beantwortet der Text mit dem Angebot der Gartengruppe.

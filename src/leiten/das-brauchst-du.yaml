@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: eine Diskussion führen."
+recap: deutsch/diskussion-fuehren
+recapTitles:
+  deutsch/diskussion-fuehren: Eine Diskussion führen
+scope: "Kurze Wiederholung: in einer Diskussion zuhören, auf andere eingehen, sachlich bleiben."
+blocks:
+  - type: text
+    text: Kannst du das schon? **Diskussion führen:** Ich kann zuhören, auf andere eingehen und sachlich bleiben.
+  - type: table
+    caption: Drei Regeln für Beiträge
+    header:
+      - Regel
+      - So klingt es
+    rowHeaders: true
+    rows:
+      - - ausreden lassen
+        - „Ich warte, bis du fertig bist.“
+      - - anknüpfen
+        - „Du sagst …, ich sehe das anders.“
+      - - sachlich bleiben
+        - „Das Argument überzeugt mich nicht.“
+  - type: self-test
+    question: Welcher Beitrag knüpft an den vorigen an?
+    options:
+      - text: „Lea sagt, es sei zu teuer. Ich meine, man kann leihen.“
+        correct: true
+        info: Er nimmt das Gesagte auf und antwortet darauf.
+      - text: „Ich will einfach noch etwas anderes erzählen.“
+        correct: false
+        info: Er beginnt ein neues Thema.
+      - text: „Das ist doch Unsinn, das wisst ihr alle.“
+        correct: false
+        info: Er wertet, ohne auf das Argument einzugehen.

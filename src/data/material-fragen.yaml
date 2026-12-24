@@ -1,0 +1,70 @@
+# Materialpaket Mittagspause. Alle Quellen, Personen und Zahlen sind erfunden.
+- id: mittag
+  frage: Soll die Mittagspause länger werden?
+  pro: Ja, die Mittagspause soll länger werden.
+  contra: Nein, die Mittagspause soll so bleiben.
+  bausteine:
+    - id: p1
+      text: Viele haben dann Zeit, in Ruhe zu essen.
+      typ: begruendung
+      seite: pro
+      argumentId: essen
+    - id: p1b
+      text: In der Umfrage sagen 82 von 200, ihnen fehle die Zeit zum Essen.
+      typ: beleg
+      seite: pro
+      argumentId: essen
+      quelle: M1, Umfrage an der Schule
+    - id: p1o
+      text: 82 von 200 haben keine Zeit zum Essen.
+      typ: beleg
+      seite: pro
+      argumentId: essen
+    - id: p2
+      text: Nach der Pause kann man sich besser konzentrieren.
+      typ: begruendung
+      seite: pro
+      argumentId: konz
+    - id: p2b
+      text: Die Schulärztin sagt, Bewegung in einer längeren Pause helfe beim Konzentrieren.
+      typ: beleg
+      seite: pro
+      argumentId: konz
+      quelle: M2, Dr. Aydın in der Schülerzeitung
+    - id: p2o
+      text: Bewegung hilft bekanntlich jedem Menschen beim Lernen.
+      typ: beleg
+      seite: pro
+      argumentId: konz
+    - id: c1
+      text: Manche könnten dann ihr Training verpassen.
+      typ: begruendung
+      seite: contra
+      argumentId: verein
+    - id: c1b
+      text: Ein Vater schreibt, dass dann für viele das Training wegfalle.
+      typ: beleg
+      seite: contra
+      argumentId: verein
+      quelle: M3, Leserbrief
+    - id: c1o
+      text: Für viele Vereine wird es dann sicher eng.
+      typ: beleg
+      seite: contra
+      argumentId: verein
+    - id: c2
+      text: Manche kommen dann nicht mehr mit dem Bus heim.
+      typ: begruendung
+      seite: contra
+      argumentId: bus
+    - id: c2b
+      text: Der letzte Schulbus fährt um 15.45 Uhr, bei längerer Pause würde der Unterricht erst um 15.55 Uhr enden.
+      typ: beleg
+      seite: contra
+      argumentId: bus
+      quelle: M4, Fahrplan der Linie 7
+    - id: c2o
+      text: Die Busse passen dann bestimmt nicht mehr zum Unterricht.
+      typ: beleg
+      seite: contra
+      argumentId: bus

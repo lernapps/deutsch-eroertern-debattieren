@@ -1,0 +1,206 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sanduhr und Reißverschluss
+description: Beide Seiten nach einem Muster ordnen und gliedern.
+competencies:
+  - dialektische-eroerterung
+scope: "Zwei Muster für die dialektische Erörterung: Sanduhr (erst die Gegenseite stark nach schwach, dann die eigene
+  schwach nach stark) und Reißverschluss (abwechselnd, Gegenseite beginnt, je Seite steigend). Die eigene stärkste
+  Stelle steht zuletzt."
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier zuerst
+    blocks:
+      - type: text
+        text: "Die lineare Erörterung kennt nur eine Richtung. Eine Entscheidungsfrage („Sollen …?“) verlangt beide
+          Seiten. **Dialektisch** heißt: Rede und Gegenrede. Danach kannst du beide Seiten ordnen."
+      - type: single-choice
+        id: mu-start
+        text: Du bist für einen Schulgarten. Wo steht dein stärkstes Argument, damit es am längsten wirkt?
+        explanation: Was zuletzt kommt, bleibt im Kopf. Deshalb endet der Hauptteil mit dem stärksten eigenen Argument.
+        options:
+          - text: Ganz am Ende des Hauptteils.
+            correct: true
+            info: Danach kommt nur noch dein Urteil.
+          - text: Gleich am Anfang des Hauptteils.
+            correct: false
+            info: Dann folgt noch die ganze Gegenseite und drängt es zurück.
+          - text: In der Mitte zwischen beiden Seiten.
+            correct: false
+            info: Dort geht es zwischen den Gegenargumenten unter.
+  - type: section
+    id: prinzip
+    title: Zwei Muster
+    blocks:
+      - type: text
+        text: "**Sanduhr:** Erst stehen alle Argumente der Gegenseite, vom stärksten zum schwächsten. Dann deine, vom
+          schwächsten zum stärksten."
+      - type: figure
+        image: images/sanduhr.svg
+        alt: "Sanduhr: drei breiter werdende Balken der Gegenseite oben, von stark nach leicht, darunter drei eigene
+          Balken von leicht nach stark."
+        caption: Oben und unten sind die starken Argumente, in der Mitte die leichten.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+        author: Für diese App gezeichnet
+      - type: text
+        text: "**Reißverschluss:** Die Seiten wechseln sich ab. Die Gegenseite beginnt, du endest. Jede Seite steigert
+          sich, die Paare werden also stärker."
+      - type: figure
+        image: images/reissverschluss.svg
+        alt: "Reißverschluss: Balken abwechselnd links (dagegen) und rechts (dafür), von leicht nach stark."
+        caption: Links und rechts greifen ineinander.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+        author: Für diese App gezeichnet
+      - type: example
+        title: So sieht es mit Argumenten aus
+        blocks:
+          - type: text
+            text: |-
+              Frage: Sollen Hunde mit ins Büro? Du bist dafür.
+
+              **Sanduhr:** dagegen: Allergien (stark), dagegen: Haare (leicht), dafür: nette Stimmung (leicht), dafür: weniger Stress (stark).
+
+              **Reißverschluss:** dagegen: Haare, dafür: nette Stimmung, dagegen: Allergien, dafür: weniger Stress.
+
+              **Falsch:** dafür: weniger Stress, dagegen: Haare … Das stärkste eigene Argument ist verschenkt, weil danach noch die Gegenseite kommt.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Dein stärkstes Argument steht immer ganz zuletzt. Manchmal siehst du auch Texte, die mit der eigenen
+              Seite beginnen. In dieser App endest du immer mit deiner.
+  - type: section
+    id: ueben
+    title: Ordnen und gliedern
+    blocks:
+      - type: single-choice
+        id: mu-erkennen
+        text: "Du bist dafür. Reihenfolge: dagegen leicht, dafür leicht, dagegen stark, dafür stark. Welches Muster
+          ist das?"
+        explanation: "Die Seiten wechseln sich ab, die Gegenseite beginnt: Reißverschluss."
+        options:
+          - text: Reißverschluss
+            correct: true
+            info: Die Seiten wechseln bei jedem Schritt.
+          - text: Sanduhr
+            correct: false
+            info: Dann stünden beide Gegenargumente am Anfang hintereinander.
+          - text: lineare Erörterung
+            correct: false
+            info: Dort kommt nur eine Seite vor.
+      - type: vue-component
+        id: mu-sanduhr
+        component: Argumentbaukasten
+        props:
+          modus: dialektik
+          muster: sanduhr
+          streitfragen:
+            data: dialektik-fragen
+          texte:
+            data: baukasten-texte
+          anzahl: 2
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                "1": mensa-p3
+                "2": mensa-p2
+                "3": mensa-c1
+                "4": mensa-c2
+          rejected:
+            - seed: 1
+              answer:
+                "1": mensa-c2
+                "2": mensa-c1
+                "3": mensa-p2
+                "4": mensa-p3
+      - type: vue-component
+        id: mu-reiss
+        component: Argumentbaukasten
+        props:
+          modus: dialektik
+          muster: reissverschluss
+          streitfragen:
+            data: dialektik-fragen
+          texte:
+            data: baukasten-texte
+          anzahl: 2
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                "1": mensa-p2
+                "2": mensa-c1
+                "3": mensa-p3
+                "4": mensa-c2
+          rejected:
+            - seed: 1
+              answer:
+                "1": mensa-c2
+                "2": mensa-p3
+                "3": mensa-c1
+                "4": mensa-p2
+      - type: text
+        text: "Jetzt mit Nummern: Gliedere eine ganze Erörterung. Das Gewicht schätzt du selbst."
+      - type: vue-component
+        id: mu-gl-sanduhr
+        component: Gliederung
+        props:
+          muster: sanduhr
+          themen:
+            data: gliederungen
+          texte:
+            data: gliederung-texte
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                einleitung: "1"
+                hauptteil: "2"
+                schluss: "3"
+                kleidung-p2: "2.1"
+                kleidung-p1: "2.2"
+                kleidung-c1: "2.3"
+                kleidung-c2: "2.4"
+          rejected:
+            - seed: 1
+              answer:
+                einleitung: "3"
+                hauptteil: "2"
+                schluss: "1"
+                kleidung-p2: "2.1"
+                kleidung-p1: "2.2"
+                kleidung-c1: "2.3"
+                kleidung-c2: "2.4"
+      - type: vue-component
+        id: mu-gl-reiss
+        component: Gliederung
+        props:
+          muster: reissverschluss
+          themen:
+            data: gliederungen
+          texte:
+            data: gliederung-texte
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                einleitung: "1"
+                hauptteil: "2"
+                schluss: "3"
+                kleidung-p1: "2.1"
+                kleidung-c1: "2.2"
+                kleidung-p2: "2.3"
+                kleidung-c2: "2.4"
+          rejected:
+            - seed: 1
+              answer:
+                einleitung: "3"
+                hauptteil: "2"
+                schluss: "1"
+                kleidung-p1: "2.1"
+                kleidung-c1: "2.2"
+                kleidung-p2: "2.3"
+                kleidung-c2: "2.4"

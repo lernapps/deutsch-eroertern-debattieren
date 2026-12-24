@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Dialektisch erörtern
+summary: Beide Seiten der Waage bleiben im Text, am Ende wägst du ab.
+pages:
+  - muster
+  - abwaegen-schreiben
+selfAssessment:
+  pages:
+    - exercises:
+        - /dialektisch/muster/#mu-gl-sanduhr
+        - /dialektisch/muster/#mu-reiss
+        - /dialektisch/abwaegen-schreiben/#ab-start

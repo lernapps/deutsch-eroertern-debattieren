@@ -1,0 +1,205 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Eine Sachtextanalyse schreiben
+description: Inhalt, Aufbau, Absicht und Sprache in einem Text darstellen.
+competencies:
+  - sachtextanalyse-schreiben
+scope: "Aufbau einer Sachtextanalyse: Einleitung mit Autorin oder Autor, Titel, Textsorte, Quelle, Thema; Hauptteil
+  mit knappem Inhalt im Präsens, Aufbau, Argumentation, Sprache; Schluss mit Fazit zu Absicht und Wirkung."
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier zuerst
+    blocks:
+      - type: text
+        text:
+          Du kannst untersuchen. Eine Analyse ordnet deine Funde in einen Text. Danach weißt du, was an welche Stelle
+          gehört.
+      - type: multiple-choice
+        id: an-start
+        text: "Zum Sofa-Aufruf aus der Schülerzeitung beginnt jemand: „Im Text geht es um ein Sofa.“ Was fehlt dieser
+          Einleitung?"
+        explanation: Die Einleitung stellt den Text vor, bevor die Untersuchung beginnt.
+        options:
+          - text: Wer den Text geschrieben hat und wo er steht.
+            correct: true
+            info: Autorin oder Autor und Quelle gehören hinein.
+          - text: Die Textsorte, also dass es ein Aufruf ist.
+            correct: true
+            info: Die Textsorte sagt, was man erwarten darf.
+          - text: Eine eigene Meinung dazu, ob ein Sofa gut ist.
+            correct: false
+            info: Die Analyse untersucht, sie streitet nicht mit.
+          - text: Ein wörtliches Zitat aller Argumente.
+            correct: false
+            info: Die kommen knapp in den Hauptteil.
+  - type: section
+    id: prinzip
+    title: Der Bauplan der Analyse
+    blocks:
+      - type: table
+        caption: Teile und Inhalt
+        header:
+          - Teil
+          - Was drinsteht
+        rowHeaders: true
+        rows:
+          - - Einleitung
+            - Autorin oder Autor, Titel, Textsorte, Quelle, Thema
+          - - Inhalt
+            - knapp, im Präsens, ohne Wertung
+          - - Aufbau und Argumentation
+            - These, Argumente, Art, Einwände
+          - - Sprache
+            - Mittel, Zitat mit Zeile, Wirkung
+          - - Schluss
+            - Fazit zu Absicht und Wirkung
+      - type: example
+        title: Ein Absatz zur Sprache
+        blocks:
+          - type: text
+            text: „Der Text beginnt mit der rhetorischen Frage ‚Habt ihr auch genug von harten Bänken?‘ (Z. 1). Sie holt
+              die Leser dort ab, wo sie selbst stehen, und macht sie für die Forderung bereit.“
+  - type: section
+    id: ueben
+    title: Selbst üben
+    blocks:
+      - type: ordering
+        id: an-teile
+        text: Ordne die Sätze einer kurzen Analyse.
+        explanation: Einleitung, Inhalt, Argumentation, Sprache, Fazit.
+        items:
+          - Der Aufruf „Neues Sofa für die Pausenhalle?“ aus der Schülerzeitung wirbt für neue Sitzmöbel.
+          - Der Text beklagt die harten Bänke, nennt Gründe und lädt zur Sitzung ein.
+          - Die Aussage der Ergotherapeutin stützt die Forderung, ein Autoritätsargument.
+          - Die Wiederholung „Niemand … niemand!“ macht die Forderung eindringlich.
+          - Der Text will weniger informieren als zum Abstimmen bewegen.
+      - type: single-choice
+        id: an-mittel
+        text: Welcher Satz belegt ein Mittel richtig?
+        explanation: Mittel, Zitat mit Zeile und Wirkung gehören zusammen.
+        options:
+          - text: Die Aufforderung „Kommt zur Sitzung“ (Z. 8) drängt zum Handeln.
+            correct: true
+            info: Mittel, Zitat, Zeile und Wirkung sind da.
+          - text: Der Text benutzt am Anfang viele Mittel, die gut wirken (Z. 1).
+            correct: false
+            info: Weder Mittel noch Zitat sind genannt.
+          - text: Die Wiederholung in Z. 3 macht diese Stelle länger.
+            correct: false
+            info: Zitat fehlt, und die Wirkung ist falsch beschrieben.
+      - type: multiple-choice
+        id: an-praesens
+        text: "In einer Analyse steht: „Der Text war über ein Sofa. Ich finde Sofas super. Er benutzt Mittel, die gut
+          wirken.“ Was muss verbessert werden?"
+        explanation: Präsens, keine eigene Meinung zur Sache, jedes Mittel mit Zitat und Wirkung.
+        options:
+          - text: „war“ steht im Präteritum, die Analyse braucht Präsens.
+            correct: true
+            info: Über den Text schreibt man im Präsens.
+          - text: „Ich finde Sofas super“ ist eine Meinung zur Sache.
+            correct: true
+            info: Die Analyse untersucht den Text.
+          - text: Das Mittel ist weder genannt noch mit Zitat belegt.
+            correct: true
+            info: Ohne Zitat kann niemand prüfen.
+          - text: „Er benutzt Mittel“ ist zu kurz und braucht bloß mehr Wörter.
+            correct: false
+            info: Mehr Wörter belegen noch nichts.
+      - type: vue-component
+        component: SchreibfahrplanAnzeige
+        props:
+          auftrag:
+            anlass: In der Schülerzeitung steht der Kommentar „Hitzefrei ist keine Lösung“.
+            adressat: deine Lehrkraft und die Klasse
+            schreibform: Sachtextanalyse
+          texte:
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            duBistHier: Du bist hier
+            stationen:
+              - nr: 1
+                name: Ziel und Adressat
+                frage: Für wen schreibe ich, und wozu?
+              - nr: 2
+                name: Plan
+                frage: Welche Ideen brauche ich, und in welcher Reihenfolge?
+              - nr: 3
+                name: Schreiben
+                frage: Wie sage ich meinen Plan in Sätzen?
+              - nr: 4
+                name: Überarbeiten
+                frage: Erfüllt mein Text jede Frage der Checkliste?
+          station: 2
+          planHinweis: Plane zuerst, dann schreib.
+          checkliste:
+            - Nennt die Einleitung Autorin oder Autor, Titel, Textsorte, Quelle und Thema?
+            - Ist die Inhaltswiedergabe knapp und im Präsens?
+            - Sind These, Argumente und Absicht benannt?
+            - Ist jedes sprachliche Mittel mit Zitat und Wirkung belegt?
+            - Zieht der Schluss ein Fazit?
+        nojs: "Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeiten. Prüffragen: Nennt die Einleitung
+          Autorin oder Autor, Titel, Textsorte, Quelle und Thema? Ist die Inhaltswiedergabe knapp und im Präsens? Sind
+          These, Argumente und Absicht benannt? Ist jedes sprachliche Mittel mit Zitat und Wirkung belegt? Zieht der
+          Schluss ein Fazit?"
+  - type: section
+    id: schreiben
+    title: Deine Analyse
+    blocks:
+      - type: vue-component
+        id: an-lesen
+        component: TextReader
+        props:
+          id: hitze
+          name: Hitzefrei ist keine Lösung, Kommentar von Jana Wolff
+          categories:
+            - id: mittel
+              name: Sprachliches Mittel
+            - id: arg
+              name: Argument
+          text:
+            file: hitze
+          credit:
+            file: hitze
+            as: credit
+        nojs:
+          file: hitze
+      - type: single-choice
+        id: an-revision
+        text:
+          "Ein Entwurf: „Die Autorin findet Rollos gut. Ich finde das auch, denn im Sommer schwitzt man.“ Wie überarbeitest
+          du ihn?"
+        explanation: Die Analyse zeigt, wie der Text argumentiert.
+        options:
+          - text: Ich nenne These und Begründung der Autorin mit Zeile und streiche meine Meinung.
+            correct: true
+            info: So wird aus Zustimmung eine Untersuchung.
+          - text: Ich ergänze noch zwei eigene Gründe, warum Rollos im Sommer in jedem Klassenraum nützen.
+            correct: false
+            info: Dann streitest du mit, statt zu untersuchen.
+          - text: Ich ersetze „findet gut“ durch „liebt“, damit die Haltung deutlicher wird.
+            correct: false
+            info: Das verfälscht den Text.
+      - type: open-task
+        id: an-offen
+        task: Lies den Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff. Schreib dazu eine Sachtextanalyse und
+          überarbeite sie beim Vergleichen mit den Prüfpunkten.
+        points:
+          - text: Die Einleitung nennt Autorin, Titel, Textsorte, Quelle und Thema.
+            source: /untersuchen/analyse-schreiben/#prinzip
+          - text: Der Inhalt ist knapp und steht im Präsens.
+            source: /untersuchen/analyse-schreiben/#prinzip
+          - text: These, Argumente und Absicht sind benannt.
+            source: /untersuchen/absicht/#prinzip
+          - text: Jedes Mittel hat Zitat, Zeile und Wirkung, der Schluss zieht ein Fazit.
+            source: /untersuchen/analyse-schreiben/#prinzip
+        solution: |-
+          Der Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff aus Klasse 10 (erfunden), ein eigener Text dieser App, behandelt heiße Klassenräume.
+
+          Die Verfasserin schildert zuerst einen Tag mit 31 Grad, lehnt Hitzefrei ab und fordert kühle Räume. Danach begründet sie dies, antwortet auf den Einwand der Kosten und ruft die Stadt zum Handeln auf.
+
+          Ihre These lautet, die Schule brauche Räume, die kühl bleiben (Z. 6). Sie begründet sie damit, dass Hitzefrei Unterricht koste (Z. 7 f.) und zu Hause oft dieselbe Hitze herrsche (Z. 9 f.). Als Beleg dient eine Messung der Klasse 9 (Z. 11–13), also ein Faktenargument. Den Einwand, Rollos seien teuer (Z. 15), entkräftet sie mit dem Förderverein und der langen Haltbarkeit (Z. 16 f.).
+
+          Die rhetorische Frage „Wer soll so eine Arbeit schreiben?“ (Z. 3) lässt die Leser mitfühlen. Die Gegenüberstellung „zwischen Dösen und Denken“ (Z. 14) macht die vier Grad anschaulich.
+
+          Der Text will überzeugen und appelliert am Ende an die Stadt. Er wirkt glaubhaft, weil er zählt und einen Einwand ernst nimmt.

@@ -1,0 +1,9 @@
+# Regelverstöße in der Debatte (finden).
+- id: zeit
+  name: Redezeit überschritten
+- id: reihe
+  name: Außer der Reihe geredet
+- id: seite
+  name: Die zugeloste Seite verlassen
+- id: person
+  name: Person statt Argument angegriffen

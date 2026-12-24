@@ -1,0 +1,152 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Eine Diskussion leiten
+description: Eröffnen, das Wort erteilen, Impulse geben, zusammenfassen, abschließen.
+competencies:
+  - gespraech-leiten
+scope: Die Gesprächsleitung eröffnet, erteilt das Wort, gibt Impulse mit offenen Fragen, fasst beide Seiten zusammen
+  und schließt ab. Sie redet nicht inhaltlich mit.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier zuerst
+    blocks:
+      - type: text
+        text: "Samira, Lena, Tom, Jonas und Aylin aus der 9b beraten über den Schulhof: Bänke, Pause und das Geld aus
+          einem Basar (Verkaufsfest). Wer leitet, redet nicht am meisten. Danach kannst du die fünf Aufgaben erkennen
+          und die passenden Sätze finden."
+      - type: single-choice
+        id: dl-start
+        text: "Die Leitung sagt: „Ich finde Bänke auch am besten.“ Was ist daran falsch?"
+        explanation: Die Leitung sorgt für Ordnung und bleibt neutral.
+        options:
+          - text: Die Leitung sollte ihre Meinung nur leiser sagen.
+            correct: false
+            info: Auch leise bleibt es eine Meinung.
+          - text: Die Leitung redet inhaltlich mit und ergreift Partei.
+            correct: true
+            info: Andere trauen sich dann weniger.
+          - text: Die Leitung darf nur Fragen stellen und nichts sagen.
+            correct: false
+            info: Ansagen und Zusammenfassen sind ihre Aufgabe.
+  - type: section
+    id: prinzip
+    title: Fünf Aufgaben
+    blocks:
+      - type: table
+        caption: Was die Leitung tut
+        header:
+          - Aufgabe
+          - Beispielsatz
+        rowHeaders: true
+        rows:
+          - - Eröffnen
+            - „Heute geht es um die Pause, 20 Minuten.“
+          - - Wort erteilen
+            - „Erst Lena, dann Tom.“
+          - - Impuls geben
+            - "„Wer sieht einen Nachteil, und welchen?“ · zuspitzen: „Also Ruhe oder Sport?“ · zurückführen: „Zurück zur
+              Pause.“"
+          - - Zusammenfassen
+            - „Zwei dafür, offen ist das Geld.“
+          - - Abschließen
+            - "„Wir halten fest: …“"
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text:
+              "Fasse beide Seiten so zusammen, dass jede Person sich wiederfindet. Deine Meinung bleibt draußen. Eine
+              **offene Frage** lässt sich nicht nur mit Ja oder Nein beantworten: „Was spricht dagegen?“"
+  - type: section
+    id: ueben
+    title: Üben
+    blocks:
+      - type: vue-component
+        id: dl-finden
+        component: Gespraechsszene
+        props:
+          modus: finden
+          szenen:
+            data: szenen-leitung
+          texte:
+            data: texte-leitung
+          regeln:
+            data: arten-leitung
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                zeile: 2
+                regel: impuls
+          rejected:
+            - seed: 1
+              answer:
+                zeile: 1
+                regel: impuls
+      - type: vue-component
+        id: dl-weiter
+        component: Gespraechsszene
+        props:
+          modus: weiter
+          szenen:
+            data: szenen-leitung-weiter
+          texte:
+            data: texte-leitung
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                satz: 0
+                grund: 0
+          rejected:
+            - seed: 1
+              answer:
+                satz: 1
+                grund: 0
+      - type: single-choice
+        id: dl-summe
+        text: "Tom: „Bänke!“ Lena: „Nur nicht am Tor.“ Welche Zusammenfassung ist fair?"
+        explanation: "Fair heißt: beide Punkte, ohne Wertung."
+        options:
+          - text: „Tom möchte Bänke, Lena will sie nicht am Tor haben.“
+            correct: true
+            info: Beide Stimmen sind drin.
+          - text: „Tom will Bänke, und Lena hat dazu eine kleine Sorge wegen des Tors.“
+            correct: false
+            info: „Kleine Sorge“ verkleinert Lenas Punkt.
+          - text: „Tom und Lena wollen beide, dass am Tor Bänke stehen.“
+            correct: false
+            info: Lena will gerade keine am Tor.
+      - type: ordering
+        id: dl-ablauf
+        text: Ordne den Ablauf einer geleiteten Diskussion.
+        explanation: Erst öffnen, am Ende das Ergebnis sichern.
+        items:
+          - Thema, Regeln und Zeit nennen.
+          - Der ersten Person auf der Liste das Wort geben.
+          - Mit einer offenen Frage bei dem Gesagten nachhaken.
+          - Den Zwischenstand beider Seiten nennen und eine Sicht erfragen, die noch fehlt.
+          - Das Ergebnis festhalten und die Runde schließen.
+  - type: section
+    id: schreiben
+    title: Deine Leitung
+    blocks:
+      - type: open-task
+        id: dl-offen
+        task: "Frage: „Soll der Schulkiosk länger öffnen?“ Gesagt wurde bisher: Mira: „Die Schlange ist viel zu lang.“
+          Paul: „Dann kommt man zu spät in den Unterricht.“ Nia: „Wer soll dann verkaufen?“ Mira: „Vielleicht helfen
+          Eltern.“ Schreib als Leitung eine Eröffnung, einen Impuls, der daran anknüpft, und eine Zusammenfassung dieser
+          vier Beiträge."
+        points:
+          - text: Die Eröffnung nennt Thema und Zeit.
+            source: /leiten/diskussionsleitung/#prinzip
+          - text: Der Impuls ist eine offene Frage.
+            source: /leiten/diskussionsleitung/#prinzip
+          - text: Die Zusammenfassung nennt beide Seiten ohne eigene Meinung.
+            source: /leiten/diskussionsleitung/#prinzip
+        solution: |-
+          Eröffnung: „Willkommen. Wir sprechen 15 Minuten darüber, ob der Kiosk länger öffnen soll. Bitte lasst euch ausreden.“
+
+          Impuls: „Mira schlägt Eltern als Hilfe vor. Was müsste geklärt sein, damit das geht?“
+
+          Zusammenfassung: „Mira findet die Schlange zu lang und denkt an Hilfe durch Eltern. Paul fürchtet Verspätungen, und Nia fragt, wer verkauft. Offen ist also beides: Personal und Zeit.“

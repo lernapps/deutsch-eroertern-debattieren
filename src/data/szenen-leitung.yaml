@@ -1,0 +1,121 @@
+# Szenen der Gesprächsleitung (finden).
+- id: hof
+  frage: Samira leitet das Gespräch. In welcher Blase erfüllt Samira eine Aufgabe der Leitung richtig? Tippe sie
+    an und wähle die Aufgabe.
+  zeilen:
+    - wer: Samira
+      text: Willkommen. Wir reden 20 Minuten über eine ruhige Pause.
+    - wer: Aylin
+      text: Der Hof braucht Bänke.
+    - wer: Samira
+      text: Genau, Bänke will ich selbst schon lange.
+    - wer: Tom
+      text: Und eine Ecke zum Kicken.
+  zeile: 1
+  regel: eroeffnen
+  hinweis: Such die Blase, die Thema und Zeit nennt, ohne selbst Partei zu sein.
+- id: bus
+  frage: Samira leitet das Gespräch. In welcher Blase erfüllt Samira eine Aufgabe der Leitung richtig? Tippe sie
+    an und wähle die Aufgabe.
+  zeilen:
+    - wer: Jonas
+      text: Der Bus kommt oft zu spät.
+    - wer: Samira
+      text: Ihr wisst ja, worum es geht, legt los.
+    - wer: Samira
+      text: "Noch einmal von vorn: Ich begrüße euch, es geht 15 Minuten um den Schulweg."
+    - wer: Lena
+      text: Mit dem Rad wäre man unabhängig.
+  zeile: 3
+  regel: eroeffnen
+  hinweis: Such die Blase, mit der das Gespräch gut beginnt.
+- id: wort
+  frage: Samira leitet das Gespräch. In welcher Blase erfüllt Samira eine Aufgabe der Leitung richtig? Tippe sie
+    an und wähle die Aufgabe.
+  zeilen:
+    - wer: Aylin
+      text: Ich will etwas zu den Bänken sagen.
+    - wer: Samira
+      text: Sag ruhig wieder du, Aylin, du redest immer so gut.
+    - wer: Tom
+      text: Ich hatte mich vorher gemeldet.
+    - wer: Samira
+      text: "Stimmt: erst Tom, dann Aylin."
+  zeile: 4
+  regel: wort
+  hinweis: Wer regelt fair, wer als Nächstes spricht?
+- id: wort2
+  frage: Samira leitet das Gespräch. In welcher Blase erfüllt Samira eine Aufgabe der Leitung richtig? Tippe sie
+    an und wähle die Aufgabe.
+  zeilen:
+    - wer: Samira
+      text: Lena, du hast dich gemeldet, du bist dran.
+    - wer: Lena
+      text: Ich will mehr Grün.
+    - wer: Jonas
+      text: Und ich Schatten.
+    - wer: Samira
+      text: Jonas, rede ruhig weiter, deine Idee gefällt mir.
+  zeile: 1
+  regel: wort
+  hinweis: Such die Blase, die jemandem das Wort gibt, nicht nimmt.
+- id: impuls
+  frage: Samira leitet das Gespräch. In welcher Blase erfüllt Samira eine Aufgabe der Leitung richtig? Tippe sie
+    an und wähle die Aufgabe.
+  zeilen:
+    - wer: Lena
+      text: Bänke sind gut.
+    - wer: Samira
+      text: Was müsste passieren, damit auch die Kleinen dort Platz haben?
+    - wer: Tom
+      text: Vielleicht zwei Höhen.
+    - wer: Samira
+      text: Ihr seid doch alle für zwei Höhen, oder?
+  zeile: 2
+  regel: impuls
+  hinweis: Such die Blase, die mit einer offenen Frage weiterbringt.
+- id: impuls2
+  frage: Samira leitet das Gespräch. In welcher Blase erfüllt Samira eine Aufgabe der Leitung richtig? Tippe sie
+    an und wähle die Aufgabe.
+  zeilen:
+    - wer: Jonas
+      text: Ja, Bänke.
+    - wer: Samira
+      text: Schön, dann sind wir uns ja alle einig.
+    - wer: Tom
+      text: Sehe ich auch so.
+    - wer: Samira
+      text: Welche Nachteile könnten wir noch übersehen?
+  zeile: 4
+  regel: impuls
+  hinweis: Alle stimmen zu. Wo bringt die Leitung eine neue Sicht hinein?
+- id: summe
+  frage: Samira leitet das Gespräch. In welcher Blase erfüllt Samira eine Aufgabe der Leitung richtig? Tippe sie
+    an und wähle die Aufgabe.
+  zeilen:
+    - wer: Tom
+      text: Bänke wären gut, aber wer bezahlt sie?
+    - wer: Aylin
+      text: Vielleicht vom Geld aus dem Basar.
+    - wer: Samira
+      text: "Bisher: Tom will Bänke, Aylin schlägt den Basar vor, offen ist, ob das Geld reicht."
+    - wer: Samira
+      text: Also ist Toms Idee damit beschlossen.
+  zeile: 3
+  regel: zusammen
+  hinweis: Wo fasst die Leitung zusammen, was klar ist und was offen ist?
+- id: summe2
+  frage: Samira leitet das Gespräch. In welcher Blase erfüllt Samira eine Aufgabe der Leitung richtig? Tippe sie
+    an und wähle die Aufgabe.
+  zeilen:
+    - wer: Aylin
+      text: Ich will den Basar, aber was kostet er?
+    - wer: Samira
+      text: Also wollen alle den Basar.
+    - wer: Tom
+      text: Ich will ihn, Lena eher nicht.
+    - wer: Samira
+      text: Aylin und Tom wollen den Basar, Lena zweifelt, und die Kosten sind offen.
+  zeile: 4
+  regel: zusammen
+  hinweis: Such die Blase, die beide Seiten ohne eigene Meinung wiedergibt.

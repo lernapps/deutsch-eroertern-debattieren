@@ -1,0 +1,205 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Eine lineare Erörterung schreiben
+description: Vom Plan zum Text und die Checkliste zum Überarbeiten.
+competencies:
+  - lineare-eroerterung
+scope: Eine lineare Erörterung in vier Stationen schreiben und mit einer Checkliste aus fünf Fragen überarbeiten.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier zuerst
+    blocks:
+      - type: text
+        text: Du hast Gliederung, Einleitung, Überleitungen und Schluss geübt. Jetzt schreibst du alles am Stück. Danach
+          weißt du, was du in welcher Reihenfolge tust. Dein **Adressat** ist, wer den Text liest.
+      - type: multiple-choice
+        id: ls-vorher
+        text: Was erledigst du, bevor du den ersten Satz der Erörterung schreibst?
+        explanation: Ziel und Plan kommen vor dem Schreiben. Überarbeiten kommt danach.
+        options:
+          - text: Die Frage lesen und klären, wen ich überzeugen will.
+            correct: true
+            info: Das ist Station 1.
+          - text: Argumente sammeln, gewichten und gliedern.
+            correct: true
+            info: Das ist Station 2.
+          - text: Die Rechtschreibung des ganzen Textes prüfen.
+            correct: false
+            info: Geprüft wird, was schon dasteht.
+          - text: Den ersten Absatz schreiben und die Ordnung dabei finden.
+            correct: false
+            info: Ohne Plan steigt das Gewicht selten.
+  - type: section
+    id: prinzip
+    title: Der Schreibfahrplan
+    blocks:
+      - type: vue-component
+        component: SchreibfahrplanAnzeige
+        props:
+          auftrag:
+            anlass: Hinter der Turnhalle liegt eine Fläche brach.
+            adressat: die Schulleitung
+            schreibform: lineare Erörterung
+          texte:
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            duBistHier: Du bist hier
+            stationen:
+              - nr: 1
+                name: Ziel und Adressat
+                frage: Für wen schreibe ich, und wozu?
+              - nr: 2
+                name: Plan
+                frage: Welche Ideen brauche ich, und in welcher Reihenfolge?
+              - nr: 3
+                name: Schreiben
+                frage: Wie sage ich meinen Plan in Sätzen?
+              - nr: 4
+                name: Überarbeiten
+                frage: Erfüllt mein Text jede Frage der Checkliste?
+          station: 2
+          planHinweis: Dein Plan ist die Gliederung.
+          checkliste:
+            - Führt die Einleitung zur Frage hin?
+            - Hat jedes Argument Begründung und Beispiel oder Beleg?
+            - Steigt das Gewicht?
+            - Verbinden passende Überleitungen die Argumente miteinander?
+            - Beantwortet der Schluss die Frage?
+        nojs:
+          "Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schreiben, 4 Überarbeiten mit fünf Fragen:
+          Führt die Einleitung zur Frage hin? Hat jedes Argument Begründung und Beispiel oder Beleg? Steigt das Gewicht?
+          Verbinden passende Überleitungen die Argumente miteinander? Beantwortet der Schluss die Frage?"
+      - type: example
+        title: So kann ein Absatz aussehen
+        blocks:
+          - type: text
+            text: |-
+              „Vor allem aber hätten viele einen ruhigen Ort. Denn wer Stress hat, erholt sich im Grünen leichter. Eine Befragung an unserer Schule zeigt, dass jede zweite Person sich so einen Platz wünscht.“
+
+              Überleitung, Begründung, Beleg: So bleibt kein Argument eine bloße Behauptung.
+  - type: section
+    id: ueben
+    title: Fahrplan und Checkliste
+    blocks:
+      - type: vue-component
+        id: ls-fahrplan
+        component: Schreibfahrplan
+        props:
+          schreibformen:
+            data: schreibformen-linear
+          anzahl: 5
+          texte:
+            aufgabe: An welche Station gehört jede Karte?
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - nr: 1
+                name: Ziel und Adressat
+                frage: Für wen schreibe ich, und wozu?
+              - nr: 2
+                name: Plan
+                frage: Welche Ideen brauche ich, und in welcher Reihenfolge?
+              - nr: 3
+                name: Schreiben
+                frage: Wie sage ich meinen Plan in Sätzen?
+              - nr: 4
+                name: Überarbeiten
+                frage: Erfüllt mein Text jede Frage der Checkliste?
+            vorrat: Schritte
+            station: "Station {nr}, {name}, Karten: {n}"
+            leer: Noch keine Karte
+            gelegt: liegt an Station {nr}
+            zurueck: Zurücklegen
+            unbeantwortet: Lege jede Karte an eine Station.
+            falsch: "„{karte}“ gehört nicht an Station {gewaehltNr} ({gewaehltName}). Dort fragst du: {gewaehltFrage}"
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                und-dann: 4
+                nummern: 2
+                stoff: 2
+                leser: 1
+                ausformen: 3
+          rejected:
+            - seed: 1
+              answer:
+                und-dann: 1
+                nummern: 2
+                stoff: 2
+                leser: 1
+                ausformen: 3
+      - type: single-choice
+        id: ls-check1
+        text: „Ein Garten ist gut. Außerdem ist er schön. Vor allem ist er toll.“ Welche Frage der Checkliste verneint
+          dieser Text am deutlichsten?
+        explanation: Überleitungen allein genügen nicht. Ohne Begründung und Beispiel steht nur eine Behauptung da.
+        options:
+          - text: Hat jedes Argument Begründung und Beispiel oder Beleg?
+            correct: true
+            info: Keiner der drei Sätze sagt, warum, oder zeigt es.
+          - text: Verbinden Überleitungen die Argumente?
+            correct: false
+            info: „Außerdem“ und „Vor allem“ sind da.
+          - text: Führt die Einleitung zur Frage hin?
+            correct: false
+            info: Eine Einleitung zeigt der Ausschnitt gar nicht.
+      - type: single-choice
+        id: ls-check2
+        text:
+          "„Ein Garten sieht schön aus. Vor allem aber macht er Arbeit.“ Die Frage ist: Warum ist ein Garten sinnvoll?
+          Was ist falsch?"
+        explanation: In der linearen Erörterung antworten alle Argumente in dieselbe Richtung.
+        options:
+          - text: „Vor allem aber“ darf in einer Erörterung nie vor einem Argument stehen.
+            correct: false
+            info: Vor dem stärksten Argument ist es richtig.
+          - text: Das zweite Argument spricht dagegen und gehört nicht hinein.
+            correct: true
+            info: Gefragt sind Gründe dafür, dass der Garten sinnvoll ist.
+          - text: Die Überleitung gehört erst in den Schluss.
+            correct: false
+            info: Überleitungen verbinden die Argumente im Hauptteil.
+  - type: section
+    id: schreiben
+    title: Deine Erörterung
+    blocks:
+      - type: open-task
+        id: ls-absatz
+        task: "Mach aus dem Gliederungspunkt „2.2 Lernen in der Pause“ (Frage: Warum sollte die Schulbibliothek mittags
+          öffnen?) einen Absatz mit drei bis vier Sätzen."
+        points:
+          - text: Der Absatz beginnt mit einer Überleitung.
+            source: /gliedern/einleitung-schluss/#prinzip
+          - text: Eine Begründung sagt, warum.
+            source: /gliedern/lineare-schreiben/#prinzip
+          - text: Ein Beispiel oder Beleg zeigt, dass es stimmt.
+            source: /gliedern/lineare-schreiben/#prinzip
+        solution: "[Überleitung] Außerdem [Argument] könnten viele die Pause zum Lernen nutzen, [Begründung] weil es
+          dort ruhig ist und Nachschlagewerke bereitstehen. [Beispiel] Wer nachmittags Training hat, erledigt so schon
+          mittags die Vokabeln. So wird die Pause auch zur Lernzeit."
+      - type: open-task
+        id: ls-offen
+        task: Schreib eine lineare Erörterung zur Frage „Welche Vorteile hätte eine Bücherecke in der Pausenhalle?“
+          mit Einleitung, drei Argumenten und Schluss. Überarbeite sie beim Vergleichen mit den Prüfpunkten.
+        points:
+          - text: Die Einleitung führt zur Frage hin, ohne sie zu beantworten.
+            source: /gliedern/einleitung-schluss/#prinzip
+          - text: Jedes Argument hat Begründung und Beispiel oder Beleg.
+            source: /gliedern/lineare-schreiben/#prinzip
+          - text: Die Argumente steigen im Gewicht und sind durch Überleitungen verbunden.
+            source: /gliedern/gliederung/#prinzip
+          - text: Der Schluss beantwortet die Frage und gibt einen Ausblick.
+            source: /gliedern/einleitung-schluss/#prinzip
+        solution: |-
+          [Einleitung] In unserer Pausenhalle steht eine Ecke leer. Welche Vorteile hätte dort eine Bücherecke?
+
+          [2.1] Zunächst sähe die Halle gemütlicher aus, weil Regale und Sitzkissen die kahle Ecke füllen. Heute stehen dort zum Beispiel nur zwei Mülleimer.
+
+          [2.2] Außerdem gäbe es einen ruhigen Platz für die Pause, weil wer liest, leise ist. An Regentagen könnten sich Kinder dorthin zurückziehen, statt im Gedränge zu stehen.
+
+          [2.3] Vor allem aber kämen auch Kinder an Bücher, die zu Hause kaum welche haben, und das gibt allen gleiche Chancen. In einer Befragung unserer Klasse gaben 6 von 28 an, zu Hause fast keine Bücher zu haben.
+
+          [Schluss] Eine Bücherecke brächte also Gemütlichkeit, Ruhe und vor allem gleiche Chancen. Die Schule könnte zunächst mit einem Regal beginnen.

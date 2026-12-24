@@ -1,0 +1,199 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Überleiten, abwägen, schreiben
+description: Die Seiten verbinden und am Schluss begründet urteilen.
+competencies:
+  - dialektische-eroerterung
+scope: Überleitungen zwischen Pro und Contra, ein abwägender Schluss (welche Seite schwerer wiegt und warum, auch
+  mit Bedingung) und die dialektische Erörterung mit Checkliste.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier zuerst
+    blocks:
+      - type: text
+        text: Du kannst beide Seiten ordnen. Nun brauchst du Brücken zwischen ihnen und einen Schluss, der entscheidet.
+          Danach schreibst du die ganze Erörterung.
+      - type: single-choice
+        id: ab-start
+        text: "Frage: Soll die Schule später beginnen? Welcher Schluss wägt wirklich ab?"
+        explanation: "Abwägen heißt: beide Gewichte nennen, entscheiden und sagen, warum eines schwerer ist."
+        options:
+          - text: Es gibt gute Gründe dafür und gute Gründe dagegen, das sieht jede Person anders.
+            correct: false
+            info: Das entscheidet nichts.
+          - text: "Ja, denn Schlaf wiegt mehr als ein freier Nachmittag: Ohne ihn leidet jeder Vormittag."
+            correct: true
+            info: Zwei Gewichte werden verglichen, und das Urteil hat einen Grund.
+          - text: Ja, weil man ausgeschlafen besser lernt, wie ich oben schon schrieb.
+            correct: false
+            info: Die Gegenseite kommt nicht vor. Es wird nur wiederholt.
+  - type: section
+    id: prinzip
+    title: Brücken und Urteil
+    blocks:
+      - type: table
+        caption: Überleitungen zwischen den Seiten
+        header:
+          - Du willst …
+          - Dann schreib …
+        rowHeaders: true
+        rows:
+          - - die Gegenseite einführen
+            - Einerseits …, Manche wenden ein, dass …
+          - - zu deiner Seite wechseln
+            - Dem steht entgegen, dass …, Andererseits …
+          - - eingestehen und dennoch widersprechen
+            - Zwar …, aber …
+          - - gewichten
+            - Schwerer wiegt jedoch, dass …
+      - type: example
+        title: Ein abwägender Schluss
+        blocks:
+          - type: text
+            text: |-
+              „Zwar wird der Nachmittag kürzer. Schwerer wiegt jedoch, dass viele morgens kaum lernen können. Deshalb sollte die Schule später beginnen, zunächst für ein Probehalbjahr.“
+
+              Eingeständnis, Gewicht, Urteil, Bedingung.
+      - type: example
+        title: Fair oder verzerrt?
+        blocks:
+          - type: text
+            text: |-
+              **Fair:** „Manche wenden ein, ein späterer Beginn verkürze den Nachmittag.“
+
+              **Verzerrt:** „Manche wollen bloß nicht, dass andere ausschlafen.“
+
+              Fair ist die Gegenseite so dargestellt, dass sie selbst zustimmen würde.
+  - type: section
+    id: ueben
+    title: Selbst üben
+    blocks:
+      - type: single-choice
+        id: ab-waegen
+        text: Drei Schlüsse zur Frage „Soll es freitags keine Hausaufgaben geben?“. Welcher begründet das Gewicht?
+        explanation: Abwägen nennt, was schwerer ist, und warum.
+        options:
+          - text: Zwar geht Übung verloren. Schwerer wiegt Erholung, weil müde Köpfe wenig behalten.
+            correct: true
+            info: Gewicht mit Grund.
+          - text: Zwar geht Übung verloren. Schwerer wiegt für mich trotzdem ganz klar die Erholung.
+            correct: false
+            info: Behauptet, aber nicht begründet.
+          - text: Zwar geht Übung verloren. Schwerer wiegt die Erholung, die ich oben schon nannte.
+            correct: false
+            info: Verweist zurück, ohne zu sagen, warum.
+      - type: single-choice
+        id: ab-bruecken
+        text: „Manche wenden ein, ein späterer Beginn verkürze den Nachmittag. ___ Wer ausgeschlafen ist, ist mit den
+          Hausaufgaben auch schneller fertig.“ Welche Brücke passt in die Lücke?
+        explanation: "Frag, was der zweite Satz mit dem ersten tut: ergänzen, folgern oder widersprechen."
+        options:
+          - text: "Dem lässt sich entgegenhalten:"
+            correct: true
+            info: Der zweite Satz widerspricht dem Einwand.
+          - text: "Außerdem kommt noch hinzu:"
+            correct: false
+            info: Das würde den Einwand verstärken.
+          - text: "Aus diesem Grund gilt auch:"
+            correct: false
+            info: Der zweite Satz folgt nicht aus dem Einwand.
+      - type: ordering
+        id: ab-ordnen
+        text: Ordne den Hauptteil nach der Sanduhr. Du bist gegen ein Handyverbot.
+        explanation: "Erst die Gründe für das Verbot von stark nach schwach: Belastung durch Fotos wiegt mehr als mehr
+          Gespräche. Dann deine von schwach nach stark: Sicherheit wiegt mehr als Musik."
+        items:
+          - Heimliche Fotos in der Pause belasten viele.
+          - In der Pause würde man wieder mehr miteinander reden.
+          - Manche möchten in der Pause nur Musik hören.
+          - Kinder müssen in Notfällen ihre Eltern erreichen.
+      - type: vue-component
+        id: ab-fahrplan
+        component: Schreibfahrplan
+        props:
+          schreibformen:
+            data: schreibformen-dialektisch
+          anzahl: 5
+          texte:
+            aufgabe: An welche Station gehört jede Karte?
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - nr: 1
+                name: Ziel und Adressat
+                frage: Für wen schreibe ich, und wozu?
+              - nr: 2
+                name: Plan
+                frage: Welche Ideen brauche ich, und in welcher Reihenfolge?
+              - nr: 3
+                name: Schreiben
+                frage: Wie sage ich meinen Plan in Sätzen?
+              - nr: 4
+                name: Überarbeiten
+                frage: Erfüllt mein Text jede Frage der Checkliste?
+            vorrat: Schritte
+            station: "Station {nr}, {name}, Karten: {n}"
+            leer: Noch keine Karte
+            gelegt: liegt an Station {nr}
+            zurueck: Zurücklegen
+            unbeantwortet: Lege jede Karte an eine Station.
+            falsch: "„{karte}“ gehört nicht an Station {gewaehltNr} ({gewaehltName}). Dort fragst du: {gewaehltFrage}"
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                neu: 4
+                muster: 2
+                eigene: 1
+                leser: 1
+                urteil: 3
+          rejected:
+            - seed: 1
+              answer:
+                neu: 1
+                muster: 2
+                eigene: 1
+                leser: 1
+                urteil: 3
+      - type: single-choice
+        id: ab-fehler
+        text:
+          „Handys lenken ab. Außerdem sind Handys teuer. Ein Verbot ist richtig, fertig.“ Die Frage war eine Entscheidungsfrage.
+          Was fehlt am deutlichsten?
+        explanation: Ohne Gegenseite gibt es nichts abzuwägen.
+        options:
+          - text: Ein Satz mit „außerdem“ als Überleitung.
+            correct: false
+            info: Der ist vorhanden.
+          - text: Ein Schluss, der die Frage beantwortet.
+            correct: false
+            info: „Ein Verbot ist richtig“ ist eine Antwort.
+          - text: Die Gegenseite kommt gar nicht vor.
+            correct: true
+            info: Damit kann der Schluss nichts abwägen.
+  - type: section
+    id: schreiben
+    title: Deine Erörterung
+    blocks:
+      - type: open-task
+        id: ab-offen
+        task: Schreib eine dialektische Erörterung zur Frage „Soll es eine Stunde Sport mehr in der Woche geben?“. Wähle
+          ein Muster und je zwei Argumente. Überarbeite sie beim Vergleichen mit den Prüfpunkten.
+        points:
+          - text: Beide Seiten kommen fair zu Wort.
+            source: /dialektisch/abwaegen-schreiben/#prinzip
+          - text: Der Hauptteil folgt Sanduhr oder Reißverschluss.
+            source: /dialektisch/muster/#prinzip
+          - text: Überleitungen führen von Seite zu Seite.
+            source: /dialektisch/abwaegen-schreiben/#prinzip
+          - text: Der Schluss wägt ab und begründet das Urteil.
+            source: /dialektisch/abwaegen-schreiben/#prinzip
+        solution: |-
+          [Einleitung] An unserer Schule wird über eine zusätzliche Sportstunde gesprochen. Soll sie kommen?
+
+          [Contra] Gegen die Stunde spricht, dass der Stundenplan schon voll ist und ein Nachmittag länger würde. Manche wenden außerdem ein, wer im Verein spiele, brauche sie nicht.
+
+          [Pro] Dem steht entgegen, dass längst nicht alle im Verein sind und nur der Schulsport wirklich alle erreicht. Vor allem aber hält regelmäßige Bewegung gesund.
+
+          [Schluss] Zwar wird ein Nachmittag länger. Schwerer wiegt jedoch die Gesundheit, weil Bewegungsmangel jeden Schultag und viele Jahre nachwirkt. Die Stunde sollte kommen, wenn sie nicht am späten Nachmittag liegt.

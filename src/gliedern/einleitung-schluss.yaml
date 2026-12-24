@@ -1,0 +1,156 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Einleitung, Schluss und Überleitungen
+description: "Die Gliederung in Sätze verwandeln: hinführen, verbinden, abschließen."
+competencies:
+  - lineare-eroerterung
+scope: Einleitung (hinführen über Anlass, aktuelles Ereignis oder Begriff, endet mit der Frage), Überleitungen zwischen
+  Argumenten, Schluss (zusammenfassen, Urteil, Ausblick, kein neues Argument).
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier zuerst
+    blocks:
+      - type: text
+        text: Aus den Punkten deiner Gliederung wird jetzt ein Text. Danach kannst du hinführen, verbinden und abschließen.
+      - type: single-choice
+        id: es-start
+        text: "Frage: Warum ist ein Schulgarten sinnvoll? Welche Einleitung führt am besten zur Frage hin?"
+        explanation: Die Einleitung nennt einen Anlass und endet mit der Frage. Das Urteil kommt erst am Schluss.
+        options:
+          - text: Ein Schulgarten wäre für unsere ganze Schule ein großer Gewinn. Was spricht wohl dafür?
+            correct: false
+            info: Die Frage ist da, aber davor steht schon das Urteil.
+          - text: Hinter unserer Turnhalle liegt eine Fläche brach. Was spricht für einen Garten dort?
+            correct: true
+            info: Sie beginnt mit einem Anlass und endet mit der Frage.
+          - text: Erstens lernt man dort draußen Biologie, zweitens ist es dort ruhig.
+            correct: false
+            info: Das sind schon Argumente. Sie gehören in den Hauptteil.
+  - type: section
+    id: prinzip
+    title: Hinführen, verbinden, abschließen
+    blocks:
+      - type: table
+        caption: Drei Teile eines Textes
+        header:
+          - Teil
+          - Aufgabe und Falle
+        rowHeaders: true
+        rows:
+          - - Einleitung
+            - "Anlass, Ereignis oder Begriff, dann die Frage. Vermeide: Argumente und Urteil"
+          - - Überleitung
+            - "zeigt, wie das nächste Argument zum letzten steht. Vermeide: „und dann“ bei jedem Satz"
+          - - Schluss
+            - "zusammenfassen, antworten, Ausblick geben. Vermeide: ein neues Argument"
+      - type: example
+        title: Drei Wege in die Einleitung
+        blocks:
+          - type: text
+            text: |-
+              **Anlass:** „Unser Hof ist in der Pause überfüllt. Was spricht für einen Garten?“
+
+              **Aktuelles Ereignis:** „Letzte Woche beriet die Schulkonferenz über den Hof. Was spricht für einen Garten?“
+
+              **Begriff:** „Ein Schulgarten ist ein Beet, das Klassen selbst pflegen. Was spricht dafür?“
+
+              **Zu früh geurteilt:** „Ein Schulgarten ist großartig. Was spricht dafür?“
+      - type: table
+        caption: Wörter für die Überleitung
+        header:
+          - Stelle
+          - Wörter
+        rowHeaders: true
+        rows:
+          - - erstes Argument
+            - Zunächst, Zum einen
+          - - weiteres Argument
+            - Außerdem, Hinzu kommt
+          - - stärkstes Argument
+            - Vor allem aber, Am wichtigsten ist jedoch
+      - type: example
+        title: Ein Schluss, der trägt
+        blocks:
+          - type: text
+            text:
+              „Ein Garten ist also sinnvoll, vor allem weil er Ruhe für viele schafft. Im Frühjahr könnte ein Probebeet
+              den Anfang machen.“ Der erste Satz antwortet auf die Frage, der zweite blickt nach vorn.
+  - type: section
+    id: ueben
+    title: Selbst üben
+    blocks:
+      - type: matching
+        id: es-teile
+        text: Welche Aufgabe hat der Satz?
+        explanation: Die Einleitung führt zur Frage, der Schluss antwortet und blickt voraus.
+        pairs:
+          - left: In der Schülervertretung wird gerade über ein Handyverbot gestritten.
+            right: Anlass nennen
+          - left: Was spricht für ein Verbot in der Pause?
+            right: die Frage stellen
+          - left: Ein Verbot würde also vor allem die Pause ruhiger machen.
+            right: auf die Frage antworten
+          - left: Nach einem halben Jahr sollte die Regel geprüft werden.
+            right: Ausblick geben
+      - type: ordering
+        id: es-ordnen
+        text: Bring die Sätze eines kurzen linearen Textes in die richtige Reihenfolge.
+        explanation: "Die Frage führt hin, der Ausblick schließt. Dazwischen steigt das Gewicht: angenehmes Frühstück,
+          spürbar leerere Busse, besseres Lernen."
+        items:
+          - An unserer Schule wird über einen späteren Beginn gesprochen. Warum wäre er sinnvoll?
+          - Einige könnten in Ruhe frühstücken.
+          - Die Busse wären am Morgen weniger voll.
+          - Viele wären ausgeschlafen und könnten sich besser konzentrieren.
+          - Ein Probehalbjahr könnte zeigen, ob sich der spätere Beginn bewährt.
+      - type: single-choice
+        id: es-ueberleitung
+        text:
+          Dein leichtestes Argument steht schon. Jetzt folgt das mittlere, danach noch das stärkste. Welcher Satzanfang
+          passt jetzt?
+        explanation: Die Überleitung zeigt, wo du in der Steigerung stehst.
+        options:
+          - text: Außerdem spricht dafür, dass …
+            correct: true
+            info: Es kommt etwas hinzu, das Stärkste bleibt noch offen.
+          - text: Am wichtigsten ist jedoch, dass …
+            correct: false
+            info: Das hebst du für das stärkste auf.
+          - text: Dagegen lässt sich sagen, dass …
+            correct: false
+            info: Das leitet eine Gegenrede ein.
+      - type: single-choice
+        id: es-schluss
+        text: "Ein Schluss lautet: „Ein Garten ist sinnvoll. Außerdem gibt es dort Schmetterlinge.“ Was stimmt nicht?"
+        explanation: Ein neues Argument gehört in den Hauptteil. Der Schluss fasst zusammen und blickt voraus.
+        options:
+          - text: Der Schluss gibt gar keine Antwort.
+            correct: false
+            info: "Doch: „Ein Garten ist sinnvoll.“"
+          - text: Im Schluss taucht ein neues Argument auf.
+            correct: true
+            info: Schmetterlinge wurden vorher nicht genannt und werden nicht begründet.
+          - text: Der Schluss ist als Frage an die Leser geschrieben.
+            correct: false
+            info: Er besteht aus zwei Aussagesätzen.
+  - type: section
+    id: schreiben
+    title: Schreib selbst
+    blocks:
+      - type: open-task
+        id: es-offen
+        task: Schreib zur Frage „Warum wäre eine längere Mittagspause sinnvoll?“ eine Einleitung und einen Schluss,
+          je zwei bis drei Sätze.
+        points:
+          - text: Die Einleitung nennt Anlass, Ereignis oder Begriff und endet mit der Frage.
+            source: /gliedern/einleitung-schluss/#prinzip
+          - text: Die Einleitung enthält kein Argument und kein Urteil.
+            source: /gliedern/einleitung-schluss/#prinzip
+          - text: Der Schluss antwortet auf die Frage und gibt einen Ausblick.
+            source: /gliedern/einleitung-schluss/#prinzip
+          - text: Der Schluss bringt kein neues Argument.
+            source: /gliedern/einleitung-schluss/#prinzip
+        solution: |-
+          **Einleitung:** Seit Wochen hetzen viele von der Mensa direkt in den Unterricht. Deshalb wird über eine längere Mittagspause gesprochen. Was spricht dafür?
+
+          **Schluss:** Eine längere Pause lohnt sich also vor allem, weil man sich danach besser konzentrieren kann. Ein Probemonat könnte zeigen, ob der spätere Schulschluss stört.

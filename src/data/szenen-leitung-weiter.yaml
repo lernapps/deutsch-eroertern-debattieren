@@ -1,0 +1,89 @@
+# Nächster Satz der Leitung (weiter).
+- id: einseitig
+  frage: Was sagt Samira als Leitung jetzt?
+  zeilen:
+    - wer: Tom
+      text: Alle wollen Bänke.
+    - wer: Lena
+      text: Ich nicht, sie versperren den Weg.
+  hinweis: Überleg, was die Leitung mit Lenas Einwand tun soll.
+  saetze:
+    - „Lena sieht ein Problem mit dem Weg. Wo wäre Platz, ohne ihn zu versperren?“
+    - „Tom meint, alle wollen Bänke. Dann stimmen wir doch gleich ab, wo sie stehen.“
+    - „Lena, bist du wirklich dagegen? Die meisten hier wollen die Bänke doch.“
+  gruende:
+    - So zählt der Einwand, und das Gespräch geht weiter.
+    - So kommt die Gruppe schneller zu einem Ergebnis.
+    - So muss Lena ihre Meinung klar verteidigen.
+- id: still
+  frage: Was sagt Samira als Leitung jetzt?
+  zeilen:
+    - wer: Jonas
+      text: Ich finde, der Basar reicht.
+    - wer: Tom
+      text: Ich auch.
+    - wer: Jonas
+      text: Dann ist alles klar.
+  hinweis: Überleg, ob schon alle gehört wurden.
+  saetze:
+    - „Aylin, du hast noch nichts gesagt. Wie siehst du das?“
+    - „Jonas, fass noch einmal zusammen, warum der Basar deiner Meinung nach reicht.“
+    - „Ist jemand dagegen? Nein? Dann machen wir beim nächsten Punkt weiter.“
+  gruende:
+    - So bekommen auch Stille eine Gelegenheit.
+    - So bleibt das Gespräch lebhaft und ohne Pausen.
+    - So spart die Gruppe Zeit für die Abstimmung.
+- id: abschluss
+  frage: Was sagt Samira als Leitung jetzt?
+  zeilen:
+    - wer: Lena
+      text: Basar im Mai.
+    - wer: Tom
+      text: Und Bänke an der Mauer.
+    - wer: Aylin
+      text: Ich frage nach, was das kostet.
+  hinweis: Die Zeit ist um. Was braucht die Gruppe jetzt?
+  saetze:
+    - "„Wir halten fest: Basar im Mai, Bänke an der Mauer, die Kosten klärt Aylin.“"
+    - „Basar und Bänke finde ich auch gut. Danke euch, das war eine schöne Runde!“
+    - „Gut, darüber reden wir beim nächsten Mal noch einmal ganz von vorn.“
+  gruende:
+    - So weiß jede Person, was beschlossen ist.
+    - So bekommt die Gruppe auch die Sicht der Leitung.
+    - So kann beim nächsten Mal jeder neu entscheiden.
+- id: abschweifen
+  frage: Was sagt Samira als Leitung jetzt?
+  zeilen:
+    - wer: Jonas
+      text: Mehr Bänke wären gut.
+    - wer: Tom
+      text: Apropos, habt ihr gestern das Spiel gesehen?
+    - wer: Lena
+      text: Ja, das zweite Tor war irre.
+  hinweis: Das Gespräch hat das Thema verlassen.
+  saetze:
+    - "„Darüber könnt ihr später reden. Zurück zur Pause: Wo sollen die Bänke stehen?“"
+    - „Ich habe das Spiel auch gesehen, das zweite Tor war wirklich stark.“
+    - „Wer jetzt noch ein Wort über das Spiel sagt, ist für heute raus.“
+  gruende:
+    - So führt die Leitung zur Sache zurück, ohne zu kränken.
+    - So zeigt die Leitung Interesse und schafft gute Laune.
+    - So merken alle, dass die Regeln ernst gemeint sind.
+- id: vielredner
+  frage: Was sagt Samira als Leitung jetzt?
+  zeilen:
+    - wer: Tom
+      text: Ich sage noch etwas.
+    - wer: Tom
+      text: Und außerdem.
+    - wer: Tom
+      text: Und was ich auch noch meine …
+  hinweis: Eine Person redet allein. Was tut die Leitung fair?
+  saetze:
+    - „Danke, Tom, dein Punkt ist notiert. Lena, wie siehst du das?“
+    - „Tom, sei endlich still, du nervst hier wirklich alle.“
+    - „Erzähl ruhig alles zu Ende, wir haben ja noch etwas Zeit.“
+  gruende:
+    - So wird Tom gehört, und andere kommen dran.
+    - So bekommen die anderen sofort wieder Ruhe.
+    - So fühlt sich Tom ernst genommen und bleibt dabei.
