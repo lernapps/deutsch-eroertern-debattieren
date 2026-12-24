@@ -5,20 +5,20 @@
   schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
   argumente:
     - id: handy-p1
-      text: Ohne Handys liegen weniger Geräte auf den Tischen herum.
+      text: Viele Tische wären in der Pause etwas aufgeräumter.
       seite: pro
       gewicht: 1
-      warum: Das stört nur ein wenig die Ordnung.
+      warum: Es betrifft viele, aber nur ein wenig die Ordnung.
     - id: handy-p2
-      text: Viele reden wieder miteinander, statt auf den Bildschirm zu schauen.
+      text: In jeder Klasse würde man wieder miteinander reden, statt auf Bildschirme zu schauen.
       seite: pro
       gewicht: 2
       warum: Das betrifft viele und verändert die ganze Pause.
     - id: handy-p3
-      text: Laut einer Zählung an unserer Schule fühlen sich 40 von 120 Befragten durch heimliche Fotos belästigt.
+      text: Laut einer Befragung an unserer Schule fühlen sich 40 von 120 Befragten durch heimliche Fotos belästigt.
       seite: pro
       gewicht: 3
-      warum: Es geht um den Schutz vieler, und eine Zählung belegt es.
+      warum: Es geht um den Schutz vieler, und eine Befragung belegt es.
     - id: handy-c1
       text: Manche möchten in der Pause Musik hören.
       seite: contra
@@ -30,27 +30,27 @@
       gewicht: 2
       warum: Das betrifft viele jeden Tag.
     - id: handy-c3
-      text: Ein Verbot nimmt Kindern mit Diabetes die App, die ihren Blutzucker misst und warnt.
+      text: Laut der Schulsanitäterin könnten viele Kinder in Notfällen ihre Eltern nicht mehr schnell erreichen.
       seite: contra
       gewicht: 3
-      warum: Es geht um die Gesundheit.
+      warum: Es geht um die Sicherheit vieler, und eine Fachperson belegt es.
 - id: beginn
   frage: Soll die Schule später beginnen?
   einleitung: "Anlass und Frage: An unserer Schule wird diskutiert, den Beginn auf neun Uhr zu legen."
   schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
   argumente:
     - id: beginn-p1
-      text: Manche könnten in Ruhe frühstücken.
+      text: Viele könnten etwas gemütlicher frühstücken.
       seite: pro
       gewicht: 1
-      warum: Das ist angenehm, aber für die meisten nicht entscheidend.
+      warum: Es betrifft viele, ist aber nur angenehm.
     - id: beginn-p2
       text: Viele Busse wären leerer, weil nicht alle gleichzeitig fahren.
       seite: pro
       gewicht: 2
       warum: Das betrifft viele Fahrten jeden Morgen.
     - id: beginn-p3
-      text: "Wer ausgeschlafen ist, lernt besser: In einer Befragung an unserer Schule nickten 70 von 100 vor neun Uhr kurz weg."
+      text: "Wer ausgeschlafen ist, lernt besser: In einer Befragung an unserer Schule gaben 70 von 100 an, vor neun Uhr manchmal einzunicken."
       seite: pro
       gewicht: 3
       warum: Es geht ums Lernen fast aller, und eine Befragung belegt es.
@@ -85,10 +85,10 @@
       gewicht: 2
       warum: Das betrifft viele Klassen und ihren Unterricht.
     - id: garten-p3
-      text: Laut der Hausmeisterin staut sich dort jedes Jahr Wasser, und Beete würden das Fundament schützen.
+      text: Laut einer Befragung an unserer Schule leidet jede zweite Person unter Stress und wünscht sich einen ruhigen Ort im Grünen.
       seite: pro
       gewicht: 3
-      warum: Es geht um Schäden am Gebäude, und eine Fachperson belegt es.
+      warum: Es geht um die Gesundheit vieler, und eine Befragung belegt es.
     - id: garten-c1
       text: Manche mögen keine Erde an den Händen.
       seite: contra
@@ -135,10 +135,10 @@
       gewicht: 2
       warum: Das betrifft viele persönlich.
     - id: kleidung-c3
-      text: Ärmere Familien müssten zusätzliche Kleidung bezahlen.
+      text: Laut einer Befragung an unserer Schule könnte sich jede dritte Familie die zusätzliche Kleidung nur schwer leisten.
       seite: contra
       gewicht: 3
-      warum: "Die Folge ist schwer: Geld, das fehlen kann."
+      warum: "Geld, das vielen Familien fehlen würde, und eine Befragung belegt es."
 - id: mensa
   frage: Soll es in der Mensa einen Tag ohne Fleisch geben?
   einleitung: "Anlass und Frage: Die Mensa plant einen neuen Speiseplan."
@@ -170,13 +170,13 @@
       gewicht: 2
       warum: Das betrifft viele und die Mensa.
     - id: mensa-c3
-      text: Für Kinder mit Nussallergie enthalten viele fleischlose Gerichte gefährliche Zutaten.
+      text: Laut einer Befragung an unserer Schule würde jede dritte Person an diesem Tag gar nichts Warmes essen.
       seite: contra
       gewicht: 3
-      warum: Es geht um eine ernste Gefahr für die Gesundheit.
+      warum: Es geht um die Gesundheit vieler, und eine Befragung belegt es.
 - id: hausaufgaben
   frage: Sollen Hausaufgaben abgeschafft werden?
-  einleitung: "Anlass und Frage: Eine Lehrkraft hat vorgeschlagen, Hausaufgaben durch Übezeit in der Schule zu ersetzen."
+  einleitung: "Anlass und Frage: Eine Lehrkraft hat vorgeschlagen, Hausaufgaben abzuschaffen."
   schluss: "Fazit und Ausblick: die Frage beantworten und sagen, was nun geschehen soll."
   argumente:
     - id: hausaufgaben-p1
@@ -240,7 +240,7 @@
       gewicht: 2
       warum: Das kostet viele sehr viel Zeit.
     - id: fluegel-c3
-      text: Wer abstürzt, verletzt sich schwer.
+      text: Viele Kinder könnten abstürzen und sich schwer verletzen.
       seite: contra
       gewicht: 3
-      warum: Es geht um eine ernste Gefahr.
+      warum: Es geht um die Gesundheit vieler.

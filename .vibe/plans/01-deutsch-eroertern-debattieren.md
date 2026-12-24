@@ -30,6 +30,7 @@ Sachtexte, schreiben Kommentar und Rezension und leiten Diskussion und Debatte.
 - Branch `work`; Vorschau-PR ja, Merge und Katalogeintrag machen Mensch und Orchestrator.
 - K-10 Kopie aus deutsch-argumentieren-und-diskutieren; `information` nur in `zerlegen`; Reißverschluss beginnt mit der Gegenseite; Argumentarten nur als Daten und feste Fragen (Orchestrator).
 - K-09 kommt nicht vor; Baukasten und Gliederung sind eigene Blöcke unter dem Schreibfahrplan (Orchestrator).
+- `scope` ja: Die App hat offene Aufgaben (open-task).
 - Sachtexte in Kapitel 4 mit `AnnotatedText` und Markierübung aus app-templates (Orchestrator).
 
 ## Notes
@@ -212,7 +213,7 @@ page, which a link. -->
 - [x] Load skill `lernapps-explainer`.
 - [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Gliederung (neue Komponente) mit Test und Daten, Argumentbaukasten-Kopie, Seite gliedern/gliederung: Kind gliedert generierte Streitfragen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->

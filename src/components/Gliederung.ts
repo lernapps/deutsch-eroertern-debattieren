@@ -127,6 +127,9 @@ const argumenteVon = (task: Task) => task.teile.filter((t) => t.art === "argumen
 
 const vollstaendig = (task: Task, answer: Answer) => task.teile.every((t) => answer[t.id] !== undefined);
 
+/** Ein zitierter Satz verliert seinen Schlusspunkt, weil der Trägersatz weitergeht. */
+const ohnePunkt = (s: string) => s.replace(/\.$/, "");
+
 type Fehler = { schluessel: keyof Texte; werte: Record<string, string | number> };
 
 /** Der erste Fehler der Antwort; `undefined`, wenn die Gliederung stimmt. */
@@ -141,7 +144,7 @@ export function fehler(task: Task, answer: Answer): Fehler | undefined {
   if (answer["hauptteil"] !== "2") return { schluessel: "falschHauptteil", werte: {} };
   const args = argumenteVon(task);
   const nichtUnter = args.find((a) => !(answer[a.id] ?? "").startsWith("2."));
-  if (nichtUnter !== undefined) return { schluessel: "falschArgument", werte: { text: nichtUnter.text } };
+  if (nichtUnter !== undefined) return { schluessel: "falschArgument", werte: { text: ohnePunkt(nichtUnter.text) } };
   const reihe = [...args].sort((a, b) => Number(answer[a.id]!.slice(2)) - Number(answer[b.id]!.slice(2)));
   const b = bruch(reihe, task.muster, task.seite);
   if (b === undefined) return undefined;
@@ -149,13 +152,13 @@ export function fehler(task: Task, answer: Answer): Fehler | undefined {
   const nummer = answer[hier.id]!;
   if (b.grund === "seite") {
     const schluessel = task.muster === "sanduhr" ? "falschSeiteSanduhr" : "falschSeiteReissverschluss";
-    return { schluessel, werte: { nummer, text: hier.text } };
+    return { schluessel, werte: { nummer, text: ohnePunkt(hier.text) } };
   }
   const davor = reihe[b.vorher]!;
   const [schwer, leicht] = b.grund === "steigt" ? [davor, hier] : [hier, davor];
   return {
     schluessel: b.grund === "steigt" ? "falschSteigt" : "falschFaellt",
-    werte: { schwer: schwer.text, leicht: leicht.text, warum: schwer.warum ?? "" },
+    werte: { schwer: ohnePunkt(schwer.text), leicht: ohnePunkt(leicht.text), warum: schwer.warum ?? "" },
   };
 }
 

@@ -14,21 +14,21 @@ blocks:
         text: |
           Du kannst Argumente schon nach Stärke ordnen. Für einen langen Text brauchst du mehr: einen Plan mit Nummern.
           Nach dieser Seite kannst du eine Erörterung so gliedern. Eine **Erörterung** ist ein Text, der eine
-          Streitfrage mit Argumenten beantwortet.
+          Frage mit Argumenten klärt, oft eine Streitfrage.
       - type: single-choice
         id: gl-start
         text: Du schreibst für ein Schulgartenprojekt. Welches Argument stellst du ans Ende, damit es am längsten wirkt?
         explanation: Am Ende steht das stärkste Argument. Schwer wiegt, was viele betrifft, ernste Folgen hat und belegt ist.
         options:
-          - text: Laut der Hausmeisterin schützen Beete das Fundament vor Wasser.
+          - text: Drei Biologielehrkräfte wollen dort jede Woche mit acht Klassen arbeiten.
             correct: true
-            info: Es geht um Schäden am Gebäude, und eine Fachperson belegt es.
-          - text: Mit Beeten und Blumen sähe der ganze Hof viel freundlicher aus.
+            info: Viele Klassen sind betroffen, ihr Unterricht ändert sich, und die Lehrkräfte sagen es selbst.
+          - text: Ein Schulgarten ist wirklich ganz unbedingt und dringend für uns nötig!
             correct: false
-            info: Das ist eine Frage des Geschmacks. Die Folge wiegt leicht.
-          - text: Manche finden Gartenarbeit entspannend und würden gern mitmachen.
+            info: Laute Worte machen ein Argument nicht schwerer. Es nennt keinen Grund.
+          - text: Alle sagen doch, dass ein Garten an jeder Schule eine gute Sache ist.
             correct: false
-            info: Das betrifft nur manche und ist nicht belegt.
+            info: Dass es „alle sagen“, ist kein Grund. Wen betrifft es und was folgt daraus?
   - type: section
     id: prinzip
     title: So sieht eine Gliederung aus
@@ -54,18 +54,18 @@ blocks:
               - Ein Punkt wird nur geteilt, wenn er **mindestens zwei** Unterpunkte hat. 2.1 allein geht nicht.
       - type: single-choice
         id: gl-regel
-        text: Nur eine dieser Gliederungen hält alle Regeln ein. Welche?
-        explanation: Ein Unterpunkt braucht einen zweiten, und das stärkste Argument steht am Ende des Hauptteils.
+        text: Die Argumente sind schon steigernd geordnet. Welche Nummerierung hält die Regeln ein?
+        explanation: Ein geteilter Punkt braucht mindestens zwei Unterpunkte, und jeder Unterpunkt steht unter seinem Punkt.
         options:
-          - text: "1, 2, 2.1 (leicht), 2.2 (schwer), 3"
+          - text: "1, 2, 2.1, 2.2, 2.2.1, 3"
+            correct: false
+            info: Unter 2.2 steht nur 2.2.1. Ein Punkt wird nur geteilt, wenn es zwei Unterpunkte gibt.
+          - text: "1, 2, 2.1, 2.2, 2.2.1, 2.2.2, 3"
             correct: true
-            info: Einleitung, Hauptteil mit zwei steigenden Unterpunkten, Schluss.
-          - text: "1, 2, 2.1 (schwer), 2.2 (leicht), 3"
+            info: Jeder geteilte Punkt hat zwei Unterpunkte.
+          - text: "1, 2.1, 2.2, 2.3, 2.4, 3"
             correct: false
-            info: Das stärkste Argument steht zuerst. Der Schluss des Hauptteils wird schwach.
-          - text: "1, 2, 2.1 (schwer), 3, 3.1 (leicht)"
-            correct: false
-            info: "Hier steht 2.1 allein, und auch 3.1 steht allein."
+            info: Es fehlt der Punkt 2. Unterpunkte stehen immer unter ihrem Punkt.
   - type: section
     id: ueben
     title: Selbst gliedern
@@ -109,6 +109,20 @@ blocks:
                   },
               },
             ]
+      - type: single-choice
+        id: gl-fehler
+        text: "Frage: Soll die Schule einen Wasserspender bekommen? Gliederung: 1 Anlass und Frage, 2 Argumente, 2.1 Viele trinken dann mehr, laut Schulärztin hilft das beim Lernen, 2.2 Die Ecke sieht netter aus, 3 Fazit. Was ist falsch?"
+        explanation: Im Hauptteil steigt das Gewicht. Das Argument mit Folge und Beleg gehört ans Ende.
+        options:
+          - text: Das schwerste Argument steht zuerst statt zuletzt.
+            correct: true
+            info: Gesundheit und Beleg wiegen schwerer als das Aussehen.
+          - text: Unter Punkt 2 steht ein Unterpunkt ganz allein.
+            correct: false
+            info: Unter 2 stehen zwei Unterpunkte. Diese Regel ist eingehalten.
+          - text: Das Fazit hat keine eigenen Unterpunkte.
+            correct: false
+            info: Ein Punkt muss nicht geteilt werden.
       - type: text
         text: |
           Jetzt steht das Gewicht nicht mehr dabei. Frag bei jedem Argument: Wie viele betrifft es? Wie schwer wiegt
@@ -156,6 +170,7 @@ blocks:
         task: |
           Schreib zur Frage „Soll die Schulbibliothek in der Mittagspause öffnen?“ eine numerische Gliederung.
           Sammle drei Argumente für eine Seite und ordne sie. Ein Argument darfst du in zwei Unterpunkte teilen.
+          Schreib darunter einen Satz: Warum wiegt dein letztes Argument am schwersten?
         points:
           - text: Meine Gliederung hat Einleitung (1), Hauptteil (2) und Schluss (3).
             source: /gliedern/gliederung/#prinzip
@@ -163,15 +178,19 @@ blocks:
             source: /gliedern/gliederung/#prinzip
           - text: Kein Unterpunkt steht allein.
             source: /gliedern/gliederung/#prinzip
-          - text: Jeder Punkt ist in Stichworten notiert, nicht in ganzen Sätzen.
+          - text: Die Punkte stehen in Stichworten, nur die Begründung am Schluss ist ein Satz.
             kind: form
         solution: |
-          **1** Anlass: Die Bibliothek ist mittags zu.
+          **1** Anlass: Bibliothek mittags zu. Frage: Soll sie öffnen?
 
           **2** Argumente dafür
 
-          - **2.1** ruhiger Ort zum Ausruhen
-          - **2.2** Hausaufgaben mit Büchern und Hilfe
-          - **2.3** Kinder ohne Schreibtisch zu Hause bekommen einen Arbeitsplatz
+          - **2.1** gemütlicher Ort zum Schmökern
+          - **2.2** Hilfe bei Hausaufgaben
+            - **2.2.1** Lexika und Rechner
+            - **2.2.2** ältere Jugendliche als Helfer
+          - **2.3** ruhiger Arbeitsplatz für viele ohne eigenen Schreibtisch, laut Befragung jede dritte Person
 
-          **3** Fazit: Ja, öffnen; Ausblick auf Aufsicht durch Eltern.
+          **3** Fazit: öffnen. Ausblick: Aufsicht durch Eltern.
+
+          2.3 wiegt am schwersten: Es betrifft viele, es geht um gleiche Chancen, und eine Befragung belegt es.
