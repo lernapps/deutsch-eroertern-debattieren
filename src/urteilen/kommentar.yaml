@@ -53,22 +53,17 @@ blocks:
         caption: So baut sich ein Kommentar auf
         header:
           - Teil
-          - Aufgabe
-          - Hier
+          - Aufgabe und Beispiel
         rowHeaders: true
         rows:
           - - Anlass
-            - "in einem Satz: worum geht es?"
-            - Das Bad soll werktags schließen.
+            - "in einem Satz: worum geht es? · Das Bad soll werktags schließen."
           - - Position
-            - was hältst du davon?
-            - „spart an der falschen Stelle“
+            - was hältst du davon? · „spart an der falschen Stelle“
           - - Argumente
-            - steigernd, das stärkste zuletzt
-            - Schulen, Verein, Schwimmen lernen
+            - steigernd, das stärkste zuletzt · Schulen, Verein, Schwimmen lernen
           - - Schluss
-            - zugespitzt, ohne Neues
-            - „bevor das Wasser abgelassen ist“
+            - zugespitzt, ohne Neues · „bevor das Wasser abgelassen ist“
       - type: note
         title: Merke
         blocks:

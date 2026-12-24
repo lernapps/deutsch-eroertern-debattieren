@@ -17,16 +17,13 @@ blocks:
     caption: Zwei Textsorten
     header:
       - Textsorte
-      - Ziel
-      - Zeichen
+      - Ziel und Zeichen
     rowHeaders: true
     rows:
       - - Nachricht
-        - informiert
-        - wer, was, wann, wo
+        - informiert · wer, was, wann, wo
       - - Kommentar
-        - wertet
-        - „sollte“, „endlich“, „leider“
+        - wertet · „sollte“, „endlich“, „leider“
   - type: self-test
     question: Was gehört nicht in eine Buchvorstellung?
     options:

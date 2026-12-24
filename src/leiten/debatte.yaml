@@ -35,19 +35,15 @@ blocks:
         caption: So läuft eine Debatte
         header:
           - Runde
-          - Redezeit je Person
-          - Was passiert
+          - Redezeit und Inhalt
         rowHeaders: true
         rows:
           - - Eröffnung
-            - 2 Minuten
-            - jede Person stellt ihre Seite mit einem Argument vor
+            - 2 Minuten · jede Person stellt ihre Seite mit einem Argument vor
           - - freie Aussprache
-            - zusammen 8 Minuten
-            - kurze Beiträge, die anknüpfen
+            - zusammen 8 Minuten · kurze Beiträge, die anknüpfen
           - - Schlussrunde
-            - 1 Minute
-            - jede Person bilanziert, nichts Neues
+            - 1 Minute · jede Person bilanziert, nichts Neues
       - type: note
         title: Regeln
         blocks:

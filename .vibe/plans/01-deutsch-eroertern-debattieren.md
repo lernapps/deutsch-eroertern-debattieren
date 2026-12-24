@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 1
-failedChecks: { checks-pass: 4 }
+failedChecks: { checks-pass: 6 }
 ---
 
 # Plan: deutsch-eroertern-debattieren, first version

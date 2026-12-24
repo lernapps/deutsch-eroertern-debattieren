@@ -53,19 +53,15 @@ blocks:
         caption: Ein Urteil hat drei Teile
         header:
           - Teil
-          - Frage
-          - Hier
+          - Frage und Beispiel
         rowHeaders: true
         rows:
           - - Kriterium
-            - Worauf schaust du?
-            - Sprache
+            - Worauf schaust du? · Sprache
           - - Begründung
-            - Warum so?
-            - kurze Sätze
+            - Warum so? · kurze Sätze
           - - Beispiel
-            - Wo merkt man das?
-            - beim ersten Brief
+            - Wo merkt man das? · beim ersten Brief
       - type: note
         title: Merke
         blocks:
