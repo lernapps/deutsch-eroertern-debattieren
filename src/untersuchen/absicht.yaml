@@ -36,18 +36,14 @@ blocks:
         header:
           - Art
           - Stützt sich auf
-          - Beispiel
         rowHeaders: true
         rows:
           - - Faktenargument
-            - Tatsachen, Zahlen
-            - „30 von 200 stehen draußen.“
+            - "Tatsachen, Zahlen: „30 von 200 stehen draußen.“"
           - - Autoritätsargument
-            - eine Fachperson
-            - „Die Ärztin rät dazu.“
+            - "eine Fachperson: „Die Ärztin rät dazu.“"
           - - normatives Argument
-            - einen Wert
-            - „Gerecht ist, wenn alle sitzen können.“
+            - "einen Wert: „Gerecht ist, wenn alle sitzen können.“"
       - type: table
         caption: Absicht und Sprache
         header:

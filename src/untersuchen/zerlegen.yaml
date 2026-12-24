@@ -58,34 +58,25 @@ blocks:
         caption: Acht Typen und ihre Fragen
         header:
           - Typ
-          - Frage
-          - Signal
+          - Frage und Signal
         rowHeaders: true
         rows:
           - - These
-            - Worüber streitet man?
-            - sollte, muss
+            - "Worüber streitet man? Signal: sollte, muss"
           - - Begründung
-            - Warum?
-            - denn, weil
+            - "Warum? Signal: denn, weil"
           - - Beispiel
-            - Welcher Fall?
-            - gestern, neulich
+            - "Welcher Fall? Signal: gestern, neulich"
           - - Beleg
-            - Wer hat es gezählt oder gesagt?
-            - laut, Befragung
+            - "Wer hat es gezählt oder gesagt? Signal: laut, Befragung"
           - - Gegenargument
-            - Was spricht dagegen?
-            - zwar, manche sagen
+            - "Was spricht dagegen? Signal: zwar, manche sagen"
           - - Entkräftung
-            - Warum trägt das nicht?
-            - aber, doch
+            - "Warum trägt das nicht? Signal: aber, doch"
           - - Überredung
-            - Wird gedrängt statt begründet?
-            - sonst, alle
+            - "Wird gedrängt statt begründet? Signal: sonst, alle"
           - - Information
-            - Teilt der Satz nur mit?
-            - gibt, seit
+            - "Teilt der Satz nur mit? Signal: gibt, seit"
       - type: text
         text: Ein Signalwort ist nur ein Hinweis. Entscheidend ist, was der Satz im Text tut.
   - type: section

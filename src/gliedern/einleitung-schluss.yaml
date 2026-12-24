@@ -35,19 +35,15 @@ blocks:
         caption: Drei Teile eines Textes
         header:
           - Teil
-          - Aufgabe
-          - Vermeide
+          - Aufgabe und Falle
         rowHeaders: true
         rows:
           - - Einleitung
-            - Anlass, Ereignis oder Begriff, dann die Frage
-            - Argumente und Urteil
+            - "Anlass, Ereignis oder Begriff, dann die Frage. Vermeide: Argumente und Urteil"
           - - Überleitung
-            - zeigt, wie das nächste Argument zum letzten steht
-            - „und dann“ bei jedem Satz
+            - "zeigt, wie das nächste Argument zum letzten steht. Vermeide: „und dann“ bei jedem Satz"
           - - Schluss
-            - zusammenfassen, antworten, Ausblick geben
-            - ein neues Argument
+            - "zusammenfassen, antworten, Ausblick geben. Vermeide: ein neues Argument"
       - type: table
         caption: Wörter für die Überleitung
         header:

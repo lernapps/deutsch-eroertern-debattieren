@@ -97,7 +97,7 @@ blocks:
         explanation: Begründung, Beleg mit Quelle, Abwägung, Urteil.
         items:
           - Gegen eine längere Pause spricht der Heimweg.
-          - Der letzte Schulbus fährt nämlich um 15.45 Uhr, der Unterricht endete aber erst um 15.55 Uhr (M4).
+          - Laut Fahrplan fährt der letzte Schulbus nämlich, bevor der Unterricht dann enden würde.
           - Das wiegt schwer, weil Kinder sonst festsitzen.
           - Deshalb müsste zuerst der Fahrplan geändert werden.
       - type: vue-component

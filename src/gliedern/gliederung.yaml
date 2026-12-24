@@ -72,6 +72,7 @@ blocks:
         caption: Je länger der Balken, desto schwerer wiegt das Argument.
         source: eigene Zeichnung
         licence: CC-BY-4.0
+        author: Für diese App gezeichnet
       - type: note
         title: Regeln für die Nummern
         blocks:

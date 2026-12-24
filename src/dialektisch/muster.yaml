@@ -42,6 +42,7 @@ blocks:
         caption: Oben und unten sind die starken Argumente, in der Mitte die leichten.
         source: eigene Zeichnung
         licence: CC-BY-4.0
+        author: Für diese App gezeichnet
       - type: text
         text: "**Reißverschluss:** Die Seiten wechseln sich ab. Die Gegenseite beginnt, du endest. Jede Seite steigert
           sich, die Paare werden also stärker."
@@ -51,6 +52,7 @@ blocks:
         caption: Links und rechts greifen ineinander.
         source: eigene Zeichnung
         licence: CC-BY-4.0
+        author: Für diese App gezeichnet
       - type: note
         title: Merke
         blocks:
