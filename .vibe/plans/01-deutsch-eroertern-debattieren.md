@@ -223,12 +223,12 @@ page, which a link. -->
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, die anderen Seiten folgen dem Muster. Lineare Erörterung mit Sach- oder W-Fragen, dialektische mit Entscheidungsfragen, dazu eine Zuordnung Frage zu Form; Abweichung vom Issue im PR nennen. recapTitles setzen.
-- [ ] Kapitel gliedern: Wiederholung, einleitung-schluss, lineare-schreiben (Schreibfahrplan, offene Aufgabe)
-- [ ] Kapitel dialektisch: Modus dialektik, Seiten muster und abwaegen-schreiben
-- [ ] Kapitel material: Feld quelle, Wiederholung, sichten, aus-material-schreiben
-- [ ] Kapitel untersuchen: Modus zerlegen, AnnotatedText, Wiederholung, zerlegen, absicht, analyse-schreiben
-- [ ] Kapitel urteilen: Wiederholung, kommentar, rezension
-- [ ] Kapitel leiten: Gespraechsszene, Wiederholung, diskussionsleitung, debatte
+- [x] Kapitel gliedern: Wiederholung, einleitung-schluss, lineare-schreiben (Schreibfahrplan, offene Aufgabe)
+- [x] Kapitel dialektisch: Modus dialektik, Seiten muster und abwaegen-schreiben
+- [x] Kapitel material: Feld quelle, Wiederholung, sichten, aus-material-schreiben
+- [x] Kapitel untersuchen: Modus zerlegen, AnnotatedText, Wiederholung, zerlegen, absicht, analyse-schreiben
+- [x] Kapitel urteilen: Wiederholung, kommentar, rezension
+- [x] Kapitel leiten: Gespraechsszene, Wiederholung, diskussionsleitung, debatte
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

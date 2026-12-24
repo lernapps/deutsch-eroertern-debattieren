@@ -42,18 +42,26 @@ Debatte: Rollen und Redezeiten im Text beschrieben, keine Namen geschützter For
 
 ## Exercise patterns
 
-- Gewichten, Ordnen, Gliedern: generiert in `Argumentbaukasten` (Modi `ordnen`, `dialektik`) und `Gliederung`
-  (Daten `src/data/gliederungen.yaml`, `streitfragen.yaml`).
-- Zerlegen: `Argumentbaukasten` Modus `zerlegen` mit festen Texten.
-- Gespräche: `Gespraechsszene` mit Szenen in `src/data/szenen-*.yaml`.
-- Schreibwege: `Schreibfahrplan` mit `src/data/schreibformen-*.yaml`.
-- Markieren: annotierter Text und Markierübung aus app-templates (dünne Hülle).
-- Pflichtübung je Seite: eine feste Frage der Runtime (Probe oder typischer Fehler). Offene Aufgabe: `open-task`.
+- Gliedern: `Gliederung` (Muster `linear`, `sanduhr`, `reissverschluss`; Logik in `Muster.ts`), Daten
+  `gliederungen.yaml`, Meldungen `gliederung-texte.yaml`. Linear fragt nach Sach- oder W-Fragen (`frageProW`,
+  `frageContraW`), dialektisch nach Entscheidungsfragen („Soll …?“).
+- Argumente: `Argumentbaukasten`, Modi `dialektik` (`dialektik-fragen.yaml`), `stecken` mit `quellePflicht`
+  (`material-fragen.yaml`, je Argument steht der Beleg mit Quelle vor dem ohne), `zerlegen` (`fremdtexte.yaml`);
+  Meldungen `baukasten-texte.yaml`.
+- Gespräche: `Gespraechsszene`, `finden` (`szenen-leitung.yaml`, `szenen-debatte.yaml`, Arten in `arten-*.yaml`) und
+  `weiter` (`szenen-leitung-weiter.yaml`); je Szene vier Blasen, die Leitung spricht zweimal (gut und schlecht), damit
+  ihr Name die Lösung nicht verrät.
+- Schreibwege: `Schreibfahrplan` mit `schreibformen-{linear,dialektisch,material,analyse,kommentar,rezension}.yaml`.
+- Lesen und Markieren: `TextReader` und `MarkingExercise` (dünne Hüllen) mit Texten in `src/texts/*.md`; jeder Text
+  braucht `source` und `licence`.
+- Pflichtübung je Seite: eine feste Frage der Runtime. Offene Aufgabe: `open-task`, `source` als `/kapitel/seite/#abschnitt`.
+- Einfachauswahl: immer drei Antworten, richtige Stelle gemischt, richtige nicht auffällig die längste (Test
+  `Zufall.test.ts`).
 
 ## Figures
 
 Selbst gezeichnete SVG in `src/images/` (Gliederung, Sanduhr, Reißverschluss), Beschriftung mit Wörtern, nie nur
-Farbe; `source: eigene Zeichnung`, `licence: CC-BY-4.0`.
+Farbe; `source: eigene Zeichnung`, `author: Für diese App gezeichnet`, `licence: CC-BY-4.0`.
 
 ## Sources
 
@@ -70,4 +78,6 @@ und Zahlen sind erfunden und auf der Seite als erfunden gekennzeichnet. Echte Ta
 - Die richtige Option steht nicht immer an derselben Stelle; gleich viele Optionen je Aufgabe (Funde Welle 1).
 - Der Generator lehnt keine zulässige Lösung ab; ein Test geht alle Aufgaben durch (Funde Welle 1).
 - Absurde Sätze nur in generierten Übungen, etwa einer von sieben (Nachtrag 6).
+- Tabellen höchstens zwei Spalten, sonst scrollen sie auf dem Handy.
+- Reihenfolge-Aufgaben ohne Zahlen in den Teilen.
 - Eigene Komponenten speichern nichts und fragen nie nach Namen (Nachtrag 6).
