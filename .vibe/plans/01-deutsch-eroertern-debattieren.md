@@ -137,9 +137,9 @@ Ungeprüft: `.vibe/research-deutsch.md` aus lernapps/apps (kein Zugriff), KMK-Bi
 - [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
@@ -160,6 +160,23 @@ Ungeprüft: `.vibe/research-deutsch.md` aus lernapps/apps (kein Zugriff), KMK-Bi
 **Muster je Seite:** erst eine Aufgabe zum Ausprobieren, dann Prinzip, Beispiel, Gegenbeispiel, typischer Fehler; Übungen von
 erkennen über anwenden zu einer offenen Aufgabe (`open-task` mit Checkliste und Musterlösung) am Kapitelende.
 Pflichtübung je Seite: eine feste Frage zur Probe. Generiert wird beim Gewichten, Ordnen und Gliedern.
+
+**Je Seite (Einstieg · Wechsel · Ertrag):** Jede Seite hat ihre eigene Streitfrage oder ihren eigenen Text, keine durchgehende Geschichte.
+
+- gliederung: zwei Argumente nach Gewicht ordnen · Regel, Bild, gliedern · eine eigene Gliederung
+- einleitung-schluss: welche Einleitung führt hin? · vergleichen, ordnen · drei Bausteine eines Textes
+- lineare-schreiben: Schritte dem Fahrplan zuordnen · Muster lesen, schreiben · eigene Erörterung
+- muster: zwei Reihenfolgen vergleichen · Bild, ordnen, gliedern · beide Muster erkennen
+- abwaegen-schreiben: welcher Schluss wägt ab? · Überleitungen, Schluss, schreiben · eigene dialektische Erörterung
+- sichten: stützt das? · Material lesen, zustecken · Belege mit Quelle
+- aus-material-schreiben: zitiert oder wiedergegeben? · Beispiel, Material, schreiben · Text aus Material
+- zerlegen: These suchen · lesen, markieren, zerlegen · Bauplan des fremden Texts
+- absicht: informieren oder überzeugen? · Text, Art, Absicht, Mittel · Absicht belegt
+- analyse-schreiben: was fehlt in der Einleitung? · Teile ordnen, Text, schreiben · eigene Analyse
+- kommentar: Nachricht oder Meinung? · zerlegen, ordnen, schreiben · eigener Kommentar
+- rezension: begründet oder geschwärmt? · vergleichen, schreiben · eigene Rezension
+- diskussionsleitung: wo eingreifen? · Szenen, Impulse · eine Zusammenfassung und eine Eröffnung
+- debatte: welche Regel wird gebrochen? · Ablauf ordnen, Szenen, schreiben · eigene Eröffnungsrede
 
 **Komponenten:**
 
