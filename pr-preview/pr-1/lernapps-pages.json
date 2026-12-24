@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "subject": "deutsch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "gliedern/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/argumente-ordnen",
+        "deutsch/schreibplan"
+      ]
+    },
+    {
+      "path": "gliedern/gliederung/",
+      "title": "Eine Gliederung bauen",
+      "competencies": [
+        "gliederung-erstellen"
+      ]
+    }
+  ]
+}
