@@ -109,8 +109,8 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                - from: 13
-                  to: 19
+                - from: 8
+                  to: 14
           rejected:
             - seed: 1
               answer:

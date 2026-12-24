@@ -120,8 +120,8 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                - from: 52
-                  to: 61
+                - from: 47
+                  to: 56
           rejected:
             - seed: 1
               answer:
