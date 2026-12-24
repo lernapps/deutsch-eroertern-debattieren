@@ -53,6 +53,6 @@ Wie schwer ein Argument wiegt:
 - Ist es belegt? | eine Zählung, Befragung oder Fachperson es stützt
 
 Kurztest: In welcher Reihenfolge stehen drei Argumente in einem steigenden Text?
-- Von schwer nach leicht: Dann wäre der Schluss am schwächsten.
 - Von leicht nach schwer ✓: Das stärkste Argument bleibt am längsten im Kopf.
+- Von schwer nach leicht: Dann wäre der Schluss am schwächsten.
 - In der Reihenfolge, in der sie dir einfallen: Dann steht das stärkste Argument irgendwo. Ein Plan ordnet vorher von leicht nach schwer.
