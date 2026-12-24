@@ -30,6 +30,7 @@ Sachtexte, schreiben Kommentar und Rezension und leiten Diskussion und Debatte.
 - Branch `work`; Vorschau-PR ja, Merge und Katalogeintrag machen Mensch und Orchestrator.
 - K-10 Kopie aus deutsch-argumentieren-und-diskutieren; `information` nur in `zerlegen`; Reißverschluss beginnt mit der Gegenseite; Argumentarten nur als Daten und feste Fragen (Orchestrator).
 - K-09 kommt nicht vor; Baukasten und Gliederung sind eigene Blöcke unter dem Schreibfahrplan (Orchestrator).
+- Die Argumentbaukasten-Kopie braucht die Musterseite nicht; sie kommt mit Kapitel dialektisch.
 - `scope` ja: Die App hat offene Aufgaben (open-task).
 - Sachtexte in Kapitel 4 mit `AnnotatedText` und Markierübung aus app-templates (Orchestrator).
 
@@ -215,10 +216,10 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Gliederung (neue Komponente) mit Test und Daten, Argumentbaukasten-Kopie, Seite gliedern/gliederung: Kind gliedert generierte Streitfragen
+- [x] Gliederung (neue Komponente) mit Test und Daten, Argumentbaukasten-Kopie, Seite gliedern/gliederung: Kind gliedert generierte Streitfragen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Kapitel gliedern: Wiederholung, einleitung-schluss, lineare-schreiben (Schreibfahrplan, offene Aufgabe)
