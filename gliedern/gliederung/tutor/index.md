@@ -57,9 +57,11 @@ Argumente ordnen kannst du. Erklärst du aber der Schulleitung in einem langen T
 
 ### Der Plan mit Nummern
 
+- **Gliederung**: Der Plan eines Textes. Jeder Teil bekommt eine Nummer und ein Stichwort.
+
 - **Erörterung**: Ein Text, der eine Frage mit Argumenten klärt, oft eine Streitfrage.
 
-Plan A wirkt, weil er steigt. Deshalb schreibst du eine **numerische Gliederung**: Jeder Teil bekommt eine Nummer, dahinter stehen nur Stichworte.
+Plan A wirkt, weil er steigt. Deshalb schreibst du eine **numerische Gliederung**, nur in Stichworten.
 
 Vorn steht **1**, die Einleitung mit dem Anlass (warum die Frage gerade aufkommt) und der Frage. **2** ist der Hauptteil. Seine Argumente sind Unterpunkte, 2.1, 2.2, 2.3, ohne Lücke, und das schwerste steht zuletzt. **3** ist der Schluss: deine Antwort und ein Ausblick, also was nun geschehen soll. Zwei Gedanken zu einem Argument werden 2.3.1 und 2.3.2, ein einzelner Unterpunkt steht nie.
 
@@ -105,11 +107,11 @@ Jetzt drei Argumente. Frag bei jedem: Wie ernst ist die Folge? Wie viele betriff
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Welche Folgen hat es, wenn Kinder lange am Bildschirm sitzen? – Gefragt sind Folgen, also Antworten in eine Richtung.
-  - ✗ Sollen Kinder unter zwölf Jahren ein eigenes Handy haben? – Das ist eine Entscheidungsfrage. Du wägst Ja und Nein ab, also dialektisch.
+  - ✗ Was ist besser für den Schulweg: das Fahrrad oder der Bus? – Die Frage beginnt mit „Was“, verlangt aber eine Entscheidung zwischen zwei Seiten.
   - ✓ Warum lesen manche Jugendliche immer weniger Bücher? – Die Frage sucht Gründe. Du zählst sie nach Gewicht auf, ohne Gegenseite.
-  - ✗ Soll der Schulhof am Wochenende für alle offen sein? – Hier musst du dich entscheiden und beide Seiten prüfen.
-- Lösung: Welche Folgen hat es, wenn Kinder lange am Bildschirm sitzen?; Warum lesen manche Jugendliche immer weniger Bücher?
-- Erklärung: W-Fragen und Sachfragen fragen nach Gründen oder Folgen in eine Richtung. Sollen-Fragen verlangen eine Entscheidung.
+  - ✓ Wodurch wird eine Pause für viele richtig erholsam? – Gefragt ist, was hilft. Alle Antworten zeigen in eine Richtung.
+- Lösung: Welche Folgen hat es, wenn Kinder lange am Bildschirm sitzen?; Warum lesen manche Jugendliche immer weniger Bücher?; Wodurch wird eine Pause für viele richtig erholsam?
+- Erklärung: Entscheidend ist nicht das erste Wort, sondern ob die Antworten in eine Richtung zeigen oder zwischen Seiten wählen.
 - Link: [../?via=tutor#gl-form](../?via=tutor#gl-form)
 
 ### Aufgabe gl-regel

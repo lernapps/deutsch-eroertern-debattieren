@@ -53,6 +53,8 @@ Zwei Leute empfehlen dir denselben Film. Nach welcher Empfehlung weißt du, was 
 
 ### Kriterium, Begründung, Beispiel
 
+- **Rezension**: Die Besprechung eines Werks, etwa eines Buchs oder Films, mit begründetem Urteil.
+
 Bei B weißt du, worauf geachtet wurde (ob der Film komisch ist), warum (sein Tempo) und wo man es sieht (die Tür). Genau das macht ein Urteil aus: ein **Kriterium** (worauf du schaust), eine **Begründung** (warum so) und ein **Beispiel** (wo man es merkt). Zum Beispiel: Die Sprache ist stark, weil die Sätze kurz sind, etwa beim ersten Brief. „Spannend“ allein ist noch kein Urteil.
 
 Kriterien für ein Buch sind **Figuren**, **Spannung**, **Sprache** und **Gestaltung** (Bild, Karte, Schrift). Beim Film zählen auch Komik, Kamera und Ton.
@@ -91,7 +93,7 @@ Interaktiv: Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeite
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ B nennt ein Kriterium, einen Grund und eine Szene. – So kann man das Urteil prüfen.
-  - ✗ B ist sachlicher, weil darin gar nicht gewertet wird. – B wertet durchaus: „Komisch“.
+  - ✗ B erzählt eine Szene, und eine Szene allein begründet schon jedes Urteil. – Die Szene zählt, weil B auch sagt, woran es liegt: am Tempo.
   - ✗ B verrät mehr vom Ende und hilft so beim Wählen. – Eine Szene ist nicht das Ende.
 - Lösung: B nennt ein Kriterium, einen Grund und eine Szene.
 - Erklärung: Ein Urteil überzeugt, wenn andere es prüfen können.
@@ -128,7 +130,7 @@ Interaktiv: Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeite
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Spannend, weil vorn im Buch eine sehr genaue Karte der ganzen kleinen Insel abgedruckt ist. – Die Karte gehört zur Gestaltung, sie macht nicht spannend.
-  - ✗ Ich habe es in zwei Tagen gelesen, mehr sage ich nicht. – Das Tempo begründet nichts.
+  - ✗ Spannend, weil ich beim Lesen an sehr vielen Stellen richtig mitgefiebert habe. – „Mitgefiebert“ sagt noch einmal „spannend“, nennt aber keinen Grund im Buch.
   - ✓ Spannend, weil man lange nicht weiß, wer die Briefe schreibt, etwa beim dritten Brief. – Kriterium, Grund und Stelle.
 - Lösung: Spannend, weil man lange nicht weiß, wer die Briefe schreibt, etwa beim dritten Brief.
 - Erklärung: Ohne „weil“ und Beispiel bleibt es Schwärmen.

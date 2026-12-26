@@ -82,9 +82,9 @@ Damit das fair bleibt, reden beide Seiten gleich lang, eine Glocke zeigt das End
 - Aufgabe: Über den Antrag wird debattiert. Welcher Antrag taugt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Wie findet ihr unsere jetzige Mittagspause?“ – Darauf gibt es keine zwei Seiten.
+  - ✗ „Was sollte sich an der Mittagspause ändern?“ – Darauf gibt es viele Antworten, aber keine zwei festen Seiten.
   - ✓ „Soll die Mittagspause länger werden?“ – Beide Antworten sind möglich.
-  - ✗ „Die Mittagspause hat 45 Minuten.“ – Das ist eine Tatsache.
+  - ✗ „Soll in der Schule niemand beleidigt werden?“ – Das ist zwar eine Ja-Nein-Frage, aber kaum jemand würde Nein vertreten.
 - Lösung: „Soll die Mittagspause länger werden?“
 - Erklärung: Der Antrag ist eine Ja-Nein-Frage über etwas, das man ändern kann.
 - Link: [../?via=tutor#de-start](../?via=tutor#de-start)
@@ -122,8 +122,8 @@ Damit das fair bleibt, reden beide Seiten gleich lang, eine Glocke zeigt das End
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ich sammle Gründe für Nein und überlege Antworten auf die stärksten Gründe für Ja. – So kann man auf die andere Seite eingehen.
-  - ✗ Ich sammle Gründe für Ja, weil ich die in der Debatte am besten vertreten kann. – Die zugeloste Seite zählt, nicht die eigene Meinung.
-  - ✗ Ich lerne für Nein eine lange Rede auswendig und lese sie in jeder Runde wieder vor. – Dann kann man an nichts anknüpfen.
+  - ✗ Ich sammle Gründe für Nein und sage in der Aussprache offen, dass ich Ja richtig finde. – Dann verlässt du die zugeloste Seite.
+  - ✗ Ich sammle Gründe für Nein und lerne sie so, dass ich in jeder Runde dasselbe sage. – Dann kannst du an nichts anknüpfen, was die andere Seite sagt.
 - Lösung: Ich sammle Gründe für Nein und überlege Antworten auf die stärksten Gründe für Ja.
 - Erklärung: Wer die stärksten Einwände kennt, kann antworten.
 - Link: [../?via=tutor#de-vorbereiten](../?via=tutor#de-vorbereiten)

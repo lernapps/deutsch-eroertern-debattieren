@@ -53,13 +53,15 @@ Zwei Zeitungen melden dasselbe: „Die Stadt hat vier neue Spielplätze gebaut.�
 
 ### Womit, wozu und wie
 
+- **Rhetorische Frage**: Eine Frage, auf die keine Antwort erwartet wird, weil sie schon mitgemeint ist.
+
 „Immerhin“ fügt keine Tatsache hinzu, sagt aber, was du davon halten sollst: Es **wertet**, ebenso wie „nur“ oder „endlich“. Ein Text wirkt also auf drei Weisen, und für jede hast du eine Frage.
 
 **Worauf stützt sich ein Satz?** Auf eine Zahl oder Tatsache, die man prüfen kann („30 von 200 stehen draußen“): das **Faktenargument**. Auf eine Person mit Fachwissen („Die Ärztin rät dazu“): das **Autoritätsargument**. Auf einen Wert, der vielen wichtig ist („Gerecht ist, wenn alle sitzen können“): das **normative Argument**. Steht nichts davon da, ist es kein Argument, sondern eine **bloße Behauptung**. Das passt zu den Teilen von vorhin: Eine Zählung als Beleg ergibt ein Faktenargument, eine Fachperson als Beleg ein Autoritätsargument.
 
 **Wozu schreibt die Person?** Sie will **informieren** (sachlich, ohne Wertung), **überzeugen** (These, Gründe, Antwort auf Einwände) oder **appellieren**, also dich zum Handeln bringen („Kommt!“). Ein Aufruf tut oft beides: Er nennt erst Gründe und fordert dann auf.
 
-**Wie spricht sie dich an?** Mit **sprachlichen Mitteln**. Eine **rhetorische Frage** erwartet keine Antwort, eine **Wiederholung** hämmert einen Gedanken ein, die **Wir-Form** macht dich zum Beteiligten, eine **Aufforderung** („Kommt!“) spricht dich direkt an, und ein **wertendes Wort** wie „immerhin“ schiebt dir ein Urteil unter. Nenne immer Mittel, Zitat und Wirkung: „Mit ‚nimmt uns Unterricht‘ (Z. 7) im Text ‚Hitzefrei ist keine Lösung‘ macht die Verfasserin die Leser zu Betroffenen.“ „Der Text benutzt tolle Mittel“ sagt nichts.
+**Wie spricht sie dich an?** Mit **sprachlichen Mitteln**. Eine **rhetorische Frage** lässt dich im Stillen antworten, eine **Wiederholung** hämmert einen Gedanken ein, die **Wir-Form** macht dich zum Beteiligten, eine **Aufforderung** („Kommt!“) spricht dich direkt an, und ein **wertendes Wort** wie „immerhin“ schiebt dir ein Urteil unter. Nenne immer Mittel, Zitat und Wirkung: „Mit ‚nimmt uns Unterricht‘ (Z. 7) im Text ‚Hitzefrei ist keine Lösung‘ macht die Verfasserin die Leser zu Betroffenen.“ „Der Text benutzt tolle Mittel“ sagt nichts.
 
 ### Lesen und bestimmen
 
@@ -128,7 +130,7 @@ Interaktiv: Habt ihr auch genug von harten Bänken? Wir alle verbringen hier jed
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Er will, dass die Leser zur Sitzung kommen und für das Sofa stimmen. – „Kommt“ und „stimmt“ sind Aufforderungen.
   - ✗ Er will nur darüber berichten, dass es in der Halle harte Bänke gibt. – Er fordert deutlich etwas.
-  - ✗ Er will prüfen, ob Sofas für die Halle überhaupt taugen. – Ein Einwand wird nicht geprüft.
+  - ✗ Er will erklären, dass gebrauchte Sofas viele Jahre halten. – Das ist nur einer der Gründe, mit denen er zum Abstimmen bewegen will.
 - Lösung: Er will, dass die Leser zur Sitzung kommen und für das Sofa stimmen.
 - Erklärung: Die Aufforderungen am Ende verraten den Appell. Die Gründe davor bereiten ihn vor.
 - Link: [../?via=tutor#abs-absicht](../?via=tutor#abs-absicht)

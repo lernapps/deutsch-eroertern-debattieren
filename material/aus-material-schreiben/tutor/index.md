@@ -109,10 +109,10 @@ Neues Materialpaket: Soll die Schule einen Wasserspender aufstellen? (alles erfu
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ein Vater schreibt, das Training falle „für viele“ weg (M3). – Zitat in Anführungszeichen mit Quelle.
-  - ✓ Laut M4 fährt der letzte Bus um 15.45 Uhr. – Wiedergabe mit Quelle.
+  - ✗ Laut M4 fährt der letzte Schulbus um 15.55 Uhr. – Die Quelle steht da, aber die Zahl ist falsch: 15.55 Uhr wäre das Unterrichtsende.
   - ✗ Das Training im Verein fällt dann für viele Kinder weg. – Aus M3 übernommen, aber keine Quelle.
   - ✗ Laut M2 „kann sich jeder danach besser konzentrieren“. – So steht es nicht in M2: Ein Zitat muss wörtlich sein.
-- Lösung: Ein Vater schreibt, das Training falle „für viele“ weg (M3).; Laut M4 fährt der letzte Bus um 15.45 Uhr.
+- Lösung: Ein Vater schreibt, das Training falle „für viele“ weg (M3).
 - Erklärung: Wörtliches braucht Anführungszeichen und Quelle, Wiedergabe braucht die Quelle.
 - Link: [../?via=tutor#am-zeichen](../?via=tutor#am-zeichen)
 

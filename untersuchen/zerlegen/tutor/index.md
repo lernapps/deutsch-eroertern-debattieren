@@ -55,7 +55,11 @@ Interaktiv: Unser Schulhof ist im Sommer eine graue Fläche. Die Stadt sollte do
 
 ### Was tut der Satz für die These?
 
-R. Demir will, dass die Stadt Bäume pflanzt. Dieser Satz ist die **These**: Darüber streitet man, oft erkennst du sie an „sollte“ oder „muss“. Jeden anderen Satz fragst du, was er **für diese These tut**.
+- **Entkräftung**: Die Antwort auf ein Gegenargument. Sie zeigt, warum es nicht trägt oder weniger wiegt.
+
+- **These**: Die Behauptung oder Forderung, über die man streitet und die begründet werden muss.
+
+R. Demir will, dass die Stadt Bäume pflanzt. Dieser Satz ist die **These**, oft erkennst du sie an „sollte“ oder „muss“. Jeden anderen Satz fragst du, was er **für diese These tut**.
 
 Er kann sie stützen. Eine **Begründung** sagt, warum (Signal: „denn“, „weil“). Ein **Beispiel** erzählt einen einzelnen Fall („Gestern …“). Ein **Beleg** nennt, woher man etwas weiß, eine Zählung, Befragung oder Fachperson („laut …“). Er kann ihr auch widersprechen: Das **Gegenargument** nennt, was dagegen spricht („Manche sagen …“, „zwar“), und die **Entkräftung** antwortet darauf und zeigt, warum es nicht trägt („doch“, „aber“).
 

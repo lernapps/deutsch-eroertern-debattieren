@@ -55,6 +55,8 @@ Interaktiv: Habt ihr auch genug von harten Bänken? Wir alle verbringen hier jed
 
 ### Der Bauplan der Analyse
 
+- **Sachtextanalyse**: Ein Text, der untersucht, was ein Sachtext sagt, wie er aufgebaut ist und wie er wirken will.
+
 M. Haas fordert etwas, und wer den Text nicht kennt, braucht zuerst den Steckbrief. Deshalb nennt die **Einleitung** Autorin oder Autor, Titel, Textsorte, Quelle und Thema. Der **Hauptteil** führt dann durch den Text: zuerst knapp den Inhalt, ohne Wertung, danach den Aufbau und die Argumentation (These, Argumente, ihre Art, Einwände), dann die Sprache, jedes Mittel mit Zitat, Zeile und Wirkung. Der **Schluss** zieht ein Fazit, was der Text will und ob er es erreicht.
 
 Du schreibst im **Präsens**, weil der Text ja jetzt vor dir liegt. Deine Meinung zur Sache bleibt draußen: Du untersuchst, wie der Text überzeugt, nicht, ob du für Sofas bist. So kann ein Absatz zur Sprache klingen: „Der Text beginnt mit der rhetorischen Frage ‚Habt ihr auch genug von harten Bänken?‘ (Z. 1). Sie holt die Leser dort ab, wo sie selbst stehen, und macht sie für die Forderung bereit.“
@@ -85,8 +87,8 @@ Interaktiv: Im Juni stand in Raum 14 ein Thermometer auf 31 Grad. Wir saßen sti
   - ✓ Wer den Text geschrieben hat und wo er steht. – Autorin oder Autor und Quelle gehören hinein.
   - ✓ Die Textsorte, also dass es ein Aufruf ist. – Die Textsorte sagt, was man erwarten darf.
   - ✗ Eine eigene Meinung dazu, ob ein Sofa gut ist. – Die Analyse untersucht, sie streitet nicht mit.
-  - ✗ Ein wörtliches Zitat aller Argumente. – Die kommen knapp in den Hauptteil.
-- Lösung: Wer den Text geschrieben hat und wo er steht.; Die Textsorte, also dass es ein Aufruf ist.
+  - ✓ Der Titel, unter dem der Aufruf erschienen ist. – Mit dem Titel findet man den Text wieder.
+- Lösung: Wer den Text geschrieben hat und wo er steht.; Die Textsorte, also dass es ein Aufruf ist.; Der Titel, unter dem der Aufruf erschienen ist.
 - Erklärung: Die Einleitung stellt den Text vor, bevor die Untersuchung beginnt.
 - Link: [../?via=tutor#an-start](../?via=tutor#an-start)
 

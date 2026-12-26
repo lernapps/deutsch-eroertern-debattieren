@@ -53,11 +53,13 @@ Lies diese Zeilen an die Schulleitung (ausgedacht).
 
 ### Vom Plan zum Absatz
 
+- **Adressat**: Die Person oder Gruppe, die deinen Text lesen soll.
+
 „Ein Garten ist gut. Außerdem ist er schön. Vor allem ist er toll.“ Die Überleitungen stimmen, und trotzdem erfährst du nicht, **warum**. Ein Argument braucht eine **Begründung** (weil …) und ein **Beispiel** oder einen **Beleg**, an dem man es sieht. So wird aus „ist gut“ ein Absatz:
 
 „Vor allem aber hätten viele einen ruhigen Ort. Denn wer Stress hat, erholt sich im Grünen leichter. Eine Befragung an unserer Schule zeigt, dass jede zweite Person sich so einen Platz wünscht.“
 
-Damit das bei jedem Argument gelingt, arbeitest du in vier Stationen: Du klärst, für wen du schreibst und wozu (dein **Adressat** ist, wer den Text liest), du planst mit der Gliederung, du schreibst und du überarbeitest. Alle Argumente antworten in dieselbe Richtung, weil die Frage nach Gründen fragt.
+Damit das bei jedem Argument gelingt, arbeitest du in vier Stationen: Du klärst, für wen du schreibst und wozu (deinen Adressaten), du planst mit der Gliederung, du schreibst und du überarbeitest. Alle Argumente antworten in dieselbe Richtung, weil die Frage nach Gründen fragt.
 
 Interaktiv: Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schreiben, 4 Überarbeiten mit fünf Fragen: Führt die Einleitung zur Frage hin? Hat jedes Argument Begründung und Beispiel oder Beleg? Steigt das Gewicht? Verbinden passende Überleitungen die Argumente miteinander? Beantwortet der Schluss die Frage?
 
@@ -92,9 +94,9 @@ Interaktiv: Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schr
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Frage lesen und klären, wen ich überzeugen will. – Das ist Station 1.
   - ✓ Argumente sammeln, gewichten und gliedern. – Das ist Station 2.
-  - ✗ Die Rechtschreibung des ganzen Textes prüfen. – Geprüft wird, was schon dasteht.
+  - ✓ Überlegen, ob die Frage nach einer Seite oder nach beiden verlangt. – Davon hängt ab, welche Argumente du überhaupt sammelst.
   - ✗ Den ersten Absatz schreiben und die Ordnung dabei finden. – Ohne Plan steigt das Gewicht selten.
-- Lösung: Die Frage lesen und klären, wen ich überzeugen will.; Argumente sammeln, gewichten und gliedern.
+- Lösung: Die Frage lesen und klären, wen ich überzeugen will.; Argumente sammeln, gewichten und gliedern.; Überlegen, ob die Frage nach einer Seite oder nach beiden verlangt.
 - Erklärung: Ziel und Plan kommen vor dem Schreiben. Überarbeiten kommt danach.
 - Link: [../?via=tutor#ls-vorher](../?via=tutor#ls-vorher)
 
@@ -171,9 +173,9 @@ Interaktiv: Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schr
 - Aufgabe: „Ein Garten sieht schön aus. Vor allem aber macht er Arbeit.“ Die Frage ist: Warum ist ein Garten sinnvoll? Was ist falsch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Vor allem aber“ darf in einer Erörterung nie vor einem Argument stehen. – Vor dem stärksten Argument ist es richtig.
+  - ✗ „Vor allem aber“ darf nur vor dem ersten Argument stehen. – Vor dem stärksten, also meist dem letzten, ist es richtig.
   - ✓ Das zweite Argument spricht dagegen und gehört nicht hinein. – Gefragt sind Gründe dafür, dass der Garten sinnvoll ist.
-  - ✗ Die Überleitung gehört erst in den Schluss. – Überleitungen verbinden die Argumente im Hauptteil.
+  - ✗ Dem zweiten Satz fehlt nur ein Beispiel, dann passt er. – Auch mit Beispiel bliebe die Arbeit ein Grund dagegen.
 - Lösung: Das zweite Argument spricht dagegen und gehört nicht hinein.
 - Erklärung: In der linearen Erörterung antworten alle Argumente in dieselbe Richtung.
 - Link: [../?via=tutor#ls-check2](../?via=tutor#ls-check2)

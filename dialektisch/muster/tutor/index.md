@@ -57,7 +57,9 @@ Eine lineare Erörterung läuft in eine Richtung. Fragt aber jemand „Sollen Hu
 
 ### Sanduhr und Reißverschluss
 
-Eine Entscheidungsfrage („Sollen …?“) verlangt Rede und Gegenrede. So eine Erörterung heißt **dialektisch**. Entwurf 2 macht zwei Dinge richtig: Er lässt die Gegenseite zu Wort kommen, und er endet mit deinem stärksten Argument. Dafür gibt es zwei Muster.
+- **Dialektische Erörterung**: Eine Erörterung, die Argumente beider Seiten prüft, Rede und Gegenrede, und dann entscheidet.
+
+Eine Entscheidungsfrage („Sollen …?“) verlangt Rede und Gegenrede. Das leistet die dialektische Erörterung. Entwurf 2 macht zwei Dinge richtig: Er lässt die Gegenseite zu Wort kommen, und er endet mit deinem stärksten Argument. Dafür gibt es zwei Muster.
 
 Bei der **Sanduhr** stehen erst alle Argumente der Gegenseite, vom stärksten zum schwächsten. Danach kommen deine, vom schwächsten zum stärksten. In der Mitte, an der engsten Stelle, liegen die leichten.
 
@@ -133,8 +135,7 @@ Jetzt mit Nummern: Gliedere eine ganze Erörterung. Das Gewicht schätzt du selb
   - Nr. 13: Frage: Soll es an unserer Schule einheitliche Kleidung geben? Du bist dafür. Ordne die Argumente nach dem Muster Sanduhr. - „Niemand würde mehr wegen seiner Kleidung ausgeschlossen.“ - „Laut Umfrage gefällt 90 von 100 die Farbe nicht.“ - „Laut Umfrage würde Markenkleidung kaum noch eine Rolle spielen.“ - „Mit Kleidung zeigt man, wer man ist.“ → Lösung: - „Mit Kleidung zeigt man, wer man ist.“ - „Laut Umfrage gefällt 90 von 100 die Farbe nicht.“ - „Laut Umfrage würde Markenkleidung kaum noch eine Rolle spielen.“ - „Niemand würde mehr wegen seiner Kleidung ausgeschlossen.“
   - Nr. 14: Frage: Soll es an unserer Schule einheitliche Kleidung geben? Du bist dagegen. Ordne die Argumente nach dem Muster Sanduhr. - „Niemand würde mehr wegen seiner Kleidung ausgeschlossen.“ - „Laut Umfrage gefällt 90 von 100 die Farbe nicht.“ - „Mit Kleidung zeigt man, wer man ist.“ - „Morgens würde man etwas schneller fertig.“ → Lösung: - „Niemand würde mehr wegen seiner Kleidung ausgeschlossen.“ - „Morgens würde man etwas schneller fertig.“ - „Laut Umfrage gefällt 90 von 100 die Farbe nicht.“ - „Mit Kleidung zeigt man, wer man ist.“
   - Nr. 15: Frage: Soll die Schule später beginnen? Du bist dafür. Ordne die Argumente nach dem Muster Sanduhr. - „Ausgeschlafen lernt man besser, und das zählt in jeder Stunde.“ - „Man könnte gemütlicher frühstücken.“ - „Laut Umfrage stehen viele gern früh auf.“ - „Kleine Geschwister wären morgens allein zu Hause.“ → Lösung: - „Kleine Geschwister wären morgens allein zu Hause.“ - „Laut Umfrage stehen viele gern früh auf.“ - „Man könnte gemütlicher frühstücken.“ - „Ausgeschlafen lernt man besser, und das zählt in jeder Stunde.“
-  - Nr. 16: Frage: Soll es in der Mensa einen Tag ohne Fleisch geben? Du bist dagegen. Ordne die Argumente nach dem Muster Sanduhr. - „Man lernt Gerichte kennen, die man noch nie probiert hat.“ - „An diesem Tag ginge man lieber zum Bäcker.“ - „Laut Umfrage essen viele am liebsten Schnitzel.“ - „Wer zu Hause kein Gemüse bekommt, äße endlich welches.“ → Lösung: - „Wer zu Hause kein Gemüse bekommt, äße endlich welches.“ - „Man lernt Gerichte kennen, die man noch nie probiert hat.“ - „Laut Umfrage essen viele am liebsten Schnitzel.“ - „An diesem Tag ginge man lieber zum Bäcker.“
-- Hier stehen die Nummern 1 bis 16 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 15 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe mu-reiss
 

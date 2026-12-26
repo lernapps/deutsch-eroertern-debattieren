@@ -55,7 +55,9 @@ Interaktiv: Stadt will Hallenbad nur noch am Wochenende öffnen Am Dienstag hat 
 
 ### Melden und Stellung nehmen
 
-Der erste Text ist eine **Nachricht** (eine Meldung): Er sagt, was geschieht, ohne „leider“ und ohne „sollte“. Der zweite ist ein **Kommentar**: Er sagt, was davon zu halten ist, und begründet es.
+- **Kommentar**: Ein Text, der zu einem Ereignis Stellung nimmt und das Urteil begründet.
+
+Der erste Text ist eine **Nachricht** (eine Meldung): Er sagt, was geschieht, ohne „leider“ und ohne „sollte“. Der zweite ist ein **Kommentar**.
 
 Damit Leser folgen, nennt er zuerst in einem Satz den **Anlass** („Nun soll das Bad also an fünf Tagen dunkel bleiben.“) und dann seine **Position** („Wer das Bad unter der Woche schließt, spart an der falschen Stelle.“). Dann kommen die **Argumente**, steigernd, das stärkste zuletzt. Wer ein Gegenargument kennt, nennt es kurz und entkräftet es, denn die Leser denken es ohnehin: Ein Bad kostet Geld, aber Kinder, die nicht schwimmen können, kosten mehr. Am Ende steht ein **zugespitzter** Schluss, kurz, mit einem Bild oder Gegensatz („bevor das Wasser abgelassen ist“). Flach wäre „Deshalb bin ich dagegen“, und ein neues Argument gehört nicht mehr hinein.
 
@@ -133,7 +135,7 @@ Interaktiv: Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeite
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein neues Dach fürs Bad würde die Stadt noch viel mehr Geld kosten. – Das ist ein neues Argument.
   - ✓ Wer jetzt schließt, spart am Ende am Schwimmenlernen. – Er spitzt die Argumente zu.
-  - ✗ Man kann das so oder so sehen, beides hat etwas für sich. – Er bezieht keine Position.
+  - ✗ Darum sollte die Stadt auch prüfen, wann die Turnhallen offen sind. – Das eröffnet ein neues Thema.
 - Lösung: Wer jetzt schließt, spart am Ende am Schwimmenlernen.
 - Erklärung: Ein Schluss spitzt zu und bringt nichts Neues.
 - Link: [../?via=tutor#ko-schluss](../?via=tutor#ko-schluss)

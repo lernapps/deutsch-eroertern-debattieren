@@ -53,6 +53,8 @@ Drei Leute haben die Einleitung zur Frage „Warum ist ein Schulgarten sinnvoll?
 
 ### Hinführen, verbinden, abschließen
 
+- **Überleitung**: Wörter oder ein Satz, die zeigen, wie das Nächste zum Vorigen steht, etwa „Außerdem“ oder „Dagegen“.
+
 Die gute Einleitung beginnt mit etwas, das die Leser kennen, und endet mit der Frage. Sie sagt noch nicht, wie du antwortest, sonst braucht niemand mehr weiterzulesen. Hinführen kannst du auf drei Wegen: über einen **Anlass** („Unser Hof ist in der Pause überfüllt.“), ein **aktuelles Ereignis** („Letzte Woche beriet die Schulkonferenz über den Hof.“) oder einen **Begriff**, den du erklärst („Ein Schulgarten ist ein Beet, das Klassen selbst pflegen.“). Danach kommt die Frage: „Was spricht für einen Garten?“
 
 Im Hauptteil darf der Leser nicht raten, wie ein Argument zum vorigen steht. Deshalb beginnt jedes mit einer **Überleitung**: das erste mit „Zunächst“ oder „Zum einen“, ein weiteres mit „Außerdem“ oder „Hinzu kommt“, das stärkste mit „Vor allem aber“. So hört man, dass es steigt. Dreimal „und dann“ verrät nur, dass noch etwas kommt.
@@ -82,7 +84,7 @@ Der Schluss beantwortet die Frage und blickt nach vorn: „Ein Garten ist also s
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein Schulgarten wäre für unsere ganze Schule ein großer Gewinn. Was spricht wohl dafür? – Die Frage ist da, aber davor steht schon das Urteil.
   - ✓ Hinter unserer Turnhalle liegt eine Fläche brach. Was spricht für einen Garten dort? – Sie beginnt mit einem Anlass und endet mit der Frage.
-  - ✗ Erstens lernt man dort draußen Biologie, zweitens ist es dort ruhig. – Das sind schon Argumente. Sie gehören in den Hauptteil.
+  - ✗ An vielen Schulen gibt es Gärten, und bei uns ist Platz. Was ist ein Schulgarten? – Der Anfang führt hin, aber die Frage am Ende ist nicht die gestellte.
 - Lösung: Hinter unserer Turnhalle liegt eine Fläche brach. Was spricht für einen Garten dort?
 - Erklärung: Die Einleitung nennt einen Anlass und endet mit der Frage. Das Urteil kommt erst am Schluss.
 - Link: [../?via=tutor#es-start](../?via=tutor#es-start)
