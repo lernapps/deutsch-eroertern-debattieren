@@ -9,7 +9,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Du kannst Argumente nach Gewicht ordnen. Bei drei Sätzen geht das im Kopf. Willst du aber der Schulleitung in einem längeren Text erklären, warum ein Schulgarten sinnvoll ist, verlierst du beim Schreiben schnell den Faden: Was kommt wann, und was gehört zusammen? Dafür machst du vorher einen Plan mit Nummern.
+      Du kannst Argumente nach Gewicht ordnen. Willst du aber der Schulleitung in einem längeren Text erklären, warum ein Schulgarten sinnvoll ist, verlierst du beim Schreiben schnell den Faden: Was kommt wann, und was gehört zusammen? Dafür machst du vorher einen Plan mit Nummern.
   - type: section
     id: einstieg
     title: Zweimal dieselben Gründe
@@ -24,7 +24,7 @@ blocks:
               **Plan B:** Acht Klassen würden dort jede Woche Biologie lernen. Viele fänden den Schulhof schöner. Einige hätten ein neues Hobby.
       - type: single-choice
         id: gl-start
-        text: Beide Pläne enthalten dasselbe. Warum hat die Schulleitung nach Plan A mehr Grund, zuzustimmen?
+        text: Warum hat die Schulleitung nach Plan A mehr Grund, zuzustimmen?
         options:
           - text: Plan A endet mit dem Grund, bei dem am meisten auf dem Spiel steht.
             correct: true
@@ -45,13 +45,13 @@ blocks:
         explanation: Ein Text, der eine Frage mit Argumenten klärt, oft eine Streitfrage.
       - type: text
         text: |-
-          Plan A wirkt, weil er steigt. Damit du das bei einem langen Text nicht verlierst, schreibst du eine **numerische Gliederung**: Jeder Teil bekommt eine Nummer, dahinter stehen nur Stichworte.
+          Plan A wirkt, weil er steigt. Dafür schreibst du eine **numerische Gliederung**: Jeder Teil bekommt eine Nummer, dahinter stehen nur Stichworte.
 
           Vorn steht **1**, die Einleitung mit dem Anlass (warum die Frage gerade aufkommt) und der Frage. **2** ist der Hauptteil. Seine Argumente sind Unterpunkte, 2.1, 2.2, 2.3, ohne Lücke, und das schwerste steht zuletzt. **3** ist der Schluss: deine Antwort und ein Ausblick, also was nun geschehen soll. Manchmal gehören zwei Gedanken zu einem Argument, dann teilst du es in 2.3.1 und 2.3.2. Einen einzelnen Unterpunkt gibt es nicht, denn wer teilt, braucht mindestens zwei Teile.
 
           Was wiegt schwer? Zuerst zählt, wie ernst die Folge ist, etwa für Gesundheit, Sicherheit oder gleiche Chancen. Viele Betroffene und ein Beleg (eine Zählung, Befragung oder Fachperson) machen ein Argument stärker, ersetzen aber keine ernste Folge.
 
-          Diese Richtung von leicht nach schwer passt zu einer **linearen** Erörterung. Ob sie passt, verrät die Frage: „Warum ist ein Schulgarten sinnvoll?“ fragt nach Gründen, alle Antworten zeigen in dieselbe Richtung. „Soll die Schule einen Garten anlegen?“ verlangt Ja oder Nein und deshalb beide Seiten. Das ist die dialektische Erörterung im nächsten Kapitel.
+          So geht die **lineare** Erörterung. Ob sie passt, verrät die Frage: „Warum ist ein Schulgarten sinnvoll?“ fragt nach Gründen, alle Antworten zeigen in dieselbe Richtung. „Soll die Schule einen Garten anlegen?“ verlangt Ja oder Nein und deshalb beide Seiten. Das ist die dialektische Erörterung.
 
           **Merke: Gliedern heißt nummerieren, und im Hauptteil steigt das Gewicht.**
       - type: figure

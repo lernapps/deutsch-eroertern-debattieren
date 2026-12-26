@@ -146,9 +146,9 @@ Checkliste (siehe „Notes“). Sie ersetzen Tabellen und Merke-Boxen, die dasse
 - [x] Material: sichten, aus-material-schreiben nach Nachtrag 7
 - [x] Untersuchen: zerlegen, absicht, analyse-schreiben nach Nachtrag 7, Klassenstufen aus Texten
 - [x] Urteilen: kommentar, rezension nach Nachtrag 7
-- [ ] Leiten: diskussionsleitung, debatte nach Nachtrag 7, Klassenstufe aus Szene; Startseite
+- [x] Leiten: diskussionsleitung, debatte nach Nachtrag 7, Klassenstufe aus Szene; Startseite
 <!-- tasks: slices (6 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
 - [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
