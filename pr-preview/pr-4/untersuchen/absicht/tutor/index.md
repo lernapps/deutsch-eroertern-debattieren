@@ -55,7 +55,7 @@ Zwei Zeitungen melden dasselbe: „Die Stadt hat vier neue Spielplätze gebaut.�
 
 „Immerhin“ fügt keine Tatsache hinzu, sagt aber, was du davon halten sollst: Es **wertet**, ebenso wie „nur“ oder „endlich“. Ein Text wirkt also auf drei Weisen, und für jede hast du eine Frage.
 
-**Worauf stützt sich ein Satz?** Auf eine Zahl oder Tatsache, die man prüfen kann („30 von 200 stehen draußen“): das **Faktenargument**. Auf eine Person mit Fachwissen („Die Ärztin rät dazu“): das **Autoritätsargument**. Auf einen Wert, der vielen wichtig ist („Gerecht ist, wenn alle sitzen können“): das **normative Argument**. Steht nichts davon da, ist es kein Argument, sondern eine **bloße Behauptung**.
+**Worauf stützt sich ein Satz?** Auf eine Zahl oder Tatsache, die man prüfen kann („30 von 200 stehen draußen“): das **Faktenargument**. Auf eine Person mit Fachwissen („Die Ärztin rät dazu“): das **Autoritätsargument**. Auf einen Wert, der vielen wichtig ist („Gerecht ist, wenn alle sitzen können“): das **normative Argument**. Steht nichts davon da, ist es kein Argument, sondern eine **bloße Behauptung**. Das passt zu den Teilen von vorhin: Eine Zählung als Beleg ergibt ein Faktenargument, eine Fachperson als Beleg ein Autoritätsargument.
 
 **Wozu schreibt die Person?** Sie will **informieren** (sachlich, ohne Wertung), **überzeugen** (These, Gründe, Antwort auf Einwände) oder **appellieren**, also dich zum Handeln bringen („Kommt!“). Ein Aufruf tut oft beides: Er nennt erst Gründe und fordert dann auf.
 
@@ -95,7 +95,7 @@ Interaktiv: Habt ihr auch genug von harten Bänken? Wir alle verbringen hier jed
 
 - Aufgabe: Worauf stützt sich der Satz?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Gestern saßen zur Pause 17 Leute auf dem Fußboden.“ – Faktenargument; „Frau Berger arbeitet als Ergotherapeutin und rät zu festen Sitzen.“ – Autoritätsargument; „Es ist nur gerecht, wenn alle einen Platz haben.“ – normatives Argument; „Ein Sofa ist für unsere Halle einfach genau richtig.“ – bloße Behauptung
+- Lösung: „Eine Zählung ergab: 17 Leute saßen in der Pause auf dem Boden.“ – Faktenargument; „Frau Berger arbeitet als Ergotherapeutin und rät, mittags entspannt zu sitzen.“ – Autoritätsargument; „Es ist nur gerecht, wenn alle einen Platz haben.“ – normatives Argument; „Ein Sofa ist für unsere Halle einfach genau richtig.“ – bloße Behauptung
 - Erklärung: Frag, was den Satz trägt. Eine Zahl, eine Fachperson, ein Wert oder gar nichts.
 - Link: [../?via=tutor#abs-arten](../?via=tutor#abs-arten)
 
@@ -147,11 +147,11 @@ Interaktiv: Habt ihr auch genug von harten Bänken? Wir alle verbringen hier jed
 
 ### Aufgabe abs-offen
 
-- Aufgabe: Am Schwarzen Brett hängt ein Aushang (ausgedacht). Dein Bruder sagt: „Das ist doch nur eine Info, oder?“ - Neue Öffnungszeit im Jugendhaus: Ab nächster Woche ist dienstags bis 20 Uhr offen. - Wollt ihr mitbestimmen, was dort passiert? - Wir brauchen euch, jede Stimme zählt! - Die Leiterin Frau Yilmaz sagt: „Nur wer kommt, kann mitreden.“ - Also kommt am Dienstag und macht mit! Erkläre ihm in fünf bis sechs Sätzen, was der Aushang will, womit er es stützt und mit welchem Mittel er euch anspricht.
+- Aufgabe: Am Schwarzen Brett hängt ein Aushang (ausgedacht). Dein Bruder sagt: „Das ist doch nur eine Info, oder?“ - Neue Öffnungszeit im Jugendhaus: Ab nächster Woche ist dienstags bis 20 Uhr offen. - Wollt ihr mitbestimmen, was dort passiert? - Wir brauchen euch, jede Stimme zählt! - Die Leiterin Frau Yilmaz, seit zehn Jahren in der Jugendarbeit, sagt: „Wo Jugendliche mitplanen, bleiben sie dabei.“ - Also kommt am Dienstag und macht mit! Erkläre ihm in fünf bis sechs Sätzen, was der Aushang will, womit er es stützt und mit welchem Mittel er euch anspricht.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ich habe gesagt, dass nur der erste Satz informiert und der Aushang euch vor allem zum Kommen bringen will, belegt mit „kommt am Dienstag“. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
-  - P2 (Inhalt) Ich habe Frau Yilmaz als Autoritätsargument bestimmt: Sie ist die Leiterin des Hauses. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
+  - P2 (Inhalt) Ich habe Frau Yilmaz als Autoritätsargument bestimmt: Sie leitet das Haus und kennt die Jugendarbeit seit Jahren. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
   - P3 (Inhalt) Ich habe ein Mittel (rhetorische Frage, Wir-Form oder Aufforderung) wörtlich zitiert. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
   - P4 (Inhalt) Ich habe gesagt, was das Mittel mit euch macht. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
 - Musterantwort: „Nur der erste Satz ist eine Info. Danach will der Aushang, dass wir am Dienstag kommen: ‚Kommt am Dienstag und macht mit!‘ Er stützt sich auf die Leiterin Frau Yilmaz, also auf ein Autoritätsargument. Mit der Frage ‚Wollt ihr mitbestimmen, was dort passiert?‘ spricht er uns direkt an. Man sagt innerlich Ja, bevor man überlegt hat, ob man wirklich hingehen will.“

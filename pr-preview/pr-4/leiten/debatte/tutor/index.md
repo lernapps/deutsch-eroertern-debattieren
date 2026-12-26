@@ -53,11 +53,11 @@ Die Schülervertretung will debattieren. Drei Leute schlagen ein Thema vor.
 
 ### Regeln und Runden
 
-- **Antrag**: Die Ja-Nein-Frage, über die debattiert und am Ende abgestimmt wird.
+- **Antrag**: Der Vorschlag, über den debattiert und abgestimmt wird, gestellt als Ja-Nein-Frage: „Soll …?“
 
 Ein Antrag braucht zwei mögliche Antworten, sonst gibt es keine Seiten. Die Seiten werden **zugelost**, und du bleibst bei deiner, auch wenn du privat anders denkst. So hörst du, wie gut die andere Seite ist.
 
-Die Debatte hat drei Runden. In der **Eröffnung** hat jede Person zwei Minuten und stellt ihre Seite mit einem Argument vor, etwa: „Unser Antrag: Die Pause soll länger werden. Wir sagen Ja, weil man dann in Ruhe essen kann. Wer in der Schlange steht, hat heute oft nur fünf Minuten am Tisch. Darum bitten wir um eure Stimme.“ In der **freien Aussprache** von zusammen acht Minuten knüpfen kurze Beiträge an das Gesagte an: erst wiedergeben, dann antworten. In der **Schlussrunde** hat jede Person eine Minute und zieht Bilanz, ohne Neues, denn darauf könnte niemand mehr antworten.
+Die Debatte hat drei Runden. In der **Eröffnung** hat jede Person zwei Minuten und stellt ihre Seite mit einem Argument vor, etwa: „Unser Antrag: Soll die Pause länger werden? Wir sagen Ja, weil man dann in Ruhe essen kann. Wer in der Schlange steht, hat heute oft nur fünf Minuten am Tisch. Darum bitten wir um eure Stimme.“ In der **freien Aussprache** von zusammen acht Minuten knüpfen kurze Beiträge an das Gesagte an: erst wiedergeben, dann antworten. In der **Schlussrunde** hat jede Person eine Minute und zieht Bilanz, ohne Neues, denn darauf könnte niemand mehr antworten.
 
 Damit das fair bleibt, reden beide Seiten gleich lang, eine Glocke zeigt das Ende, du sprichst nur, wenn du das Wort hast, und du greifst **Argumente** an, nicht Menschen. **Merke: Feste Seite, gleiche Zeit, Angriff nur auf Argumente.**
 
@@ -118,7 +118,7 @@ Damit das fair bleibt, reden beide Seiten gleich lang, eine Glocke zeigt das End
 
 ### Aufgabe de-vorbereiten
 
-- Aufgabe: Dir wird die Nein-Seite zum Antrag „Handys sollen in der Pause verboten werden“ zugelost, obwohl du dafür bist. Wie bereitest du dich vor?
+- Aufgabe: Dir wird die Nein-Seite zum Antrag „Sollen Handys in der Pause verboten werden?“ zugelost, obwohl du dafür bist. Wie bereitest du dich vor?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ich sammle Gründe für Nein und überlege Antworten auf die stärksten Gründe für Ja. – So kann man auf die andere Seite eingehen.
@@ -154,13 +154,13 @@ Damit das fair bleibt, reden beide Seiten gleich lang, eine Glocke zeigt das End
 
 ### Aufgabe de-offen
 
-- Aufgabe: Antrag: „Soll es freitags keine Hausaufgaben geben?“ Du hast die Ja-Seite. Die Gegenseite hat eröffnet: „Wir sagen Nein. Wer freitags nichts übt, hat am Montag alles vergessen. Und viele machen ihre Aufgaben gern am Freitag, damit das Wochenende frei bleibt.“ Schreib deine Antwort auf **beide** Punkte und deine Schlussrede.
+- Aufgabe: Antrag: „Soll es freitags keine Hausaufgaben geben?“ Du hast die Ja-Seite und hast eröffnet: „Wir sagen Ja, weil man sich am Wochenende erholen muss.“ Dann die Gegenseite: „Wir sagen Nein. Wer freitags nichts übt, hat am Montag alles vergessen. Und viele machen ihre Aufgaben gern am Freitag, damit das Wochenende frei bleibt.“ Schreib deine Antwort auf **beide** Punkte und deine Schlussrede.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ich habe beide Punkte der Gegenseite richtig wiedergegeben: Vergessen bis Montag und das freie Wochenende. Quelle: [/leiten/debatte/#prinzip](../../../leiten/debatte/#prinzip)
   - P2 (Inhalt) Auf das Vergessen antworte ich mit einem Grund, etwa: Geübt werden kann am Freitag im Unterricht. Quelle: [/leiten/debatte/#prinzip](../../../leiten/debatte/#prinzip)
-  - P3 (Inhalt) Auf das freie Wochenende antworte ich, dass ohne Hausaufgaben ohnehin das ganze Wochenende frei ist. Quelle: [/leiten/debatte/#prinzip](../../../leiten/debatte/#prinzip)
+  - P3 (Inhalt) Auf das freie Wochenende antworte ich mit einem Grund, etwa dass es ohne Hausaufgaben ohnehin frei ist. Quelle: [/leiten/debatte/#prinzip](../../../leiten/debatte/#prinzip)
   - P4 (Inhalt) Meine Schlussrede sagt, welches Argument stehen geblieben ist, und bringt nichts Neues. Quelle: [/leiten/debatte/#prinzip](../../../leiten/debatte/#prinzip)
-- Musterantwort: Antwort: „Ihr sagt, man vergesse bis Montag alles. Geübt werden kann aber am Freitag im Unterricht, wo jemand helfen kann. Und ihr sagt, viele erledigten die Aufgaben freitags, um das Wochenende frei zu haben. Ohne Hausaufgaben ist es schon am Freitagmittag frei, ohne dass jemand erst noch arbeiten muss.“ Schluss: „Ihr hattet zwei Punkte, das Vergessen und das freie Wochenende. Für das erste haben wir den Unterricht genannt, das zweite spricht sogar für uns. Stehen bleibt unser Ziel: ein Wochenende zum Erholen. Darum sagen wir Ja.“
+- Musterantwort: Antwort: „Ihr sagt, man vergesse bis Montag alles. Geübt werden kann aber am Freitag im Unterricht, wo jemand helfen kann. Und ihr sagt, viele erledigten die Aufgaben freitags, um das Wochenende frei zu haben. Ohne Hausaufgaben ist es schon am Freitagmittag frei, ohne dass jemand erst noch arbeiten muss.“ Schluss: „Ihr hattet zwei Punkte, das Vergessen und das freie Wochenende. Für das erste haben wir den Unterricht genannt, das zweite spricht sogar für uns. Stehen bleibt unser Argument: Am Wochenende muss man sich erholen. Darum sagen wir Ja.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#de-offen](../?via=tutor#de-offen)

@@ -59,11 +59,11 @@ Du kannst Argumente nach Gewicht ordnen. Willst du aber der Schulleitung in eine
 
 - **Erörterung**: Ein Text, der eine Frage mit Argumenten klärt, oft eine Streitfrage.
 
-Plan A wirkt, weil er steigt. Dafür schreibst du eine **numerische Gliederung**: Jeder Teil bekommt eine Nummer, dahinter stehen nur Stichworte.
+Plan A wirkt, weil er steigt. Deshalb schreibst du eine **numerische Gliederung**: Jeder Teil bekommt eine Nummer, dahinter stehen nur Stichworte.
 
-Vorn steht **1**, die Einleitung mit dem Anlass (warum die Frage gerade aufkommt) und der Frage. **2** ist der Hauptteil. Seine Argumente sind Unterpunkte, 2.1, 2.2, 2.3, ohne Lücke, und das schwerste steht zuletzt. **3** ist der Schluss: deine Antwort und ein Ausblick, also was nun geschehen soll. Manchmal gehören zwei Gedanken zu einem Argument, dann teilst du es in 2.3.1 und 2.3.2. Einen einzelnen Unterpunkt gibt es nicht, denn wer teilt, braucht mindestens zwei Teile.
+Vorn steht **1**, die Einleitung mit dem Anlass (warum die Frage gerade aufkommt) und der Frage. **2** ist der Hauptteil. Seine Argumente sind Unterpunkte, 2.1, 2.2, 2.3, ohne Lücke, und das schwerste steht zuletzt. **3** ist der Schluss: deine Antwort und ein Ausblick, also was nun geschehen soll. Zwei Gedanken zu einem Argument werden 2.3.1 und 2.3.2, ein einzelner Unterpunkt steht nie.
 
-Was wiegt schwer? Zuerst zählt, wie ernst die Folge ist, etwa für Gesundheit, Sicherheit oder gleiche Chancen. Viele Betroffene und ein Beleg (eine Zählung, Befragung oder Fachperson) machen ein Argument stärker, ersetzen aber keine ernste Folge.
+Was wiegt schwer? Zuerst zählt, wie ernst die Folge ist, etwa für Gesundheit, Sicherheit, gleiche Chancen oder das Lernen: Das ist schwer. Mittel ist, was den Alltag spürbar ändert, ohne ernsten Schaden. Leicht ist, was nur Geschmack oder Bequemlichkeit betrifft. Viele Betroffene und ein Beleg (eine Zählung, Befragung oder Fachperson) machen ein Argument stärker, ersetzen aber keine ernste Folge.
 
 So geht die **lineare** Erörterung. Ob sie passt, verrät die Frage: „Warum ist ein Schulgarten sinnvoll?“ fragt nach Gründen, alle Antworten zeigen in dieselbe Richtung. „Soll die Schule einen Garten anlegen?“ verlangt Ja oder Nein und deshalb beide Seiten. Das ist die dialektische Erörterung.
 
@@ -96,7 +96,7 @@ Jetzt drei Argumente. Frag bei jedem: Wie ernst ist die Folge? Wie viele betriff
   - ✗ Plan A beginnt mit dem Grund, dem die meisten Leute zustimmen. – Wie viele zustimmen, sagt wenig darüber, wie ernst die Folge ist.
   - ✗ Plan A nennt seine Gründe genauer und mit mehr Zahlen als B. – Die drei Sätze sind in beiden Plänen Wort für Wort gleich.
 - Lösung: Plan A endet mit dem Grund, bei dem am meisten auf dem Spiel steht.
-- Erklärung: Nur die Reihenfolge ist verschieden. Der schwerste Grund gehört ans Ende.
+- Erklärung: Der schwerste Grund gehört ans Ende.
 - Link: [../?via=tutor#gl-start](../?via=tutor#gl-start)
 
 ### Aufgabe gl-form

@@ -75,7 +75,7 @@ Interaktiv: Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schr
 
 ### Aufgabe ls-check1
 
-- Aufgabe: „Ein Garten ist gut. Außerdem ist er schön. Vor allem ist er toll.“ Welche Frage der Checkliste verneint dieser Text am deutlichsten?
+- Aufgabe: „Ein Garten ist gut. Außerdem ist er schön. Vor allem ist er toll.“ Welche Frage sollte sich die Person beim Überarbeiten vor allem stellen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Hat jedes Argument Begründung und Beispiel oder Beleg? – Keiner der drei Sätze sagt, warum, oder zeigt es.
