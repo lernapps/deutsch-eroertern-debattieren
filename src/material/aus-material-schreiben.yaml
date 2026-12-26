@@ -40,7 +40,7 @@ blocks:
             info: Eigene Worte, gleicher Inhalt, Quelle genannt.
           - text: Wer sich mittags bewegt, kann sich danach besser konzentrieren.
             correct: false
-            info: Das ist wörtlich übernommen, ohne Zeichen und Quelle.
+            info: Das ist fast wörtlich übernommen, ohne Zeichen und Quelle.
           - text: Laut M2 konzentriert sich jeder besser, der eine längere Pause hat.
             correct: false
             info: Die Bedingung „rausgeht und sich bewegt“ fehlt.
@@ -187,19 +187,6 @@ blocks:
             - „Wer zu wenig trinkt, bekommt leichter Kopfschmerzen und passt schlechter auf.“
           - - N5 Aushang des Kiosks
             - Eine Flasche Wasser kostet 80 Cent.
-      - type: table
-        caption: "N1 als Zahlen: Was haben 120 Kinder in der Pause zu trinken? (erfunden)"
-        header:
-          - Getränk
-          - Kinder
-        rowHeaders: true
-        rows:
-          - - nichts
-            - "45"
-          - - Süßgetränk
-            - "30"
-          - - Wasser oder Tee
-            - "45"
       - type: open-task
         id: am-offen
         task: |-
@@ -214,7 +201,7 @@ blocks:
           - text: Bei jedem Beleg steht N1 bis N5, und man sieht, welcher Satz mein Urteil ist.
             source: /material/aus-material-schreiben/#prinzip
         solution: |-
-          Sie schreiben, wer Durst habe, gehe zum Kiosk. Dort kostet eine Flasche Wasser aber 80 Cent (N5). In der Zählung hatten 45 von 120 Kindern nichts dabei und 30 ein Süßgetränk (N1), das sind zusammen mehr als die Hälfte. Die Schulärztin erklärt, wer zu wenig trinke, bekomme leichter Kopfschmerzen und passe schlechter auf (N4).
+          Sie schreiben, wer Durst habe, gehe zum Kiosk. Dort kostet eine Flasche Wasser aber 80 Cent (N5), und das kann nicht jeder jeden Tag bezahlen. In der Zählung hatten 45 von 120 Kindern nichts dabei und 30 ein Süßgetränk (N1), das sind zusammen mehr als die Hälfte. Die Schulärztin erklärt, wer zu wenig trinke, bekomme leichter Kopfschmerzen und passe schlechter auf (N4).
 
           Es stimmt, dass der Spender 40 Euro im Monat kostet (N3) und jede Woche gereinigt werden muss (N2). Schwerer wiegt für mich trotzdem die Gesundheit, weil sie das Lernen jeden Tag betrifft, während sich die Reinigung einteilen lässt.
 

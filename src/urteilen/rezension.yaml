@@ -36,11 +36,13 @@ blocks:
     blocks:
       - type: text
         text: |-
-          Bei B weißt du, worauf geachtet wurde (das Tempo), warum der Film komisch ist und wo man es sieht. Genau das macht ein Urteil aus: ein **Kriterium** (worauf du schaust), eine **Begründung** (warum so) und ein **Beispiel** (wo man es merkt). Zum Beispiel: Die Sprache ist stark, weil die Sätze kurz sind, etwa beim ersten Brief. „Spannend“ allein ist noch kein Urteil.
+          Bei B weißt du, worauf geachtet wurde (ob der Film komisch ist), warum (sein Tempo) und wo man es sieht (die Tür). Genau das macht ein Urteil aus: ein **Kriterium** (worauf du schaust), eine **Begründung** (warum so) und ein **Beispiel** (wo man es merkt). Zum Beispiel: Die Sprache ist stark, weil die Sätze kurz sind, etwa beim ersten Brief. „Spannend“ allein ist noch kein Urteil.
 
-          Kriterien für ein Buch sind **Figuren**, **Spannung**, **Sprache** und **Gestaltung** (Bild, Karte, Schrift). Beim Film zählen auch Kamera und Ton.
+          Kriterien für ein Buch sind **Figuren**, **Spannung**, **Sprache** und **Gestaltung** (Bild, Karte, Schrift). Beim Film zählen auch Komik, Kamera und Ton.
 
-          Eine **Rezension** führt die Leser der Reihe nach: erst die **Angaben** (Titel, wer das Werk gemacht hat, Gattung), dann knapp der **Inhalt**, dann das **Urteil** nach Kriterien und am Schluss die **Empfehlung**, für wen oder warum nicht. Inhalt und Urteil trennst du, damit man sieht, was passiert und was du davon hältst. **Merke: Verrate das Ende nicht**, sonst nimmst du anderen die Spannung.
+          Eine **Rezension** führt die Leser der Reihe nach: erst die **Angaben** (Titel, wer das Werk gemacht hat, Gattung), dann knapp der **Inhalt**, dann das **Urteil** nach Kriterien und am Schluss die **Empfehlung**, für wen oder warum nicht. Inhalt und Urteil trennst du, damit man sieht, was passiert und was du davon hältst. Das Ende verrätst du nicht, sonst nimmst du anderen die Spannung.
+
+          **Merke: Ein Urteil braucht Kriterium, Grund und Beispiel.**
   - type: section
     id: ueben
     title: Üben
@@ -224,11 +226,11 @@ blocks:
           - Die Kapitel sind kurz und enden oft mitten in einer Frage.
           - Die Gespräche klingen echt, etwa wenn Jo und Ella im Dunkeln streiten.
           - Drei Kapitel lang erzählt nur der Hausmeister von früher, die Geschichte steht.
-          - Am Ende stellt sich heraus, dass Nuri den Fahrstuhl selbst angehalten hat.
+          - Am Ende stellt sich heraus, dass Jo den Fahrstuhl heimlich angehalten hat.
 
           Schreib die Rezension. Nicht jede Notiz darf so hinein.
         points:
-          - text: Ich habe verschwiegen, dass Nuri den Fahrstuhl angehalten hat.
+          - text: Ich habe verschwiegen, dass Jo den Fahrstuhl angehalten hat.
             source: /urteilen/rezension/#prinzip
           - text: Aus „Mega spannend“ ist ein Urteil mit Grund geworden, etwa die kurzen Kapitel, die mit einer Frage enden.
             source: /urteilen/rezension/#prinzip

@@ -110,7 +110,7 @@ blocks:
         props:
           auftrag:
             anlass: In der Schülerzeitung steht der Kommentar „Hitzefrei ist keine Lösung“.
-            adressat: deine Lehrkraft und die Klasse
+            adressat: jemand aus eurer Klasse, der den Text nicht kennt
             schreibform: Sachtextanalyse
           texte:
             anlass: Anlass
@@ -151,7 +151,7 @@ blocks:
         component: TextReader
         props:
           id: hitze
-          name: Hitzefrei ist keine Lösung, Kommentar von Jana Wolff
+          name: Hitzefrei ist keine Lösung, Kommentar von Jana Wolff aus der Schülerzeitung
           categories:
             - id: mittel
               name: Sprachliches Mittel
@@ -195,7 +195,7 @@ blocks:
           - text: "Mein Schluss sagt, was der Text erreichen will: überzeugen und die Stadt noch vor dem nächsten Sommer zum Handeln bringen."
             source: /untersuchen/absicht/#prinzip
         solution: |-
-          Der Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff (erfunden) aus der Schülerzeitung behandelt heiße Klassenräume.
+          Der Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff aus der Schülerzeitung behandelt heiße Klassenräume.
 
           Die Verfasserin schildert zuerst einen Tag mit 31 Grad, lehnt Hitzefrei ab und fordert kühle Räume. Danach begründet sie dies, antwortet auf den Einwand der Kosten und ruft die Stadt zum Handeln auf.
 

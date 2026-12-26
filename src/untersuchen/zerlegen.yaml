@@ -154,11 +154,11 @@ blocks:
       - type: open-task
         id: ze-offen
         task: |-
-          Deine Freundin Mia schickt dir einen Text (ausgedacht) und schreibt: „Die Sache mit der Nachbarin beweist es doch! Da kann man nicht widersprechen.“
+          Deine Freundin Mia schickt dir einen Text (ausgedacht) und schreibt: „Die Sache mit dem Pedal beweist es doch! Da kann man nicht widersprechen.“
 
           - (1) Der Fahrradkeller braucht neue Lampen.
           - (2) Denn dort ist es so dunkel, dass man sein Schloss kaum findet.
-          - (3) Gestern ist meine Nachbarin dort über ein Pedal gestolpert.
+          - (3) Gestern ist dort jemand aus der Parallelklasse über ein Pedal gestolpert.
           - (4) Wer dagegen ist, dem sind die Kinder egal.
           - (5) Zwar kosten Lampen Geld.
           - (6) Aber sparsame Lampen verbrauchen weniger Strom als die alten.
@@ -174,4 +174,4 @@ blocks:
           - text: Ich habe gesagt, dass ein Beleg fehlt, etwa eine Zählung oder Befragung dazu, wie oft man dort stolpert oder suchen muss.
             source: /untersuchen/zerlegen/#prinzip
         solution: |-
-          „Nein, bewiesen ist das nicht. Satz 1 ist die These, 2 begründet sie. 3 erzählt nur, was einer Nachbarin passiert ist, das ist ein Beispiel, kein Beleg. Satz 4 macht Druck, ohne etwas zu begründen. 5 ist ein Gegenargument und 6 die Antwort darauf. Stark würde der Text erst mit einem Beleg, etwa wenn die Rad-AG zählt, wie viele im Keller schon gestolpert sind oder ihr Schloss nicht fanden.“
+          „Nein, bewiesen ist das nicht. Satz 1 ist die These, 2 begründet sie. 3 erzählt nur, was einer Person passiert ist, das ist ein Beispiel, kein Beleg. Satz 4 macht Druck, ohne etwas zu begründen. 5 ist ein Gegenargument und 6 die Antwort darauf. Stark würde der Text erst mit einem Beleg, etwa wenn die Rad-AG zählt, wie viele im Keller schon gestolpert sind oder ihr Schloss nicht fanden.“

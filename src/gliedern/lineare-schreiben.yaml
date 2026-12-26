@@ -10,10 +10,10 @@ blocks:
       Einleitung, Überleitungen und Schluss kannst du. Nun sollst du alles am Stück schreiben, zum Beispiel an den Förderverein, der Geld für eine neue Idee an eurer Schule vergibt. Wer dann nur Behauptungen aneinanderreiht, überzeugt niemanden.
   - type: section
     id: einstieg
-    title: Drei Sätze, die nichts beweisen
+    title: Drei Sätze an die Schulleitung
     blocks:
       - type: text
-        text: "Lies diese Zeilen an die Schulleitung (ausgedacht). Sie haben Überleitungen und klingen wie ein Argument."
+        text: "Lies diese Zeilen an die Schulleitung (ausgedacht)."
       - type: single-choice
         id: ls-check1
         text: „Ein Garten ist gut. Außerdem ist er schön. Vor allem ist er toll.“ Welche Frage sollte sich die Person
@@ -173,7 +173,7 @@ blocks:
           Der Förderverein vergibt 200 Euro für eine Idee an eurer Schule. Du willst eine Bücherecke in der Pausenhalle. Auf deinem Zettel stehen Notizen (ausgedacht):
 
           - „Die Ecke sieht jetzt kahl aus, dort stehen nur zwei Mülleimer.“
-          - „An Regentagen ist es in der Halle laut und voll.“
+          - „An Regentagen wissen viele in der Pause nicht, wohin: In der Halle gibt es nichts zu tun.“
           - „In unserer Befragung hatten 6 von 28 zu Hause fast keine Bücher.“
           - „Regale müsste jemand aufbauen.“
 
@@ -181,7 +181,7 @@ blocks:
         points:
           - text: Die Notiz über die Regale habe ich weggelassen, weil sie nicht sagt, warum sich die Ecke lohnt.
             source: /gliedern/lineare-schreiben/#prinzip
-          - text: "Aus jeder der anderen drei Notizen ist ein Absatz mit Begründung geworden, die sagt, was die Ecke ändert (gemütlicher, ruhiger, Bücher für alle)."
+          - text: "Aus jeder der anderen drei Notizen ist ein Absatz mit Begründung geworden, die sagt, was die Ecke ändert (gemütlicher, etwas zu tun an Regentagen, Bücher für alle)."
             source: /gliedern/lineare-schreiben/#prinzip
           - text: Die Zahl 6 von 28 steht ganz zuletzt und zeigt, dass es um gleiche Chancen geht.
             source: /gliedern/gliederung/#prinzip
@@ -192,7 +192,7 @@ blocks:
 
           [2.1] Zunächst sähe die Halle gemütlicher aus, weil Regale und Sitzkissen die kahle Ecke füllen. Heute stehen dort nur zwei Mülleimer.
 
-          [2.2] Außerdem gäbe es einen ruhigen Platz, weil man beim Lesen leise ist. An Regentagen, wenn die Halle laut und voll ist, könnte man sich dorthin zurückziehen.
+          [2.2] Außerdem hätten viele an Regentagen etwas zu tun, weil sie sich dort ein Buch nehmen könnten, statt ziellos in der Halle zu stehen.
 
           [2.3] Vor allem aber kämen alle an Bücher, und das gibt gleiche Chancen. In unserer Befragung hatten 6 von 28 zu Hause fast keine.
 

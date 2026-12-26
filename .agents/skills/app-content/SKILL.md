@@ -64,7 +64,8 @@ Debatte: Rollen und Redezeiten im Text beschrieben, keine Namen geschützter For
   ihr Name die Lösung nicht verrät.
 - Schreibwege: Karten-Sortieren mit `Schreibfahrplan` nur in Kapitel 1 und 2 (`schreibformen-{linear,dialektisch}.yaml`).
   Ab Kapitel 3 zeigt `SchreibfahrplanAnzeige` die Station, dazu eine Aufgabe zum Überarbeiten eines Entwurfs.
-- Gewicht: Zuerst zählt die Schwere der Folge, dann wie viele, dann der Beleg. Beleg-Wörter und Mengenwörter stehen
+- Gewicht: Zuerst zählt die Schwere der Folge (schwer: Gesundheit, Sicherheit, gleiche Chancen, Lernen; mittel: Alltag spürbar
+  geändert; leicht: Geschmack, Bequemlichkeit), dann wie viele, dann der Beleg. Beleg-Wörter und Mengenwörter stehen
   bei allen Gewichten, damit man das Gewicht nicht am Satzanfang abliest.
 - Lesen und Markieren: `TextReader` und `MarkingExercise` (dünne Hüllen) mit Texten in `src/texts/*.md`; jeder Text
   braucht `source` und `licence`.
@@ -104,3 +105,7 @@ und Zahlen sind erfunden und auf der Seite als erfunden gekennzeichnet. Echte Ta
 - Musterlösungen erfüllen jeden Punkt ihrer Checkliste und antworten genau auf die gestellte Frage.
 - Wer eine Lösung oder Frage ändert, prüft, ob die Aufgaben darüber noch zum selben Text passen.
 - Karten im Schreibfahrplan sind als Frage oder Moment formuliert, damit nicht das erste Wort die Station verrät.
+- Merksatz und Erklärung sagen das, was der Fund gezeigt hat; das Beispiel in `prinzip` ist nie die richtige Option
+  einer Übung darunter.
+- Herkunftsmarkierte Figurennamen bekommen nicht die Rolle, die etwas falsch macht.
+- Zitate aus einem abgedruckten Text stehen in der Erklärung wörtlich.

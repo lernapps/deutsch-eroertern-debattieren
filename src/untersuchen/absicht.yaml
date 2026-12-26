@@ -23,7 +23,7 @@ blocks:
           - text: Es macht die Zahl genauer, sodass man sie prüfen kann.
             correct: false
             info: Die Zahl bleibt gleich.
-          - text: Es lobt die Zahl und macht aus der Meldung eine Wertung.
+          - text: Es bewertet die Zahl und macht aus der Meldung eine Meinung.
             correct: true
             info: Ohne das Wort bliebe nur die Tatsache.
           - text: Es fordert die Leser auf, die neuen Spielplätze zu nutzen.
@@ -41,7 +41,7 @@ blocks:
 
           **Wozu schreibt die Person?** Sie will **informieren** (sachlich, ohne Wertung), **überzeugen** (These, Gründe, Antwort auf Einwände) oder **appellieren**, also dich zum Handeln bringen („Kommt!“). Ein Aufruf tut oft beides: Er nennt erst Gründe und fordert dann auf.
 
-          **Wie spricht sie dich an?** Mit **sprachlichen Mitteln**. Eine **rhetorische Frage** erwartet keine Antwort, eine **Wiederholung** hämmert einen Gedanken ein, die **Wir-Form** macht dich zum Beteiligten. Nenne immer Mittel, Zitat und Wirkung: „‚Wir alle‘ (Z. 2) holt die Leser ins Boot.“ „Der Text benutzt tolle Mittel“ sagt nichts.
+          **Wie spricht sie dich an?** Mit **sprachlichen Mitteln**. Eine **rhetorische Frage** erwartet keine Antwort, eine **Wiederholung** hämmert einen Gedanken ein, die **Wir-Form** macht dich zum Beteiligten, eine **Aufforderung** („Kommt!“) spricht dich direkt an, und ein **wertendes Wort** wie „immerhin“ schiebt dir ein Urteil unter. Nenne immer Mittel, Zitat und Wirkung: „Mit ‚nimmt uns Unterricht‘ (Z. 7) im Text ‚Hitzefrei ist keine Lösung‘ macht die Verfasserin die Leser zu Betroffenen.“ „Der Text benutzt tolle Mittel“ sagt nichts.
   - type: section
     id: ueben
     title: Lesen und bestimmen
@@ -171,7 +171,7 @@ blocks:
             source: /untersuchen/absicht/#prinzip
           - text: "Ich habe Frau Yilmaz als Autoritätsargument bestimmt: Sie leitet das Haus und kennt die Jugendarbeit seit Jahren."
             source: /untersuchen/absicht/#prinzip
-          - text: Ich habe ein Mittel (rhetorische Frage, Wir-Form oder Aufforderung) wörtlich zitiert.
+          - text: Ich habe ein Mittel (rhetorische Frage, Wir-Form, Aufforderung oder wertendes Wort) wörtlich zitiert.
             source: /untersuchen/absicht/#prinzip
           - text: Ich habe gesagt, was das Mittel mit euch macht.
             source: /untersuchen/absicht/#prinzip

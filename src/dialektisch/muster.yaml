@@ -31,7 +31,7 @@ blocks:
             info: Was zuletzt kommt, bleibt im Kopf.
           - text: Er nennt die Gegenseite kürzer als Entwurf 1.
             correct: false
-            info: Die Gegensätze sind in beiden Entwürfen Wort für Wort gleich lang.
+            info: Die Sätze der Gegenseite sind in beiden Entwürfen Wort für Wort gleich lang.
           - text: Er beginnt gleich mit dem stärksten Argument dafür.
             correct: false
             info: Er beginnt mit den Haaren, also mit der Gegenseite.
@@ -47,7 +47,7 @@ blocks:
           Bei der **Sanduhr** stehen erst alle Argumente der Gegenseite, vom stärksten zum schwächsten. Danach kommen deine, vom schwächsten zum stärksten. In der Mitte, an der engsten Stelle, liegen die leichten.
       - type: figure
         image: images/sanduhr.svg
-        alt: "Sanduhr: drei breiter werdende Balken der Gegenseite oben, von stark nach leicht, darunter drei eigene
+        alt: "Sanduhr: drei schmaler werdende Balken der Gegenseite oben, von stark nach leicht, darunter drei eigene
           Balken von leicht nach stark."
         caption: Oben und unten sind die starken Argumente, in der Mitte die leichten.
         source: eigene Zeichnung
