@@ -5,34 +5,41 @@ competencies:
   - lineare-eroerterung
 scope: Eine lineare Erörterung in vier Stationen schreiben und mit einer Checkliste aus fünf Fragen überarbeiten.
 blocks:
+  - type: text
+    text: |
+      Einleitung, Überleitungen und Schluss kannst du. Nun sollst du alles am Stück schreiben, zum Beispiel an den Förderverein, der Geld für eine neue Idee an eurer Schule vergibt. Wer dann nur Behauptungen aneinanderreiht, überzeugt niemanden.
   - type: section
     id: einstieg
-    title: Probier zuerst
+    title: Drei Sätze, die nichts beweisen
     blocks:
       - type: text
-        text: Du hast Gliederung, Einleitung, Überleitungen und Schluss geübt. Jetzt schreibst du alles am Stück. Danach
-          weißt du, was du in welcher Reihenfolge tust. Dein **Adressat** ist, wer den Text liest.
-      - type: multiple-choice
-        id: ls-vorher
-        text: Was erledigst du, bevor du den ersten Satz der Erörterung schreibst?
-        explanation: Ziel und Plan kommen vor dem Schreiben. Überarbeiten kommt danach.
+        text: "Lies diese Zeilen an die Schulleitung (ausgedacht). Sie haben Überleitungen und klingen wie ein Argument."
+      - type: single-choice
+        id: ls-check1
+        text: „Ein Garten ist gut. Außerdem ist er schön. Vor allem ist er toll.“ Welche Frage der Checkliste verneint
+          dieser Text am deutlichsten?
+        explanation: Überleitungen allein genügen nicht. Ohne Begründung und Beispiel steht nur eine Behauptung da.
         options:
-          - text: Die Frage lesen und klären, wen ich überzeugen will.
+          - text: Hat jedes Argument Begründung und Beispiel oder Beleg?
             correct: true
-            info: Das ist Station 1.
-          - text: Argumente sammeln, gewichten und gliedern.
-            correct: true
-            info: Das ist Station 2.
-          - text: Die Rechtschreibung des ganzen Textes prüfen.
+            info: Keiner der drei Sätze sagt, warum, oder zeigt es.
+          - text: Verbinden Überleitungen die Argumente?
             correct: false
-            info: Geprüft wird, was schon dasteht.
-          - text: Den ersten Absatz schreiben und die Ordnung dabei finden.
+            info: „Außerdem“ und „Vor allem“ sind da.
+          - text: Führt die Einleitung zur Frage hin?
             correct: false
-            info: Ohne Plan steigt das Gewicht selten.
+            info: Eine Einleitung zeigt der Ausschnitt gar nicht.
   - type: section
     id: prinzip
-    title: Der Schreibfahrplan
+    title: Vom Plan zum Absatz
     blocks:
+      - type: text
+        text: |-
+          „Ein Garten ist gut. Außerdem ist er schön. Vor allem ist er toll.“ Die Überleitungen stimmen, und trotzdem erfährst du nicht, **warum**. Ein Argument braucht eine **Begründung** (weil …) und ein **Beispiel** oder einen **Beleg**, an dem man es sieht. So wird aus „ist gut“ ein Absatz:
+
+          „Vor allem aber hätten viele einen ruhigen Ort. Denn wer Stress hat, erholt sich im Grünen leichter. Eine Befragung an unserer Schule zeigt, dass jede zweite Person sich so einen Platz wünscht.“
+
+          Damit das bei jedem Argument gelingt, arbeitest du in vier Stationen: Du klärst, für wen du schreibst und wozu (dein **Adressat** ist, wer den Text liest), du planst mit der Gliederung, du schreibst und du überarbeitest. Alle Argumente antworten in dieselbe Richtung, weil die Frage nach Gründen fragt.
       - type: vue-component
         component: SchreibfahrplanAnzeige
         props:
@@ -70,18 +77,27 @@ blocks:
           "Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schreiben, 4 Überarbeiten mit fünf Fragen:
           Führt die Einleitung zur Frage hin? Hat jedes Argument Begründung und Beispiel oder Beleg? Steigt das Gewicht?
           Verbinden passende Überleitungen die Argumente miteinander? Beantwortet der Schluss die Frage?"
-      - type: example
-        title: So kann ein Absatz aussehen
-        blocks:
-          - type: text
-            text: |-
-              „Vor allem aber hätten viele einen ruhigen Ort. Denn wer Stress hat, erholt sich im Grünen leichter. Eine Befragung an unserer Schule zeigt, dass jede zweite Person sich so einen Platz wünscht.“
-
-              Überleitung, Begründung, Beleg: So bleibt kein Argument eine bloße Behauptung.
   - type: section
     id: ueben
     title: Fahrplan und Checkliste
     blocks:
+      - type: multiple-choice
+        id: ls-vorher
+        text: Was erledigst du, bevor du den ersten Satz der Erörterung schreibst?
+        explanation: Ziel und Plan kommen vor dem Schreiben. Überarbeiten kommt danach.
+        options:
+          - text: Die Frage lesen und klären, wen ich überzeugen will.
+            correct: true
+            info: Das ist Station 1.
+          - text: Argumente sammeln, gewichten und gliedern.
+            correct: true
+            info: Das ist Station 2.
+          - text: Die Rechtschreibung des ganzen Textes prüfen.
+            correct: false
+            info: Geprüft wird, was schon dasteht.
+          - text: Den ersten Absatz schreiben und die Ordnung dabei finden.
+            correct: false
+            info: Ohne Plan steigt das Gewicht selten.
       - type: vue-component
         id: ls-fahrplan
         component: Schreibfahrplan
@@ -132,21 +148,6 @@ blocks:
                 leser: 1
                 ausformen: 3
       - type: single-choice
-        id: ls-check1
-        text: „Ein Garten ist gut. Außerdem ist er schön. Vor allem ist er toll.“ Welche Frage der Checkliste verneint
-          dieser Text am deutlichsten?
-        explanation: Überleitungen allein genügen nicht. Ohne Begründung und Beispiel steht nur eine Behauptung da.
-        options:
-          - text: Hat jedes Argument Begründung und Beispiel oder Beleg?
-            correct: true
-            info: Keiner der drei Sätze sagt, warum, oder zeigt es.
-          - text: Verbinden Überleitungen die Argumente?
-            correct: false
-            info: „Außerdem“ und „Vor allem“ sind da.
-          - text: Führt die Einleitung zur Frage hin?
-            correct: false
-            info: Eine Einleitung zeigt der Ausschnitt gar nicht.
-      - type: single-choice
         id: ls-check2
         text:
           "„Ein Garten sieht schön aus. Vor allem aber macht er Arbeit.“ Die Frage ist: Warum ist ein Garten sinnvoll?
@@ -167,39 +168,32 @@ blocks:
     title: Deine Erörterung
     blocks:
       - type: open-task
-        id: ls-absatz
-        task: "Mach aus dem Gliederungspunkt „2.2 Lernen in der Pause“ (Frage: Warum sollte die Schulbibliothek mittags
-          öffnen?) einen Absatz mit drei bis vier Sätzen."
-        points:
-          - text: Der Absatz beginnt mit einer Überleitung.
-            source: /gliedern/einleitung-schluss/#prinzip
-          - text: Eine Begründung sagt, warum.
-            source: /gliedern/lineare-schreiben/#prinzip
-          - text: Ein Beispiel oder Beleg zeigt, dass es stimmt.
-            source: /gliedern/lineare-schreiben/#prinzip
-        solution: "[Überleitung] Außerdem [Argument] könnten viele die Pause zum Lernen nutzen, [Begründung] weil es
-          dort ruhig ist und Nachschlagewerke bereitstehen. [Beispiel] Wer nachmittags Training hat, erledigt so schon
-          mittags die Vokabeln. So wird die Pause auch zur Lernzeit."
-      - type: open-task
         id: ls-offen
-        task: Schreib eine lineare Erörterung zur Frage „Welche Vorteile hätte eine Bücherecke in der Pausenhalle?“
-          mit Einleitung, drei Argumenten und Schluss. Überarbeite sie beim Vergleichen mit den Prüfpunkten.
+        task: |-
+          Der Förderverein vergibt 200 Euro für eine Idee an eurer Schule. Du willst eine Bücherecke in der Pausenhalle. Auf deinem Zettel stehen Notizen (ausgedacht):
+
+          - „Die Ecke sieht jetzt kahl aus, dort stehen nur zwei Mülleimer.“
+          - „An Regentagen ist es in der Halle laut und voll.“
+          - „In unserer Befragung hatten 6 von 28 zu Hause fast keine Bücher.“
+          - „Regale müsste jemand aufbauen.“
+
+          Schreib dem Förderverein eine lineare Erörterung zur Frage „Warum lohnt sich eine Bücherecke in der Pausenhalle?“ mit Einleitung, drei Argumenten und Schluss. Eine Notiz gehört nicht hinein.
         points:
-          - text: Die Einleitung führt zur Frage hin, ohne sie zu beantworten.
-            source: /gliedern/einleitung-schluss/#prinzip
-          - text: Jedes Argument hat Begründung und Beispiel oder Beleg.
+          - text: Die Notiz über die Regale habe ich weggelassen, weil sie nicht sagt, warum sich die Ecke lohnt.
             source: /gliedern/lineare-schreiben/#prinzip
-          - text: Die Argumente steigen im Gewicht und sind durch Überleitungen verbunden.
+          - text: "Aus jeder der anderen drei Notizen ist ein Absatz mit Begründung geworden, die sagt, was die Ecke ändert (gemütlicher, ruhiger, Bücher für alle)."
+            source: /gliedern/lineare-schreiben/#prinzip
+          - text: Die Zahl 6 von 28 steht ganz zuletzt und zeigt, dass es um gleiche Chancen geht.
             source: /gliedern/gliederung/#prinzip
-          - text: Der Schluss beantwortet die Frage und gibt einen Ausblick.
+          - text: Der Schluss antwortet auf die Frage und sagt, was der Förderverein tun soll.
             source: /gliedern/einleitung-schluss/#prinzip
         solution: |-
-          [Einleitung] In unserer Pausenhalle steht eine Ecke leer. Welche Vorteile hätte dort eine Bücherecke?
+          [Einleitung] In unserer Pausenhalle steht eine Ecke leer. Warum lohnt sich dort eine Bücherecke?
 
-          [2.1] Zunächst sähe die Halle gemütlicher aus, weil Regale und Sitzkissen die kahle Ecke füllen. Heute stehen dort zum Beispiel nur zwei Mülleimer.
+          [2.1] Zunächst sähe die Halle gemütlicher aus, weil Regale und Sitzkissen die kahle Ecke füllen. Heute stehen dort nur zwei Mülleimer.
 
-          [2.2] Außerdem gäbe es einen ruhigen Platz für die Pause, weil wer liest, leise ist. An Regentagen könnten sich Kinder dorthin zurückziehen, statt im Gedränge zu stehen.
+          [2.2] Außerdem gäbe es einen ruhigen Platz, weil man beim Lesen leise ist. An Regentagen, wenn die Halle laut und voll ist, könnte man sich dorthin zurückziehen.
 
-          [2.3] Vor allem aber kämen auch Kinder an Bücher, die zu Hause kaum welche haben, und das gibt allen gleiche Chancen. In einer Befragung unserer Klasse gaben 6 von 28 an, zu Hause fast keine Bücher zu haben.
+          [2.3] Vor allem aber kämen alle an Bücher, und das gibt gleiche Chancen. In unserer Befragung hatten 6 von 28 zu Hause fast keine.
 
-          [Schluss] Eine Bücherecke brächte also Gemütlichkeit, Ruhe und vor allem gleiche Chancen. Die Schule könnte zunächst mit einem Regal beginnen.
+          [Schluss] Die Ecke lohnt sich also, weil sie vor allem gleiche Chancen schafft. Bitte bezahlen Sie von den 200 Euro ein erstes Regal.

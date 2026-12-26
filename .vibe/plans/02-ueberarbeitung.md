@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -35,6 +35,7 @@ Jede Inhaltsseite sagt, wozu sie da ist, erklärt einen Fund in einem Gedankenga
 - Keine neuen Bausteine, Komponenten oder Fakten; Übungen und geprüfte Texte bleiben, soweit sie Nachtrag 7 erfüllen.
 - Alle 14 Inhaltsseiten umbauen, die 5 Wiederholungsseiten lassen.
 - Keine Klassenstufe in Lerntexten: „9b“, „Klasse 9/10“ in Szenen, Texten und Lösungen ersetzen, Zeilenzählung bleibt.
+- `scope` bleibt wie in Version 1 (app.yaml und je Seite).
 
 ## Notes
 
@@ -85,8 +86,9 @@ muster und sichten haben keine offene Aufgabe (Kapitelende ist die Folgeseite).
 - [x] (skipped: keine neuen Inhalte oder Fakten, nur Umbau) Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja zu Recherche und Plan. Klassenstufen in Lerntexten alle raus, durch Namen oder „eure Klasse“ ersetzen. Weiter bis Fertig ohne Zwischenstopp.
 
 ### Answers
 
@@ -101,24 +103,23 @@ muster und sichten haben keine offene Aufgabe (Kapitelende ist die Folgeseite).
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] (skipped: keine neue Komponente oder Übungsart) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: Ja zu Recherche und Plan. Weiter bis Fertig ohne Zwischenstopp.
 
 ### Content method
 
-<!-- One line each: the guide's patterns, figures and components used, and where; anything new, what it does and
-cannot. Something new goes into the guide in the slice that adds it. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+Muster des Leitfadens bleiben (Komponenten, Daten, Fragen). Neu nur im Seitenaufbau: erster Absatz (Anschluss, Lage),
+Fund, eine Fließtext-Erklärung mit höchstens einem Merksatz, offene Aufgabe mit Lage, Material und inhaltlicher
+Checkliste (siehe „Notes“). Sie ersetzen Tabellen und Merke-Boxen, die dasselbe doppelt sagten.
 
 ## Code
 
@@ -131,15 +132,22 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] (skipped: Update macht der Updater-PR, bleibt liegen (Auftrag)) Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [x] Gliedern: gliederung, einleitung-schluss, lineare-schreiben nach Nachtrag 7
+- [ ] Dialektisch: muster, abwaegen-schreiben nach Nachtrag 7
+- [ ] Gliedern: gliederung, einleitung-schluss, lineare-schreiben nach Nachtrag 7 (oben versehentlich vor der Arbeit abgehakt)
+- [ ] Material: sichten, aus-material-schreiben nach Nachtrag 7
+- [ ] Untersuchen: zerlegen, absicht, analyse-schreiben nach Nachtrag 7, Klassenstufen aus Texten
+- [ ] Urteilen: kommentar, rezension nach Nachtrag 7
+- [ ] Leiten: diskussionsleitung, debatte nach Nachtrag 7, Klassenstufe aus Szene; Startseite
+<!-- tasks: slices (6 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
