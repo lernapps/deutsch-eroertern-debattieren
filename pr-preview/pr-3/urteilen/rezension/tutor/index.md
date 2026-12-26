@@ -43,36 +43,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Angaben, Inhalt ohne Ende, begründetes Urteil und Empfehlung.
 
-### Lies zuerst
+Im Kommentar hast du über ein Ereignis geurteilt. Fragt dich jemand, ob sich ein Film oder Buch lohnt, willst du auch urteilen. „Mega!“ hilft aber keinem, zu entscheiden. Eine Rezension sagt, was gelingt und was nicht, so dass andere es nachprüfen können.
 
-Eine Rezension hilft anderen zu entscheiden. Sie erzählt kurz den Inhalt und begründet dann das Urteil. Danach kannst du begründen statt nur zu schwärmen.
+### Zwei Meinungen zu einem Film
+
+Zwei Leute empfehlen dir denselben Film. Nach welcher Empfehlung weißt du, was dich erwartet?
+
+- Aufgabe `re-vergleich` (unten)
+
+### Kriterium, Begründung, Beispiel
+
+- **Rezension**: Die Besprechung eines Werks, etwa eines Buchs oder Films, mit begründetem Urteil.
+
+Bei B weißt du, worauf geachtet wurde (ob der Film komisch ist), warum (sein Tempo) und wo man es sieht (die Tür). Genau das macht ein Urteil aus: ein **Kriterium** (worauf du schaust), eine **Begründung** (warum so) und ein **Beispiel** (wo man es merkt). Zum Beispiel: Die Sprache ist stark, weil die Sätze kurz sind, etwa beim ersten Brief. „Spannend“ allein ist noch kein Urteil.
+
+Kriterien für ein Buch sind **Figuren**, **Spannung**, **Sprache** und **Gestaltung** (Bild, Karte, Schrift). Beim Film zählen auch Komik, Kamera und Ton.
+
+Eine **Rezension** führt die Leser der Reihe nach: erst die **Angaben** (Titel, wer das Werk gemacht hat, Gattung), dann knapp der **Inhalt**, dann das **Urteil** nach Kriterien und am Schluss die **Empfehlung**, für wen oder warum nicht. Inhalt und Urteil trennst du, damit man sieht, was passiert und was du davon hältst. Das Ende verrätst du nicht, sonst nimmst du anderen die Spannung.
+
+**Merke: Ein Urteil braucht Kriterium, Grund und Beispiel.**
+
+### Üben
 
 Interaktiv: Im Roman „Der Leuchtturm der leisen Wörter“ von N. Kaya zieht die Schülerin Mira auf eine kleine Insel. Im alten Leuchtturm findet sie Briefe ohne Absender. Stark ist die Sprache: Die Sätze sind kurz wie Wellenschläge, etwa wenn Mira den ersten Brief öffnet. Die Figuren überzeugen, weil Mira Fehler macht und aus ihnen lernt. Schwächer ist die Mitte: Drei Kapitel lang passiert fast nur Wetter, und die Spannung sinkt. Auch die Gestaltung hilft: Vorn zeigt eine Karte die Insel. Trotzdem lohnt sich das Buch für alle, die stille Geschichten mögen.
 
 - Aufgabe `re-start` (unten)
-
-### Kriterien, Begründung, Beispiel
-
-So ist eine Rezension aufgebaut:
-- Teil | Was drinsteht
-- Angaben | Titel, wer das Werk gemacht hat, Gattung
-- Inhalt | knapp, ohne das Ende
-- Urteil | nach Kriterien, mit Begründung und Beispiel
-- Empfehlung | für wen, oder warum nicht
-
-Kriterien sind Figuren, Spannung, Sprache und Gestaltung (Bild, Karte, Schrift). Bei einem Film zählen auch Kamera und Ton.
-
-Ein Urteil hat drei Teile:
-- Teil | Frage und Beispiel
-- Kriterium | Worauf schaust du? · Sprache
-- Begründung | Warum so? · kurze Sätze
-- Beispiel | Wo merkt man das? · beim ersten Brief
-
-**Merke: Merke**
-
-Verrate das Ende nicht. „Spannend“ allein ist kein Urteil: Sag, was spannend macht. Am Schluss empfiehlst du oder rätst ab, und für wen.
-
-### Üben
 
 - Aufgabe `re-mark` (unten)
 
@@ -84,8 +79,6 @@ Verrate das Ende nicht. „Spannend“ allein ist kein Urteil: Sag, was spannend
 
 - Aufgabe `re-aufbau` (unten)
 
-- Aufgabe `re-vergleich` (unten)
-
 Interaktiv: Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeiten. Prüffragen: Stehen Titel und Autorin oder Autor oder Werkangaben da? Ist der Inhalt ohne das Ende wiedergegeben? Ist jede Wertung nach einem Kriterium begründet? Gibt es ein Beispiel zu jeder Wertung? Steht am Schluss eine klare Empfehlung?
 
 - Aufgabe `re-revision` (unten)
@@ -93,6 +86,18 @@ Interaktiv: Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeite
 ### Deine Rezension
 
 - Aufgabe `re-offen` (unten)
+
+### Aufgabe re-vergleich
+
+- Aufgabe: Rezension A: „Mega Film, ich habe so gelacht, unbedingt ansehen!“ Rezension B: „Komisch ist der Film durch sein Tempo, etwa wenn alle dieselbe Tür nehmen.“ Was macht B besser?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ B nennt ein Kriterium, einen Grund und eine Szene. – So kann man das Urteil prüfen.
+  - ✗ B erzählt eine Szene, und eine Szene allein begründet schon jedes Urteil. – Die Szene zählt, weil B auch sagt, woran es liegt: am Tempo.
+  - ✗ B verrät mehr vom Ende und hilft so beim Wählen. – Eine Szene ist nicht das Ende.
+- Lösung: B nennt ein Kriterium, einen Grund und eine Szene.
+- Erklärung: Ein Urteil überzeugt, wenn andere es prüfen können.
+- Link: [../?via=tutor#re-vergleich](../?via=tutor#re-vergleich)
 
 ### Aufgabe re-start
 
@@ -125,7 +130,7 @@ Interaktiv: Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeite
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Spannend, weil vorn im Buch eine sehr genaue Karte der ganzen kleinen Insel abgedruckt ist. – Die Karte gehört zur Gestaltung, sie macht nicht spannend.
-  - ✗ Ich habe es in zwei Tagen gelesen, mehr sage ich nicht. – Das Tempo begründet nichts.
+  - ✗ Spannend, weil ich beim Lesen an sehr vielen Stellen richtig mitgefiebert habe. – „Mitgefiebert“ sagt noch einmal „spannend“, nennt aber keinen Grund im Buch.
   - ✓ Spannend, weil man lange nicht weiß, wer die Briefe schreibt, etwa beim dritten Brief. – Kriterium, Grund und Stelle.
 - Lösung: Spannend, weil man lange nicht weiß, wer die Briefe schreibt, etwa beim dritten Brief.
 - Erklärung: Ohne „weil“ und Beispiel bleibt es Schwärmen.
@@ -159,18 +164,6 @@ Interaktiv: Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeite
 - Erklärung: Angaben, Inhalt, Urteil, Empfehlung.
 - Link: [../?via=tutor#re-aufbau](../?via=tutor#re-aufbau)
 
-### Aufgabe re-vergleich
-
-- Aufgabe: Rezension A: „Mega Film, ich habe so gelacht, unbedingt ansehen!“ Rezension B: „Komisch ist der Film durch sein Tempo, etwa wenn alle dieselbe Tür nehmen.“ Was macht B besser?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ B nennt ein Kriterium, einen Grund und eine Szene. – So kann man das Urteil prüfen.
-  - ✗ B ist sachlicher, weil darin gar nicht gewertet wird. – B wertet durchaus: „Komisch“.
-  - ✗ B verrät mehr vom Ende und hilft so beim Wählen. – Eine Szene ist nicht das Ende.
-- Lösung: B nennt ein Kriterium, einen Grund und eine Szene.
-- Erklärung: Ein Urteil überzeugt, wenn andere es prüfen können.
-- Link: [../?via=tutor#re-vergleich](../?via=tutor#re-vergleich)
-
 ### Aufgabe re-revision
 
 - Aufgabe: Ein Entwurf: „Das Buch ist gut. Am Schluss rettet Mira den Wärter. Ich gebe fünf Sterne.“ Was fehlt, und was muss weg?
@@ -185,13 +178,13 @@ Interaktiv: Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeite
 
 ### Aufgabe re-offen
 
-- Aufgabe: Schreib eine Rezension zu einem Buch, Film oder Spiel, das du kennst oder dir ausdenkst. Trenne Inhalt und Urteil.
+- Aufgabe: Die Schülerzeitung braucht deine Rezension zum Jugendroman „Der Fahrstuhl zum Dach“ von T. Winter (ausgedacht). Auf deinem Zettel steht: - Drei Nachbarskinder, Nuri, Jo und Ella, stecken abends im Fahrstuhl eines Hochhauses fest. - „Mega spannend!!“ - Die Kapitel sind kurz und enden oft mitten in einer Frage. - Die Gespräche klingen echt, etwa wenn Jo und Ella im Dunkeln streiten. - Drei Kapitel lang erzählt nur der Hausmeister von früher, die Geschichte steht. - Am Ende stellt sich heraus, dass Jo den Fahrstuhl heimlich angehalten hat. Schreib die Rezension. Nicht jede Notiz darf so hinein.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Titel und wer das Werk gemacht hat stehen da. Quelle: [/urteilen/rezension/#prinzip](../../../urteilen/rezension/#prinzip)
-  - P2 (Inhalt) Der Inhalt ist kurz und verrät das Ende nicht. Quelle: [/urteilen/rezension/#prinzip](../../../urteilen/rezension/#prinzip)
-  - P3 (Inhalt) Zwei Kriterien haben je Begründung und Beispiel. Quelle: [/urteilen/rezension/#prinzip](../../../urteilen/rezension/#prinzip)
-  - P4 (Inhalt) Am Schluss steht eine klare Empfehlung. Quelle: [/urteilen/rezension/#prinzip](../../../urteilen/rezension/#prinzip)
-- Musterantwort: Der Film „Die letzte Straßenbahn“ (erfunden, Regie: M. Sommer) ist eine Komödie über eine Nachtfahrt. Der Fahrer Emil muss fünf sehr verschiedene Fahrgäste ans Ziel bringen, während die Strecke gesperrt wird. Die Figuren überzeugen, weil jede ein eigenes Ziel hat: Die Studentin etwa will nur schlafen und wird doch zur Vermittlerin. Die Kamera macht die Enge spürbar, weil sie fast nie den Wagen verlässt, zum Beispiel im langen Streit an der Haltestelle, den man nur durch die Scheibe sieht. Schwächer ist der Ton, denn die Musik erklärt jedes Gefühl, besonders beim Abschied des alten Ehepaars. Ich empfehle den Film allen, die leise Komik mögen und keine Verfolgungsjagd erwarten.
+  - P1 (Inhalt) Ich habe verschwiegen, dass Jo den Fahrstuhl angehalten hat. Quelle: [/urteilen/rezension/#prinzip](../../../urteilen/rezension/#prinzip)
+  - P2 (Inhalt) Aus „Mega spannend“ ist ein Urteil mit Grund geworden, etwa die kurzen Kapitel, die mit einer Frage enden. Quelle: [/urteilen/rezension/#prinzip](../../../urteilen/rezension/#prinzip)
+  - P3 (Inhalt) Ich habe die Gespräche mit dem Streit im Dunkeln als Beispiel gelobt und die Hausmeister-Kapitel als Schwäche benannt. Quelle: [/urteilen/rezension/#prinzip](../../../urteilen/rezension/#prinzip)
+  - P4 (Inhalt) Meine Empfehlung sagt, für wen sich das Buch lohnt. Quelle: [/urteilen/rezension/#prinzip](../../../urteilen/rezension/#prinzip)
+- Musterantwort: „Der Fahrstuhl zum Dach“ von T. Winter ist ein Jugendroman. Drei Nachbarskinder, Nuri, Jo und Ella, bleiben abends in einem Fahrstuhl stecken und müssen miteinander auskommen. Die Spannung trägt, weil die Kapitel kurz sind und oft mitten in einer Frage enden, so dass man weiterliest. Auch die Figuren überzeugen: Ihre Gespräche klingen echt, etwa wenn Jo und Ella im Dunkeln streiten. Schwächer ist der Mittelteil, in dem drei Kapitel lang nur der Hausmeister von früher erzählt und die Geschichte stillsteht. Wer Geschichten auf engem Raum mag und ein langsames Stück in der Mitte aushält, sollte zugreifen.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#re-offen](../?via=tutor#re-offen)

@@ -43,35 +43,33 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Beide Seiten nach einem Muster ordnen und gliedern.
 
-### Probier zuerst
+Eine lineare Erörterung läuft in eine Richtung. Fragt aber jemand „Sollen Hunde mit ins Büro?“, gibt es Leute auf beiden Seiten. Verschweigst du die Gegenseite, merken sie es sofort. Also müssen beide Seiten in deinen Text, und zwar so, dass am Ende deine trägt.
 
-Die lineare Erörterung kennt nur eine Richtung. Eine Entscheidungsfrage („Sollen …?“) verlangt beide Seiten. **Dialektisch** heißt: Rede und Gegenrede. Danach kannst du beide Seiten ordnen.
+### Vier Argumente, zwei Reihenfolgen
+
+**Beispiel: Du bist dafür, dass Hunde mit ins Büro dürfen (ausgedacht)**
+
+**Entwurf 1:** Viele sind mit Hund weniger gestresst. Manche haben eine Allergie. Ein Hund sorgt für nette Stimmung. Hundehaare liegen herum.
+
+**Entwurf 2:** Hundehaare liegen herum. Ein Hund sorgt für nette Stimmung. Manche haben eine Allergie. Viele sind mit Hund weniger gestresst.
 
 - Aufgabe `mu-start` (unten)
 
-### Zwei Muster
+### Sanduhr und Reißverschluss
 
-**Sanduhr:** Erst stehen alle Argumente der Gegenseite, vom stärksten zum schwächsten. Dann deine, vom schwächsten zum stärksten.
+- **Dialektische Erörterung**: Eine Erörterung, die Argumente beider Seiten prüft, Rede und Gegenrede, und dann entscheidet.
 
-Bild: Sanduhr: drei breiter werdende Balken der Gegenseite oben, von stark nach leicht, darunter drei eigene Balken von leicht nach stark. Bildunterschrift: Oben und unten sind die starken Argumente, in der Mitte die leichten.
+Eine Entscheidungsfrage („Sollen …?“) verlangt Rede und Gegenrede. Das leistet die dialektische Erörterung. Entwurf 2 macht zwei Dinge richtig: Er lässt die Gegenseite zu Wort kommen, und er endet mit deinem stärksten Argument. Dafür gibt es zwei Muster.
 
-**Reißverschluss:** Die Seiten wechseln sich ab. Die Gegenseite beginnt, du endest. Jede Seite steigert sich, die Paare werden also stärker.
+Bei der **Sanduhr** stehen erst alle Argumente der Gegenseite, vom stärksten zum schwächsten. Danach kommen deine, vom schwächsten zum stärksten. In der Mitte, an der engsten Stelle, liegen die leichten.
+
+Bild: Sanduhr: drei schmaler werdende Balken der Gegenseite oben, von stark nach leicht, darunter drei eigene Balken von leicht nach stark. Bildunterschrift: Oben und unten sind die starken Argumente, in der Mitte die leichten.
+
+Beim **Reißverschluss** wechseln sich die Seiten ab wie die Zähne. Die Gegenseite beginnt, du endest, und jede Seite steigert sich. So hat Entwurf 2 gebaut: Haare (dagegen, leicht), Stimmung (dafür, leicht), Allergie (dagegen, stark), weniger Stress (dafür, stark).
+
+**Merke: Dein stärkstes Argument steht ganz zuletzt.** Es gibt auch Texte, die mit der eigenen Seite beginnen. In dieser App endest du immer mit deiner.
 
 Bild: Reißverschluss: Balken abwechselnd links (dagegen) und rechts (dafür), von leicht nach stark. Bildunterschrift: Links und rechts greifen ineinander.
-
-**Beispiel: So sieht es mit Argumenten aus**
-
-Frage: Sollen Hunde mit ins Büro? Du bist dafür.
-
-**Sanduhr:** dagegen: Allergien (stark), dagegen: Haare (leicht), dafür: nette Stimmung (leicht), dafür: weniger Stress (stark).
-
-**Reißverschluss:** dagegen: Haare, dafür: nette Stimmung, dagegen: Allergien, dafür: weniger Stress.
-
-**Falsch:** dafür: weniger Stress, dagegen: Haare … Das stärkste eigene Argument ist verschenkt, weil danach noch die Gegenseite kommt.
-
-**Merke: Merke**
-
-Dein stärkstes Argument steht immer ganz zuletzt. Manchmal siehst du auch Texte, die mit der eigenen Seite beginnen. In dieser App endest du immer mit deiner.
 
 ### Ordnen und gliedern
 
@@ -89,14 +87,14 @@ Jetzt mit Nummern: Gliedere eine ganze Erörterung. Das Gewicht schätzt du selb
 
 ### Aufgabe mu-start
 
-- Aufgabe: Du bist für einen Schulgarten. Wo steht dein stärkstes Argument, damit es am längsten wirkt?
+- Aufgabe: Beide Entwürfe haben dieselben Sätze. Warum überzeugt Entwurf 2 eher, dass Hunde mitdürfen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ganz am Ende des Hauptteils. – Danach kommt nur noch dein Urteil.
-  - ✗ Gleich am Anfang des Hauptteils. – Dann folgt noch die ganze Gegenseite und drängt es zurück.
-  - ✗ In der Mitte zwischen beiden Seiten. – Dort geht es zwischen den Gegenargumenten unter.
-- Lösung: Ganz am Ende des Hauptteils.
-- Erklärung: Was zuletzt kommt, bleibt im Kopf. Deshalb endet der Hauptteil mit dem stärksten eigenen Argument.
+  - ✓ Er endet mit dem stärksten Argument dafür. – Was zuletzt kommt, bleibt im Kopf.
+  - ✗ Er nennt die Gegenseite kürzer als Entwurf 1. – Die Sätze der Gegenseite sind in beiden Entwürfen Wort für Wort gleich lang.
+  - ✗ Er beginnt gleich mit dem stärksten Argument dafür. – Er beginnt mit den Haaren, also mit der Gegenseite.
+- Lösung: Er endet mit dem stärksten Argument dafür.
+- Erklärung: Nur die Reihenfolge ist anders. Am Ende steht, was du für das Stärkste hältst.
 - Link: [../?via=tutor#mu-start](../?via=tutor#mu-start)
 
 ### Aufgabe mu-erkennen
@@ -137,8 +135,7 @@ Jetzt mit Nummern: Gliedere eine ganze Erörterung. Das Gewicht schätzt du selb
   - Nr. 13: Frage: Soll es an unserer Schule einheitliche Kleidung geben? Du bist dafür. Ordne die Argumente nach dem Muster Sanduhr. - „Niemand würde mehr wegen seiner Kleidung ausgeschlossen.“ - „Laut Umfrage gefällt 90 von 100 die Farbe nicht.“ - „Laut Umfrage würde Markenkleidung kaum noch eine Rolle spielen.“ - „Mit Kleidung zeigt man, wer man ist.“ → Lösung: - „Mit Kleidung zeigt man, wer man ist.“ - „Laut Umfrage gefällt 90 von 100 die Farbe nicht.“ - „Laut Umfrage würde Markenkleidung kaum noch eine Rolle spielen.“ - „Niemand würde mehr wegen seiner Kleidung ausgeschlossen.“
   - Nr. 14: Frage: Soll es an unserer Schule einheitliche Kleidung geben? Du bist dagegen. Ordne die Argumente nach dem Muster Sanduhr. - „Niemand würde mehr wegen seiner Kleidung ausgeschlossen.“ - „Laut Umfrage gefällt 90 von 100 die Farbe nicht.“ - „Mit Kleidung zeigt man, wer man ist.“ - „Morgens würde man etwas schneller fertig.“ → Lösung: - „Niemand würde mehr wegen seiner Kleidung ausgeschlossen.“ - „Morgens würde man etwas schneller fertig.“ - „Laut Umfrage gefällt 90 von 100 die Farbe nicht.“ - „Mit Kleidung zeigt man, wer man ist.“
   - Nr. 15: Frage: Soll die Schule später beginnen? Du bist dafür. Ordne die Argumente nach dem Muster Sanduhr. - „Ausgeschlafen lernt man besser, und das zählt in jeder Stunde.“ - „Man könnte gemütlicher frühstücken.“ - „Laut Umfrage stehen viele gern früh auf.“ - „Kleine Geschwister wären morgens allein zu Hause.“ → Lösung: - „Kleine Geschwister wären morgens allein zu Hause.“ - „Laut Umfrage stehen viele gern früh auf.“ - „Man könnte gemütlicher frühstücken.“ - „Ausgeschlafen lernt man besser, und das zählt in jeder Stunde.“
-  - Nr. 16: Frage: Soll es in der Mensa einen Tag ohne Fleisch geben? Du bist dagegen. Ordne die Argumente nach dem Muster Sanduhr. - „Man lernt Gerichte kennen, die man noch nie probiert hat.“ - „An diesem Tag ginge man lieber zum Bäcker.“ - „Laut Umfrage essen viele am liebsten Schnitzel.“ - „Wer zu Hause kein Gemüse bekommt, äße endlich welches.“ → Lösung: - „Wer zu Hause kein Gemüse bekommt, äße endlich welches.“ - „Man lernt Gerichte kennen, die man noch nie probiert hat.“ - „Laut Umfrage essen viele am liebsten Schnitzel.“ - „An diesem Tag ginge man lieber zum Bäcker.“
-- Hier stehen die Nummern 1 bis 16 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 15 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe mu-reiss
 

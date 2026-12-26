@@ -43,39 +43,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die Gliederung in Sätze verwandeln: hinführen, verbinden, abschließen.
 
-### Probier zuerst
+Deine Gliederung steht. Aber eine Schulleitung liest keinen Plan mit Nummern, sondern Sätze. Liest sie zuerst „Ein Garten wäre großartig“, hat sie das Urteil, bevor sie weiß, worum es geht. Anfang, Übergänge und Ende entscheiden, ob jemand dir folgen kann.
 
-Aus den Punkten deiner Gliederung wird jetzt ein Text. Danach kannst du hinführen, verbinden und abschließen.
+### Drei erste Sätze
+
+Drei Leute haben die Einleitung zur Frage „Warum ist ein Schulgarten sinnvoll?“ geschrieben. Lies, bis du merkst, wo du schon etwas glauben sollst, bevor ein Grund kam.
 
 - Aufgabe `es-start` (unten)
 
 ### Hinführen, verbinden, abschließen
 
-Drei Teile eines Textes:
-- Teil | Aufgabe und Falle
-- Einleitung | Anlass, Ereignis oder Begriff, dann die Frage. Vermeide: Argumente und Urteil
-- Überleitung | zeigt, wie das nächste Argument zum letzten steht. Vermeide: „und dann“ bei jedem Satz
-- Schluss | zusammenfassen, antworten, Ausblick geben. Vermeide: ein neues Argument
+- **Überleitung**: Wörter oder ein Satz, die zeigen, wie das Nächste zum Vorigen steht, etwa „Außerdem“ oder „Dagegen“.
 
-**Beispiel: Drei Wege in die Einleitung**
+Die gute Einleitung beginnt mit etwas, das die Leser kennen, und endet mit der Frage. Sie sagt noch nicht, wie du antwortest, sonst braucht niemand mehr weiterzulesen. Hinführen kannst du auf drei Wegen: über einen **Anlass** („Unser Hof ist in der Pause überfüllt.“), ein **aktuelles Ereignis** („Letzte Woche beriet die Schulkonferenz über den Hof.“) oder einen **Begriff**, den du erklärst („Ein Schulgarten ist ein Beet, das Klassen selbst pflegen.“). Danach kommt die Frage: „Was spricht für einen Garten?“
 
-**Anlass:** „Unser Hof ist in der Pause überfüllt. Was spricht für einen Garten?“
+Im Hauptteil darf der Leser nicht raten, wie ein Argument zum vorigen steht. Deshalb beginnt jedes mit einer **Überleitung**: das erste mit „Zunächst“ oder „Zum einen“, ein weiteres mit „Außerdem“ oder „Hinzu kommt“, das stärkste mit „Vor allem aber“. So hört man, dass es steigt. Dreimal „und dann“ verrät nur, dass noch etwas kommt.
 
-**Aktuelles Ereignis:** „Letzte Woche beriet die Schulkonferenz über den Hof. Was spricht für einen Garten?“
+Der Schluss beantwortet die Frage und blickt nach vorn: „Ein Garten ist also sinnvoll, vor allem weil er Ruhe für viele schafft. Im Frühjahr könnte ein Probebeet den Anfang machen.“ Ein neues Argument gehört nicht hinein, weil du es nicht mehr begründen kannst.
 
-**Begriff:** „Ein Schulgarten ist ein Beet, das Klassen selbst pflegen. Was spricht dafür?“
-
-**Zu früh geurteilt:** „Ein Schulgarten ist großartig. Was spricht dafür?“
-
-Wörter für die Überleitung:
-- Stelle | Wörter
-- erstes Argument | Zunächst, Zum einen
-- weiteres Argument | Außerdem, Hinzu kommt
-- stärkstes Argument | Vor allem aber, Am wichtigsten ist jedoch
-
-**Beispiel: Ein Schluss, der trägt**
-
-„Ein Garten ist also sinnvoll, vor allem weil er Ruhe für viele schafft. Im Frühjahr könnte ein Probebeet den Anfang machen.“ Der erste Satz antwortet auf die Frage, der zweite blickt nach vorn.
+**Merke: Die Einleitung fragt, der Schluss antwortet, und Argumente stehen nur dazwischen.**
 
 ### Selbst üben
 
@@ -98,17 +84,22 @@ Wörter für die Überleitung:
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein Schulgarten wäre für unsere ganze Schule ein großer Gewinn. Was spricht wohl dafür? – Die Frage ist da, aber davor steht schon das Urteil.
   - ✓ Hinter unserer Turnhalle liegt eine Fläche brach. Was spricht für einen Garten dort? – Sie beginnt mit einem Anlass und endet mit der Frage.
-  - ✗ Erstens lernt man dort draußen Biologie, zweitens ist es dort ruhig. – Das sind schon Argumente. Sie gehören in den Hauptteil.
+  - ✗ An vielen Schulen gibt es Gärten, und bei uns ist Platz. Was ist ein Schulgarten? – Der Anfang führt hin, aber die Frage am Ende ist nicht die gestellte.
 - Lösung: Hinter unserer Turnhalle liegt eine Fläche brach. Was spricht für einen Garten dort?
 - Erklärung: Die Einleitung nennt einen Anlass und endet mit der Frage. Das Urteil kommt erst am Schluss.
 - Link: [../?via=tutor#es-start](../?via=tutor#es-start)
 
 ### Aufgabe es-teile
 
-- Aufgabe: Welche Aufgabe hat der Satz?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: In der Schülervertretung wird gerade über ein Handyverbot gestritten. – Anlass nennen; Was spricht für ein Verbot in der Pause? – die Frage stellen; Ein Verbot würde also vor allem die Pause ruhiger machen. – auf die Frage antworten; Nach einem halben Jahr sollte die Regel geprüft werden. – Ausblick geben
-- Erklärung: Die Einleitung führt zur Frage, der Schluss antwortet und blickt voraus.
+- Aufgabe: Frage: „Was spricht für ein Handyverbot in der Pause?“ Welche Sätze dürfen in die Einleitung?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ In der Schülervertretung wird gerade über ein Handyverbot gestritten. – Das ist der Anlass. Er sagt noch nichts darüber, wer recht hat.
+  - ✓ Ein Verbot heißt hier, dass das Handy die ganze Pause in der Tasche bleibt. – Der Satz erklärt den Begriff, ohne ihn zu bewerten.
+  - ✗ Ohne Handys würde in der Pause wieder viel mehr miteinander geredet. – Das ist schon ein Grund dafür. Er gehört in den Hauptteil.
+  - ✗ Eine handyfreie Pause wäre deshalb für unsere Schule das Beste. – Das ist das Urteil. Es steht am Schluss.
+- Lösung: In der Schülervertretung wird gerade über ein Handyverbot gestritten.; Ein Verbot heißt hier, dass das Handy die ganze Pause in der Tasche bleibt.
+- Erklärung: In die Einleitung gehört, was zur Frage hinführt, ohne sie schon zu beantworten.
 - Link: [../?via=tutor#es-teile](../?via=tutor#es-teile)
 
 ### Aufgabe es-ordnen
@@ -145,13 +136,13 @@ Wörter für die Überleitung:
 
 ### Aufgabe es-offen
 
-- Aufgabe: Schreib zur Frage „Warum wäre eine längere Mittagspause sinnvoll?“ eine Einleitung und einen Schluss, je zwei bis drei Sätze.
+- Aufgabe: Eine Mitschülerin schickt dir ihren Entwurf für die Schulkonferenz und schreibt: „Kannst du drüberschauen? Frage: Warum wäre eine längere Mittagspause sinnvoll?“ **Einleitung:** „Eine längere Mittagspause wäre super, das sieht doch jeder. Alle wären entspannter.“ **Hauptteil:** Zeit zum Essen, Zeit zum Bewegen. **Schluss:** „Also: längere Pause. Außerdem könnte man dann die Spinde reparieren.“ Antworte ihr: Sag, was am Anfang und am Ende nicht stimmt und warum, und schreib beide Teile neu.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Einleitung nennt Anlass, Ereignis oder Begriff und endet mit der Frage. Quelle: [/gliedern/einleitung-schluss/#prinzip](../../../gliedern/einleitung-schluss/#prinzip)
-  - P2 (Inhalt) Die Einleitung enthält kein Argument und kein Urteil. Quelle: [/gliedern/einleitung-schluss/#prinzip](../../../gliedern/einleitung-schluss/#prinzip)
-  - P3 (Inhalt) Der Schluss antwortet auf die Frage und gibt einen Ausblick. Quelle: [/gliedern/einleitung-schluss/#prinzip](../../../gliedern/einleitung-schluss/#prinzip)
-  - P4 (Inhalt) Der Schluss bringt kein neues Argument. Quelle: [/gliedern/einleitung-schluss/#prinzip](../../../gliedern/einleitung-schluss/#prinzip)
-- Musterantwort: **Einleitung:** Seit Wochen hetzen viele von der Mensa direkt in den Unterricht. Deshalb wird über eine längere Mittagspause gesprochen. Was spricht dafür? **Schluss:** Eine längere Pause lohnt sich also vor allem, weil man sich danach besser konzentrieren kann. Ein Probemonat könnte zeigen, ob der spätere Schulschluss stört.
+  - P1 (Inhalt) Ich habe gesagt, dass „wäre super“ und „alle wären entspannter“ schon Urteil und Argument sind, bevor die Frage gestellt ist. Quelle: [/gliedern/einleitung-schluss/#prinzip](../../../gliedern/einleitung-schluss/#prinzip)
+  - P2 (Inhalt) Ich habe gesagt, dass die Spinde ein neues Argument sind, das im Schluss nicht mehr begründet wird. Quelle: [/gliedern/einleitung-schluss/#prinzip](../../../gliedern/einleitung-schluss/#prinzip)
+  - P3 (Inhalt) Meine neue Einleitung nennt einen Anlass oder erklärt, was mit der Mittagspause gemeint ist, und endet mit ihrer Frage. Quelle: [/gliedern/einleitung-schluss/#prinzip](../../../gliedern/einleitung-schluss/#prinzip)
+  - P4 (Inhalt) Mein neuer Schluss beantwortet die Frage mit den Gründen Essen und Bewegung und blickt nach vorn. Quelle: [/gliedern/einleitung-schluss/#prinzip](../../../gliedern/einleitung-schluss/#prinzip)
+- Musterantwort: „Deine Einleitung urteilt schon: ‚Wäre super‘ und ‚alle wären entspannter‘ kommen, bevor du gefragt hast. Und im Schluss tauchen die Spinde neu auf, die hast du nirgends begründet. **Einleitung:** Zurzeit hetzen viele von der Mensa direkt in den Unterricht. Deshalb wird über eine längere Mittagspause gesprochen. Was spricht dafür? **Schluss:** Eine längere Pause lohnt sich also vor allem, weil Zeit zum Essen und Bewegen bleibt. Ein Probemonat könnte zeigen, ob sie sich bewährt.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#es-offen](../?via=tutor#es-offen)

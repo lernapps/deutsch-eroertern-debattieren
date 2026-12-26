@@ -43,25 +43,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Inhalt, Aufbau, Absicht und Sprache in einem Text darstellen.
 
-### Probier zuerst
+These, Argumente, Absicht und Mittel findest du. Stell dir vor, jemand aus eurer Klasse hat gefehlt und soll morgen mitreden, wie überzeugend ein Kommentar ist. Lauter lose Funde helfen da nicht. Es braucht einen Text, der alles in eine Ordnung bringt.
 
-Du kannst untersuchen. Eine Analyse ordnet deine Funde in einen Text. Danach weißt du, was an welche Stelle gehört.
+### Ein Anfang, der wenig verrät
+
+Jemand hat zu einem Sofa-Aufruf aus der Schülerzeitung die erste Zeile der Analyse geschrieben. Wer den Aufruf nicht kennt, weiß danach fast nichts.
+
+Interaktiv: Habt ihr auch genug von harten Bänken? Wir alle verbringen hier jeden Tag viele Stunden. Niemand soll am Boden sitzen müssen, niemand! Die Ergotherapeutin Frau Berger sagt: „Wer mittags entspannt sitzt, lernt am Nachmittag ruhiger.“ Gute Sofas halten viele Jahre, und gebrauchte bekommt man oft geschenkt. Also: Kommt zur Sitzung am Freitag und stimmt für das Sofa!
 
 - Aufgabe `an-start` (unten)
 
 ### Der Bauplan der Analyse
 
-Teile und Inhalt:
-- Teil | Was drinsteht
-- Einleitung | Autorin oder Autor, Titel, Textsorte, Quelle, Thema
-- Inhalt | knapp, im Präsens, ohne Wertung
-- Aufbau und Argumentation | These, Argumente, Art, Einwände
-- Sprache | Mittel, Zitat mit Zeile, Wirkung
-- Schluss | Fazit zu Absicht und Wirkung
+- **Sachtextanalyse**: Ein Text, der untersucht, was ein Sachtext sagt, wie er aufgebaut ist und wie er wirken will.
 
-**Beispiel: Ein Absatz zur Sprache**
+M. Haas fordert etwas, und wer den Text nicht kennt, braucht zuerst den Steckbrief. Deshalb nennt die **Einleitung** Autorin oder Autor, Titel, Textsorte, Quelle und Thema. Der **Hauptteil** führt dann durch den Text: zuerst knapp den Inhalt, ohne Wertung, danach den Aufbau und die Argumentation (These, Argumente, ihre Art, Einwände), dann die Sprache, jedes Mittel mit Zitat, Zeile und Wirkung. Der **Schluss** zieht ein Fazit, was der Text will und ob er es erreicht.
 
-„Der Text beginnt mit der rhetorischen Frage ‚Habt ihr auch genug von harten Bänken?‘ (Z. 1). Sie holt die Leser dort ab, wo sie selbst stehen, und macht sie für die Forderung bereit.“
+Du schreibst im **Präsens**, weil der Text ja jetzt vor dir liegt. Deine Meinung zur Sache bleibt draußen: Du untersuchst, wie der Text überzeugt, nicht, ob du für Sofas bist. So kann ein Absatz zur Sprache klingen: „Der Text beginnt mit der rhetorischen Frage ‚Habt ihr auch genug von harten Bänken?‘ (Z. 1). Sie holt die Leser dort ab, wo sie selbst stehen, und macht sie für die Forderung bereit.“
 
 ### Selbst üben
 
@@ -75,7 +73,7 @@ Interaktiv: Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeite
 
 ### Deine Analyse
 
-Interaktiv: Im Juni stand in Raum 14 ein Thermometer auf 31 Grad. Wir saßen still, und doch klebte jedes Blatt am Arm. Wer soll so eine Arbeit schreiben? Viele rufen dann nach Hitzefrei. Ich halte das für die falsche Antwort. Unsere Schule braucht Räume, die kühl bleiben. Denn Hitzefrei nimmt uns Unterricht, den wir später nachholen müssen. Außerdem warten zu Hause oft dieselben 31 Grad, und jüngere Kinder stehen vor verschlossener Tür. Die Klasse 9 hat im Juni eine Woche lang gemessen: In Räumen mit Außenrollos war es mittags im Schnitt vier Grad kühler als in Räumen ohne. Vier Grad sind der Unterschied zwischen Dösen und Denken. Natürlich kosten Rollos Geld. Der Förderverein will aber ein Drittel übernehmen, und die Rollos halten viele Jahre. Auch Lüften am frühen Morgen hilft und kostet nichts. Hitzefrei schickt uns weg von der Hitze für einen Tag. Rollos holen die Hitze gar nicht erst herein. Darum sollte die Stadt noch vor dem nächsten Sommer handeln. Wer lernen soll, braucht einen Raum, in dem das geht.
+Interaktiv: Im Juni stand in Raum 14 ein Thermometer auf 31 Grad. Wir saßen still, und doch klebte jedes Blatt am Arm. Wer soll so eine Arbeit schreiben? Viele rufen dann nach Hitzefrei. Ich halte das für die falsche Antwort. Unsere Schule braucht Räume, die kühl bleiben. Denn Hitzefrei nimmt uns Unterricht, den wir später nachholen müssen. Außerdem warten zu Hause oft dieselben 31 Grad, und jüngere Kinder stehen vor verschlossener Tür. Die Umwelt-AG hat im Juni eine Woche lang gemessen: In Räumen mit Außenrollos war es mittags im Schnitt vier Grad kühler als in Räumen ohne. Vier Grad sind der Unterschied zwischen Dösen und Denken. Natürlich kosten Rollos Geld. Der Förderverein will aber ein Drittel übernehmen, und die Rollos halten viele Jahre. Auch Lüften am frühen Morgen hilft und kostet nichts. Hitzefrei schickt uns weg von der Hitze für einen Tag. Rollos holen die Hitze gar nicht erst herein. Darum sollte die Stadt noch vor dem nächsten Sommer handeln. Wer lernen soll, braucht einen Raum, in dem das geht.
 
 - Aufgabe `an-revision` (unten)
 
@@ -89,8 +87,8 @@ Interaktiv: Im Juni stand in Raum 14 ein Thermometer auf 31 Grad. Wir saßen sti
   - ✓ Wer den Text geschrieben hat und wo er steht. – Autorin oder Autor und Quelle gehören hinein.
   - ✓ Die Textsorte, also dass es ein Aufruf ist. – Die Textsorte sagt, was man erwarten darf.
   - ✗ Eine eigene Meinung dazu, ob ein Sofa gut ist. – Die Analyse untersucht, sie streitet nicht mit.
-  - ✗ Ein wörtliches Zitat aller Argumente. – Die kommen knapp in den Hauptteil.
-- Lösung: Wer den Text geschrieben hat und wo er steht.; Die Textsorte, also dass es ein Aufruf ist.
+  - ✓ Der Titel, unter dem der Aufruf erschienen ist. – Mit dem Titel findet man den Text wieder.
+- Lösung: Wer den Text geschrieben hat und wo er steht.; Die Textsorte, also dass es ein Aufruf ist.; Der Titel, unter dem der Aufruf erschienen ist.
 - Erklärung: Die Einleitung stellt den Text vor, bevor die Untersuchung beginnt.
 - Link: [../?via=tutor#an-start](../?via=tutor#an-start)
 
@@ -98,7 +96,7 @@ Interaktiv: Im Juni stand in Raum 14 ein Thermometer auf 31 Grad. Wir saßen sti
 
 - Aufgabe: Ordne die Sätze einer kurzen Analyse.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Aufruf „Neues Sofa für die Pausenhalle?“ aus der Schülerzeitung wirbt für neue Sitzmöbel., 2. Der Text beklagt die harten Bänke, nennt Gründe und lädt zur Sitzung ein., 3. Die Aussage der Ergotherapeutin stützt die Forderung, ein Autoritätsargument., 4. Die Wiederholung „Niemand … niemand!“ macht die Forderung eindringlich., 5. Der Text will weniger informieren als zum Abstimmen bewegen.
+- Lösung: 1. Der Aufruf „Neues Sofa für die Pausenhalle?“ von M. Haas aus der Schülerzeitung wirbt für neue Sitzmöbel., 2. Der Text beklagt die harten Bänke, nennt Gründe und lädt zur Sitzung ein., 3. Die Aussage der Ergotherapeutin stützt die Forderung, ein Autoritätsargument., 4. Die Wiederholung „Niemand … niemand!“ macht die Forderung eindringlich., 5. Der Text will weniger informieren als zum Abstimmen bewegen.
 - Erklärung: Einleitung, Inhalt, Argumentation, Sprache, Fazit.
 - Link: [../?via=tutor#an-teile](../?via=tutor#an-teile)
 
@@ -141,13 +139,14 @@ Interaktiv: Im Juni stand in Raum 14 ein Thermometer auf 31 Grad. Wir saßen sti
 
 ### Aufgabe an-offen
 
-- Aufgabe: Lies den Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff. Schreib dazu eine Sachtextanalyse und überarbeite sie beim Vergleichen mit den Prüfpunkten.
+- Aufgabe: Lies den Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff. Jemand aus eurer Klasse war nicht da und hat den Text nicht gelesen. Schreib ihr oder ihm eine Sachtextanalyse, aus der man ohne den Text versteht, was er fordert und wie er überzeugen will.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Einleitung nennt Autorin, Titel, Textsorte, Quelle und Thema. Quelle: [/untersuchen/analyse-schreiben/#prinzip](../../../untersuchen/analyse-schreiben/#prinzip)
-  - P2 (Inhalt) Der Inhalt ist knapp und steht im Präsens. Quelle: [/untersuchen/analyse-schreiben/#prinzip](../../../untersuchen/analyse-schreiben/#prinzip)
-  - P3 (Inhalt) These, Argumente und Absicht sind benannt. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
-  - P4 (Inhalt) Jedes Mittel hat Zitat, Zeile und Wirkung, der Schluss zieht ein Fazit. Quelle: [/untersuchen/analyse-schreiben/#prinzip](../../../untersuchen/analyse-schreiben/#prinzip)
-- Musterantwort: Der Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff aus Klasse 10 (erfunden), ein eigener Text dieser App, behandelt heiße Klassenräume. Die Verfasserin schildert zuerst einen Tag mit 31 Grad, lehnt Hitzefrei ab und fordert kühle Räume. Danach begründet sie dies, antwortet auf den Einwand der Kosten und ruft die Stadt zum Handeln auf. Ihre These lautet, die Schule brauche Räume, die kühl bleiben (Z. 6). Sie begründet sie damit, dass Hitzefrei Unterricht koste (Z. 7 f.) und zu Hause oft dieselbe Hitze herrsche (Z. 9 f.). Als Beleg dient eine Messung der Klasse 9 (Z. 11–13), also ein Faktenargument. Den Einwand, Rollos seien teuer (Z. 15), entkräftet sie mit dem Förderverein und der langen Haltbarkeit (Z. 16 f.). Die rhetorische Frage „Wer soll so eine Arbeit schreiben?“ (Z. 3) lässt die Leser mitfühlen. Die Gegenüberstellung „zwischen Dösen und Denken“ (Z. 14) macht die vier Grad anschaulich. Der Text will überzeugen und appelliert am Ende an die Stadt. Er wirkt glaubhaft, weil er zählt und einen Einwand ernst nimmt.
+  - P1 (Inhalt) Meine Einleitung nennt Jana Wolff, den Titel, die Textsorte Kommentar, die Schülerzeitung und das Thema, und ich schreibe im Präsens. Quelle: [/untersuchen/analyse-schreiben/#prinzip](../../../untersuchen/analyse-schreiben/#prinzip)
+  - P2 (Inhalt) Ich habe die These genannt: Die Schule braucht Räume, die kühl bleiben, nicht Hitzefrei. Quelle: [/untersuchen/analyse-schreiben/#prinzip](../../../untersuchen/analyse-schreiben/#prinzip)
+  - P3 (Inhalt) Ich habe den Beleg (vier Grad kühler mit Außenrollos) und den Einwand zu den Kosten mit der Antwort (Förderverein, lange Haltbarkeit) erklärt. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
+  - P4 (Inhalt) Ich habe ein Mittel mit Zitat, Zeile und Wirkung beschrieben, etwa „Wer soll so eine Arbeit schreiben?“ (Z. 3). Quelle: [/untersuchen/analyse-schreiben/#prinzip](../../../untersuchen/analyse-schreiben/#prinzip)
+  - P5 (Inhalt) Mein Schluss sagt, was der Text erreichen will: überzeugen und die Stadt noch vor dem nächsten Sommer zum Handeln bringen. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
+- Musterantwort: Der Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff aus der Schülerzeitung behandelt heiße Klassenräume. Die Verfasserin schildert zuerst einen Tag mit 31 Grad, lehnt Hitzefrei ab und fordert kühle Räume. Danach begründet sie dies, antwortet auf den Einwand der Kosten und ruft die Stadt zum Handeln auf. Ihre These lautet, die Schule brauche Räume, die kühl bleiben (Z. 6). Sie begründet sie damit, dass Hitzefrei Unterricht koste (Z. 7 f.) und zu Hause oft dieselbe Hitze herrsche (Z. 9 f.). Als Beleg dient eine Messung der Umwelt-AG (Z. 11–13): Mit Außenrollos war es mittags vier Grad kühler, also ein Faktenargument. Den Einwand, Rollos seien teuer (Z. 15), entkräftet sie mit dem Förderverein und der langen Haltbarkeit (Z. 16 f.). Die rhetorische Frage „Wer soll so eine Arbeit schreiben?“ (Z. 3) lässt die Leser mitfühlen. Die Gegenüberstellung „zwischen Dösen und Denken“ (Z. 14) macht die vier Grad anschaulich. Der Text will überzeugen und appelliert am Ende, die Stadt solle noch vor dem nächsten Sommer handeln. Er wirkt glaubhaft, weil er eine Messung nennt und einen Einwand ernst nimmt.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#an-offen](../?via=tutor#an-offen)

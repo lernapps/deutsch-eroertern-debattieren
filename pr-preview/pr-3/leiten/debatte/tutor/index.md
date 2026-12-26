@@ -43,31 +43,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Antrag, Seiten, Redezeiten und Runden.
 
-### Probier zuerst
+Eine Diskussion sucht gemeinsam eine Lösung. Manchmal sollt ihr aber zeigen, was für und was gegen etwas spricht, bevor alle abstimmen, etwa über eine längere Mittagspause. Dann debattiert ihr: Du vertrittst eine Seite, auch eine, die nicht deine ist.
 
-Anders als in der Diskussion stehen die Seiten in der Debatte fest. Eine Debatte ist ein Gespräch mit Regeln. Die Seiten werden zugelost, auch wenn du privat anders denkst. Danach kennst du Ablauf und Regeln.
+### Worüber kann man streiten?
+
+Die Schülervertretung will debattieren. Drei Leute schlagen ein Thema vor.
 
 - Aufgabe `de-start` (unten)
 
 ### Regeln und Runden
 
-So läuft eine Debatte:
-- Runde | Redezeit und Inhalt
-- Eröffnung | 2 Minuten · jede Person stellt ihre Seite mit einem Argument vor
-- freie Aussprache | zusammen 8 Minuten · kurze Beiträge, die anknüpfen
-- Schlussrunde | 1 Minute · jede Person bilanziert, nichts Neues
+- **Antrag**: Der Vorschlag, über den debattiert und abgestimmt wird, gestellt als Ja-Nein-Frage: „Soll …?“
 
-**Merke: Regeln**
+Ein Antrag braucht zwei mögliche Antworten, sonst gibt es keine Seiten. Die Seiten werden **zugelost**, und du bleibst bei deiner, auch wenn du privat anders denkst. So lernst du, auch eine Sicht zu vertreten, die nicht deine ist.
 
-- Die Seiten werden zugelost, und du bleibst bei deiner.
-- Beide Seiten reden gleich lang. Ist die Zeit um, klingelt eine Glocke.
-- Du sprichst nur, wenn du das Wort hast.
-- Du greifst Argumente an, nicht Menschen.
-- Nach der Schlussrunde wird abgestimmt.
+Die Debatte hat drei Runden. In der **Eröffnung** hat jede Person zwei Minuten und stellt ihre Seite mit einem Argument vor, etwa: „Unser Antrag: Soll die Pause länger werden? Wir sagen Ja, weil man dann in Ruhe essen kann. Wer in der Schlange steht, hat heute oft nur fünf Minuten am Tisch. Darum bitten wir um eure Stimme.“ In der **freien Aussprache** von zusammen acht Minuten knüpfen kurze Beiträge an das Gesagte an: erst wiedergeben, dann antworten. In der **Schlussrunde** hat jede Person eine Minute und zieht Bilanz, ohne Neues, denn darauf könnte niemand mehr antworten.
 
-**Beispiel: Eine Eröffnung**
-
-„Unser Antrag: Die Pause soll länger werden. **Wir sagen Ja**, weil man dann in Ruhe essen kann (Begründung). Wer in der Schlange steht, hat heute oft nur fünf Minuten am Tisch (Beispiel). Darum bitten wir um eure Stimme.“
+Damit das fair bleibt, reden beide Seiten gleich lang, eine Glocke zeigt das Ende, du sprichst nur, wenn du das Wort hast, und du greifst **Argumente** an, nicht Menschen. **Merke: Feste Seite, gleiche Zeit, Angriff nur auf Argumente.**
 
 ### Üben
 
@@ -87,12 +79,12 @@ So läuft eine Debatte:
 
 ### Aufgabe de-start
 
-- Aufgabe: Über den **Antrag** wird debattiert. Welcher Antrag taugt?
+- Aufgabe: Über den Antrag wird debattiert. Welcher Antrag taugt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Wie findet ihr unsere jetzige Mittagspause?“ – Darauf gibt es keine zwei Seiten.
+  - ✗ „Was sollte sich an der Mittagspause ändern?“ – Darauf gibt es viele Antworten, aber keine zwei festen Seiten.
   - ✓ „Soll die Mittagspause länger werden?“ – Beide Antworten sind möglich.
-  - ✗ „Die Mittagspause hat 45 Minuten.“ – Das ist eine Tatsache.
+  - ✗ „Soll in der Schule niemand beleidigt werden?“ – Das ist zwar eine Ja-Nein-Frage, aber kaum jemand würde Nein vertreten.
 - Lösung: „Soll die Mittagspause länger werden?“
 - Erklärung: Der Antrag ist eine Ja-Nein-Frage über etwas, das man ändern kann.
 - Link: [../?via=tutor#de-start](../?via=tutor#de-start)
@@ -126,12 +118,12 @@ So läuft eine Debatte:
 
 ### Aufgabe de-vorbereiten
 
-- Aufgabe: Dir wird die Nein-Seite zum Antrag „Handys sollen in der Pause verboten werden“ zugelost, obwohl du dafür bist. Wie bereitest du dich vor?
+- Aufgabe: Dir wird die Nein-Seite zum Antrag „Sollen Handys in der Pause verboten werden?“ zugelost, obwohl du dafür bist. Wie bereitest du dich vor?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ich sammle Gründe für Nein und überlege Antworten auf die stärksten Gründe für Ja. – So kann man auf die andere Seite eingehen.
-  - ✗ Ich sammle Gründe für Ja, weil ich die in der Debatte am besten vertreten kann. – Die zugeloste Seite zählt, nicht die eigene Meinung.
-  - ✗ Ich lerne für Nein eine lange Rede auswendig und lese sie in jeder Runde wieder vor. – Dann kann man an nichts anknüpfen.
+  - ✗ Ich sammle Gründe für Nein und sage in der Aussprache offen, dass ich Ja richtig finde. – Dann verlässt du die zugeloste Seite.
+  - ✗ Ich sammle Gründe für Nein und lerne sie so, dass ich in jeder Runde dasselbe sage. – Dann kannst du an nichts anknüpfen, was die andere Seite sagt.
 - Lösung: Ich sammle Gründe für Nein und überlege Antworten auf die stärksten Gründe für Ja.
 - Erklärung: Wer die stärksten Einwände kennt, kann antworten.
 - Link: [../?via=tutor#de-vorbereiten](../?via=tutor#de-vorbereiten)
@@ -162,12 +154,13 @@ So läuft eine Debatte:
 
 ### Aufgabe de-offen
 
-- Aufgabe: Schreib zum Antrag „Soll es freitags keine Hausaufgaben geben?“ eine Eröffnungsrede für die Ja-Seite, eine Antwort auf das Gegenargument „Dann lernt man weniger“ und eine kurze Schlussrede.
+- Aufgabe: Antrag: „Soll es freitags keine Hausaufgaben geben?“ Du hast die Ja-Seite und hast eröffnet: „Wir sagen Ja, weil man sich am Wochenende erholen muss.“ Dann die Gegenseite: „Wir sagen Nein. Wer freitags nichts übt, hat am Montag alles vergessen. Und viele machen ihre Aufgaben gern am Freitag, damit das Wochenende frei bleibt.“ Schreib deine Antwort auf **beide** Punkte und deine Schlussrede.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Eröffnung nennt Antrag, Seite und ein Argument mit Beispiel. Quelle: [/leiten/debatte/#prinzip](../../../leiten/debatte/#prinzip)
-  - P2 (Inhalt) Die Antwort gibt das Gegenargument wieder und entkräftet es. Quelle: [/leiten/debatte/#prinzip](../../../leiten/debatte/#prinzip)
-  - P3 (Inhalt) Die Schlussrede bilanziert ohne neues Argument. Quelle: [/leiten/debatte/#prinzip](../../../leiten/debatte/#prinzip)
-- Musterantwort: Eröffnung: „Unser Antrag: Freitags soll es keine Hausaufgaben geben. Wir sagen Ja, weil Erholung beim Lernen hilft. Nach fünf Schultagen ist der Kopf voll, und wer dann noch übt, behält wenig. Wer am Freitagabend noch Aufgaben erledigt, beginnt das Wochenende zum Beispiel erst am Samstag. Ihr werdet sagen, Üben sei nötig. Das stimmt, aber dafür gibt es vier andere Tage. Darum bitten wir um eure Stimme.“ Antwort: „Ihr sagt, dann lerne man weniger. Geübt werden kann aber am Freitag im Unterricht, wo jemand helfen kann.“ Schluss: „In der Aussprache ging es vor allem um das Üben. Darauf haben wir eine Antwort gegeben: Es findet im Unterricht statt. Unser Argument der Erholung blieb unbeantwortet. Deshalb bleiben wir bei Ja.“
+  - P1 (Inhalt) Ich habe beide Punkte der Gegenseite richtig wiedergegeben: Vergessen bis Montag und das freie Wochenende. Quelle: [/leiten/debatte/#prinzip](../../../leiten/debatte/#prinzip)
+  - P2 (Inhalt) Auf das Vergessen antworte ich mit einem Grund, etwa: Geübt werden kann am Freitag im Unterricht. Quelle: [/leiten/debatte/#prinzip](../../../leiten/debatte/#prinzip)
+  - P3 (Inhalt) Auf das freie Wochenende antworte ich mit einem Grund, etwa dass es ohne Hausaufgaben ohnehin frei ist. Quelle: [/leiten/debatte/#prinzip](../../../leiten/debatte/#prinzip)
+  - P4 (Inhalt) Meine Schlussrede sagt, welches Argument stehen geblieben ist, und bringt nichts Neues. Quelle: [/leiten/debatte/#prinzip](../../../leiten/debatte/#prinzip)
+- Musterantwort: Antwort: „Ihr sagt, man vergesse bis Montag alles. Geübt werden kann aber am Freitag im Unterricht, wo jemand helfen kann. Und ihr sagt, viele erledigten die Aufgaben freitags, um das Wochenende frei zu haben. Ohne Hausaufgaben ist es schon am Freitagmittag frei, ohne dass jemand erst noch arbeiten muss.“ Schluss: „Ihr hattet zwei Punkte, das Vergessen und das freie Wochenende. Für das erste haben wir den Unterricht genannt, das zweite spricht sogar für uns. Stehen bleibt unser Argument: Am Wochenende muss man sich erholen. Darum sagen wir Ja.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#de-offen](../?via=tutor#de-offen)
