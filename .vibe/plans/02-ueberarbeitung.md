@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -157,7 +157,7 @@ Checkliste (siehe „Notes“). Sie ersetzen Tabellen und Merke-Boxen, die dasse
       Creator: Orchestrator: Weiter bis „Fertig“ ohne Zwischenstopp.
 - [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
 
@@ -168,9 +168,9 @@ Checkliste (siehe „Notes“). Sie ersetzen Tabellen und Merke-Boxen, die dasse
 
 ### Tasks
 
-- [ ] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
+- [x] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
-- [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
+- [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
 - [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
@@ -193,12 +193,14 @@ Checkliste (siehe „Notes“). Sie ersetzen Tabellen und Merke-Boxen, die dasse
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit; Recherche und Plan vom Orchestrator bestätigt. Veröffentlichen offen (PR #4, Merge durch den Orchestrator).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Keine direkten. Über den Orchestrator: eine Antwort (Ja, keine Klassenstufen).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Gewichtsstufe „mittel“ und „Lernen“ als schweres Gewicht: an die Daten der Übungen angeglichen.
+- Offen gelassen: manche Auswahlfragen sind leicht; kurzes Glossar; Meldung und Kommentar zum Hallenbad stehen in einem Block.
+- Hinweis `explainer-text-load` auf gliedern/gliederung bleibt.
