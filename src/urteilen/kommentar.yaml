@@ -51,9 +51,12 @@ blocks:
     id: prinzip
     title: Melden und Stellung nehmen
     blocks:
+      - type: definition
+        term: Kommentar
+        explanation: "Ein Text, der zu einem Ereignis Stellung nimmt und das Urteil begründet."
       - type: text
         text: |-
-          Der erste Text ist eine **Nachricht** (eine Meldung): Er sagt, was geschieht, ohne „leider“ und ohne „sollte“. Der zweite ist ein **Kommentar**: Er sagt, was davon zu halten ist, und begründet es.
+          Der erste Text ist eine **Nachricht** (eine Meldung): Er sagt, was geschieht, ohne „leider“ und ohne „sollte“. Der zweite ist ein **Kommentar**.
 
           Damit Leser folgen, nennt er zuerst in einem Satz den **Anlass** („Nun soll das Bad also an fünf Tagen dunkel bleiben.“) und dann seine **Position** („Wer das Bad unter der Woche schließt, spart an der falschen Stelle.“). Dann kommen die **Argumente**, steigernd, das stärkste zuletzt. Wer ein Gegenargument kennt, nennt es kurz und entkräftet es, denn die Leser denken es ohnehin: Ein Bad kostet Geld, aber Kinder, die nicht schwimmen können, kosten mehr. Am Ende steht ein **zugespitzter** Schluss, kurz, mit einem Bild oder Gegensatz („bevor das Wasser abgelassen ist“). Flach wäre „Deshalb bin ich dagegen“, und ein neues Argument gehört nicht mehr hinein.
 
@@ -131,9 +134,9 @@ blocks:
           - text: Wer jetzt schließt, spart am Ende am Schwimmenlernen.
             correct: true
             info: Er spitzt die Argumente zu.
-          - text: Man kann das so oder so sehen, beides hat etwas für sich.
+          - text: "Darum sollte die Stadt auch prüfen, wann die Turnhallen offen sind."
             correct: false
-            info: Er bezieht keine Position.
+            info: "Das eröffnet ein neues Thema."
       - type: vue-component
         component: SchreibfahrplanAnzeige
         props:

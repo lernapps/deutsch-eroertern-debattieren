@@ -36,7 +36,7 @@ Je Inhaltsseite in dieser Reihenfolge:
    das lernt (nicht „Hier lernst du …“).
 2. Abschnitt `einstieg`: ein Fund oder Rätsel, an dem man selbst etwas bemerkt (Titel benennt den Fund).
 3. Abschnitt `prinzip`: eine Erklärung im Fließtext, die diesen Fund erklärt, mit höchstens einem Merksatz. Keine zweite
-   Box mit demselben Inhalt. Tabelle nur als Wortvorrat, Definition nur für ein neues Fachwort, Bild nur, wenn es etwas
+   Box mit demselben Inhalt. Tabelle nur als Wortvorrat, Definition (füllt das Glossar) nur für ein neues Fachwort, der Fließtext sagt dann nicht dasselbe noch einmal; Bild nur, wenn es etwas
    zeigt, was der Text nicht kann.
 4. Abschnitt `ueben`: leicht zu schwer, begründen und anwenden.
 5. Offene Aufgabe (außer `muster` und `sichten`): Lage mit Adressat, abgedrucktes Material (ausgedacht), Urteil oder
@@ -101,6 +101,7 @@ und Zahlen sind erfunden und auf der Seite als erfunden gekennzeichnet. Echte Ta
 - Zitate auf anderen Seiten und in Musterlösungen wörtlich am Text prüfen; Zeilenangaben an der angezeigten Zählung.
 - Eine „richtige“ Zusammenfassung nennt nur, was im Gespräch wirklich gesagt wurde.
 - Falsche Antworten sind knapp daneben (schiefe Zusammenfassung, neues Argument im Schluss), nicht unhöflich oder absurd.
+- Mehrfachauswahl: die Zahl der richtigen Antworten wechselt (1 bis 3 von 4).
 - Die erste Erklärung eines Fundes steht in `prinzip`, nie als Lösungshinweis in der Frage davor.
 - Musterlösungen erfüllen jeden Punkt ihrer Checkliste und antworten genau auf die gestellte Frage.
 - Wer eine Lösung oder Frage ändert, prüft, ob die Aufgaben darüber noch zum selben Text passen.

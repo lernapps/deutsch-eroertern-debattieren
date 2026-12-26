@@ -26,13 +26,16 @@ blocks:
           - text: Hinter unserer Turnhalle liegt eine Fläche brach. Was spricht für einen Garten dort?
             correct: true
             info: Sie beginnt mit einem Anlass und endet mit der Frage.
-          - text: Erstens lernt man dort draußen Biologie, zweitens ist es dort ruhig.
+          - text: "An vielen Schulen gibt es Gärten, und bei uns ist Platz. Was ist ein Schulgarten?"
             correct: false
-            info: Das sind schon Argumente. Sie gehören in den Hauptteil.
+            info: "Der Anfang führt hin, aber die Frage am Ende ist nicht die gestellte."
   - type: section
     id: prinzip
     title: Hinführen, verbinden, abschließen
     blocks:
+      - type: definition
+        term: Überleitung
+        explanation: "Wörter oder ein Satz, die zeigen, wie das Nächste zum Vorigen steht, etwa „Außerdem“ oder „Dagegen“."
       - type: text
         text: |-
           Die gute Einleitung beginnt mit etwas, das die Leser kennen, und endet mit der Frage. Sie sagt noch nicht, wie du antwortest, sonst braucht niemand mehr weiterzulesen. Hinführen kannst du auf drei Wegen: über einen **Anlass** („Unser Hof ist in der Pause überfüllt.“), ein **aktuelles Ereignis** („Letzte Woche beriet die Schulkonferenz über den Hof.“) oder einen **Begriff**, den du erklärst („Ein Schulgarten ist ein Beet, das Klassen selbst pflegen.“). Danach kommt die Frage: „Was spricht für einen Garten?“

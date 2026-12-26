@@ -33,9 +33,12 @@ blocks:
     id: prinzip
     title: Brücken und Urteil
     blocks:
+      - type: definition
+        term: Abwägen
+        explanation: "Die Gewichte beider Seiten vergleichen und begründen, welches schwerer ist."
       - type: text
         text: |-
-          Der gute Schluss nennt **beide** Gewichte und sagt, warum eines schwerer ist: Schlaf wiegt mehr als ein freier Nachmittag, weil ohne ihn jeder Vormittag leidet. Das heißt **abwägen**. Dazu passt eine Bedingung: „Zwar wird der Nachmittag kürzer. Schwerer wiegt jedoch, dass viele morgens kaum lernen können. Deshalb sollte die Schule später beginnen, zunächst für ein Probehalbjahr.“
+          Der gute Schluss nennt **beide** Gewichte und sagt, warum eines schwerer ist: Schlaf wiegt mehr als ein freier Nachmittag, weil ohne ihn jeder Vormittag leidet. Erst das entscheidet. Dazu passt eine Bedingung: „Zwar wird der Nachmittag kürzer. Schwerer wiegt jedoch, dass viele morgens kaum lernen können. Deshalb sollte die Schule später beginnen, zunächst für ein Probehalbjahr.“
 
           Damit abgewogen werden kann, muss die Gegenseite vorher fair vorkommen, so, dass sie selbst zustimmen würde. „Manche wenden ein, ein späterer Beginn verkürze den Nachmittag“ ist fair. „Manche wollen bloß nicht, dass andere ausschlafen“ verspottet sie. Zwischen den Seiten baust du Brücken, die sagen, wie der nächste Satz zum vorigen steht.
       - type: table

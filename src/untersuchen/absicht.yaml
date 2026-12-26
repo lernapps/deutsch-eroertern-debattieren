@@ -33,6 +33,9 @@ blocks:
     id: prinzip
     title: Womit, wozu und wie
     blocks:
+      - type: definition
+        term: Rhetorische Frage
+        explanation: "Eine Frage, auf die keine Antwort erwartet wird, weil sie schon mitgemeint ist."
       - type: text
         text: |-
           „Immerhin“ fügt keine Tatsache hinzu, sagt aber, was du davon halten sollst: Es **wertet**, ebenso wie „nur“ oder „endlich“. Ein Text wirkt also auf drei Weisen, und für jede hast du eine Frage.
@@ -41,7 +44,7 @@ blocks:
 
           **Wozu schreibt die Person?** Sie will **informieren** (sachlich, ohne Wertung), **überzeugen** (These, Gründe, Antwort auf Einwände) oder **appellieren**, also dich zum Handeln bringen („Kommt!“). Ein Aufruf tut oft beides: Er nennt erst Gründe und fordert dann auf.
 
-          **Wie spricht sie dich an?** Mit **sprachlichen Mitteln**. Eine **rhetorische Frage** erwartet keine Antwort, eine **Wiederholung** hämmert einen Gedanken ein, die **Wir-Form** macht dich zum Beteiligten, eine **Aufforderung** („Kommt!“) spricht dich direkt an, und ein **wertendes Wort** wie „immerhin“ schiebt dir ein Urteil unter. Nenne immer Mittel, Zitat und Wirkung: „Mit ‚nimmt uns Unterricht‘ (Z. 7) im Text ‚Hitzefrei ist keine Lösung‘ macht die Verfasserin die Leser zu Betroffenen.“ „Der Text benutzt tolle Mittel“ sagt nichts.
+          **Wie spricht sie dich an?** Mit **sprachlichen Mitteln**. Eine **rhetorische Frage** lässt dich im Stillen antworten, eine **Wiederholung** hämmert einen Gedanken ein, die **Wir-Form** macht dich zum Beteiligten, eine **Aufforderung** („Kommt!“) spricht dich direkt an, und ein **wertendes Wort** wie „immerhin“ schiebt dir ein Urteil unter. Nenne immer Mittel, Zitat und Wirkung: „Mit ‚nimmt uns Unterricht‘ (Z. 7) im Text ‚Hitzefrei ist keine Lösung‘ macht die Verfasserin die Leser zu Betroffenen.“ „Der Text benutzt tolle Mittel“ sagt nichts.
   - type: section
     id: ueben
     title: Lesen und bestimmen
@@ -133,9 +136,9 @@ blocks:
           - text: Er will nur darüber berichten, dass es in der Halle harte Bänke gibt.
             correct: false
             info: Er fordert deutlich etwas.
-          - text: Er will prüfen, ob Sofas für die Halle überhaupt taugen.
+          - text: "Er will erklären, dass gebrauchte Sofas viele Jahre halten."
             correct: false
-            info: Ein Einwand wird nicht geprüft.
+            info: "Das ist nur einer der Gründe, mit denen er zum Abstimmen bewegen will."
       - type: single-choice
         id: abs-wirkung
         text: Welche Deutung der Wir-Form in Z. 2 passt?

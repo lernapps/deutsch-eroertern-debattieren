@@ -20,15 +20,15 @@ blocks:
         text: Über den Antrag wird debattiert. Welcher Antrag taugt?
         explanation: Der Antrag ist eine Ja-Nein-Frage über etwas, das man ändern kann.
         options:
-          - text: „Wie findet ihr unsere jetzige Mittagspause?“
+          - text: "„Was sollte sich an der Mittagspause ändern?“"
             correct: false
-            info: Darauf gibt es keine zwei Seiten.
+            info: "Darauf gibt es viele Antworten, aber keine zwei festen Seiten."
           - text: „Soll die Mittagspause länger werden?“
             correct: true
             info: Beide Antworten sind möglich.
-          - text: „Die Mittagspause hat 45 Minuten.“
+          - text: "„Soll in der Schule niemand beleidigt werden?“"
             correct: false
-            info: Das ist eine Tatsache.
+            info: "Das ist zwar eine Ja-Nein-Frage, aber kaum jemand würde Nein vertreten."
   - type: section
     id: prinzip
     title: Regeln und Runden
@@ -88,12 +88,12 @@ blocks:
           - text: Ich sammle Gründe für Nein und überlege Antworten auf die stärksten Gründe für Ja.
             correct: true
             info: So kann man auf die andere Seite eingehen.
-          - text: Ich sammle Gründe für Ja, weil ich die in der Debatte am besten vertreten kann.
+          - text: "Ich sammle Gründe für Nein und sage in der Aussprache offen, dass ich Ja richtig finde."
             correct: false
-            info: Die zugeloste Seite zählt, nicht die eigene Meinung.
-          - text: Ich lerne für Nein eine lange Rede auswendig und lese sie in jeder Runde wieder vor.
+            info: "Dann verlässt du die zugeloste Seite."
+          - text: "Ich sammle Gründe für Nein und lerne sie so, dass ich in jeder Runde dasselbe sage."
             correct: false
-            info: Dann kann man an nichts anknüpfen.
+            info: "Dann kannst du an nichts anknüpfen, was die andere Seite sagt."
       - type: single-choice
         id: de-bezug
         text: "Die Ja-Seite sagt: „Pausen erholen.“ Welche Antwort nimmt Bezug?"

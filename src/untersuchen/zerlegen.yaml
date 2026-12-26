@@ -56,9 +56,15 @@ blocks:
     id: prinzip
     title: Was tut der Satz für die These?
     blocks:
+      - type: definition
+        term: Entkräftung
+        explanation: "Die Antwort auf ein Gegenargument. Sie zeigt, warum es nicht trägt oder weniger wiegt."
+      - type: definition
+        term: These
+        explanation: "Die Behauptung oder Forderung, über die man streitet und die begründet werden muss."
       - type: text
         text: |-
-          R. Demir will, dass die Stadt Bäume pflanzt. Dieser Satz ist die **These**: Darüber streitet man, oft erkennst du sie an „sollte“ oder „muss“. Jeden anderen Satz fragst du, was er **für diese These tut**.
+          R. Demir will, dass die Stadt Bäume pflanzt. Dieser Satz ist die **These**, oft erkennst du sie an „sollte“ oder „muss“. Jeden anderen Satz fragst du, was er **für diese These tut**.
 
           Er kann sie stützen. Eine **Begründung** sagt, warum (Signal: „denn“, „weil“). Ein **Beispiel** erzählt einen einzelnen Fall („Gestern …“). Ein **Beleg** nennt, woher man etwas weiß, eine Zählung, Befragung oder Fachperson („laut …“). Er kann ihr auch widersprechen: Das **Gegenargument** nennt, was dagegen spricht („Manche sagen …“, „zwar“), und die **Entkräftung** antwortet darauf und zeigt, warum es nicht trägt („doch“, „aber“).
 
