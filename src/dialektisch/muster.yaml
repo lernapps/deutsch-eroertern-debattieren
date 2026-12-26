@@ -40,9 +40,12 @@ blocks:
     id: prinzip
     title: Sanduhr und Reißverschluss
     blocks:
+      - type: definition
+        term: Dialektische Erörterung
+        explanation: "Eine Erörterung, die Argumente beider Seiten prüft, Rede und Gegenrede, und dann entscheidet."
       - type: text
         text: |-
-          Eine Entscheidungsfrage („Sollen …?“) verlangt Rede und Gegenrede. So eine Erörterung heißt **dialektisch**. Entwurf 2 macht zwei Dinge richtig: Er lässt die Gegenseite zu Wort kommen, und er endet mit deinem stärksten Argument. Dafür gibt es zwei Muster.
+          Eine Entscheidungsfrage („Sollen …?“) verlangt Rede und Gegenrede. Das leistet die dialektische Erörterung. Entwurf 2 macht zwei Dinge richtig: Er lässt die Gegenseite zu Wort kommen, und er endet mit deinem stärksten Argument. Dafür gibt es zwei Muster.
 
           Bei der **Sanduhr** stehen erst alle Argumente der Gegenseite, vom stärksten zum schwächsten. Danach kommen deine, vom schwächsten zum stärksten. In der Mitte, an der engsten Stelle, liegen die leichten.
       - type: figure

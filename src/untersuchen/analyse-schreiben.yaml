@@ -47,13 +47,16 @@ blocks:
           - text: Eine eigene Meinung dazu, ob ein Sofa gut ist.
             correct: false
             info: Die Analyse untersucht, sie streitet nicht mit.
-          - text: Ein wörtliches Zitat aller Argumente.
-            correct: false
-            info: Die kommen knapp in den Hauptteil.
+          - text: "Der Titel, unter dem der Aufruf erschienen ist."
+            correct: true
+            info: "Mit dem Titel findet man den Text wieder."
   - type: section
     id: prinzip
     title: Der Bauplan der Analyse
     blocks:
+      - type: definition
+        term: Sachtextanalyse
+        explanation: "Ein Text, der untersucht, was ein Sachtext sagt, wie er aufgebaut ist und wie er wirken will."
       - type: text
         text: |-
           M. Haas fordert etwas, und wer den Text nicht kennt, braucht zuerst den Steckbrief. Deshalb nennt die **Einleitung** Autorin oder Autor, Titel, Textsorte, Quelle und Thema. Der **Hauptteil** führt dann durch den Text: zuerst knapp den Inhalt, ohne Wertung, danach den Aufbau und die Argumentation (These, Argumente, ihre Art, Einwände), dann die Sprache, jedes Mittel mit Zitat, Zeile und Wirkung. Der **Schluss** zieht ein Fazit, was der Text will und ob er es erreicht.

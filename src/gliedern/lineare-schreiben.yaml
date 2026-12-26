@@ -33,13 +33,16 @@ blocks:
     id: prinzip
     title: Vom Plan zum Absatz
     blocks:
+      - type: definition
+        term: Adressat
+        explanation: "Die Person oder Gruppe, die deinen Text lesen soll."
       - type: text
         text: |-
           „Ein Garten ist gut. Außerdem ist er schön. Vor allem ist er toll.“ Die Überleitungen stimmen, und trotzdem erfährst du nicht, **warum**. Ein Argument braucht eine **Begründung** (weil …) und ein **Beispiel** oder einen **Beleg**, an dem man es sieht. So wird aus „ist gut“ ein Absatz:
 
           „Vor allem aber hätten viele einen ruhigen Ort. Denn wer Stress hat, erholt sich im Grünen leichter. Eine Befragung an unserer Schule zeigt, dass jede zweite Person sich so einen Platz wünscht.“
 
-          Damit das bei jedem Argument gelingt, arbeitest du in vier Stationen: Du klärst, für wen du schreibst und wozu (dein **Adressat** ist, wer den Text liest), du planst mit der Gliederung, du schreibst und du überarbeitest. Alle Argumente antworten in dieselbe Richtung, weil die Frage nach Gründen fragt.
+          Damit das bei jedem Argument gelingt, arbeitest du in vier Stationen: Du klärst, für wen du schreibst und wozu (deinen Adressaten), du planst mit der Gliederung, du schreibst und du überarbeitest. Alle Argumente antworten in dieselbe Richtung, weil die Frage nach Gründen fragt.
       - type: vue-component
         component: SchreibfahrplanAnzeige
         props:
@@ -92,9 +95,9 @@ blocks:
           - text: Argumente sammeln, gewichten und gliedern.
             correct: true
             info: Das ist Station 2.
-          - text: Die Rechtschreibung des ganzen Textes prüfen.
-            correct: false
-            info: Geprüft wird, was schon dasteht.
+          - text: "Überlegen, ob die Frage nach einer Seite oder nach beiden verlangt."
+            correct: true
+            info: "Davon hängt ab, welche Argumente du überhaupt sammelst."
           - text: Den ersten Absatz schreiben und die Ordnung dabei finden.
             correct: false
             info: Ohne Plan steigt das Gewicht selten.
@@ -154,15 +157,15 @@ blocks:
           Was ist falsch?"
         explanation: In der linearen Erörterung antworten alle Argumente in dieselbe Richtung.
         options:
-          - text: „Vor allem aber“ darf in einer Erörterung nie vor einem Argument stehen.
+          - text: "„Vor allem aber“ darf nur vor dem ersten Argument stehen."
             correct: false
-            info: Vor dem stärksten Argument ist es richtig.
+            info: "Vor dem stärksten, also meist dem letzten, ist es richtig."
           - text: Das zweite Argument spricht dagegen und gehört nicht hinein.
             correct: true
             info: Gefragt sind Gründe dafür, dass der Garten sinnvoll ist.
-          - text: Die Überleitung gehört erst in den Schluss.
+          - text: "Dem zweiten Satz fehlt nur ein Beispiel, dann passt er."
             correct: false
-            info: Überleitungen verbinden die Argumente im Hauptteil.
+            info: "Auch mit Beispiel bliebe die Arbeit ein Grund dagegen."
   - type: section
     id: schreiben
     title: Deine Erörterung

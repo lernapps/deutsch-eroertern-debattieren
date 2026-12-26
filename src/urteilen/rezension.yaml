@@ -24,9 +24,9 @@ blocks:
           - text: B nennt ein Kriterium, einen Grund und eine Szene.
             correct: true
             info: So kann man das Urteil prüfen.
-          - text: B ist sachlicher, weil darin gar nicht gewertet wird.
+          - text: "B erzählt eine Szene, und eine Szene allein begründet schon jedes Urteil."
             correct: false
-            info: "B wertet durchaus: „Komisch“."
+            info: "Die Szene zählt, weil B auch sagt, woran es liegt: am Tempo."
           - text: B verrät mehr vom Ende und hilft so beim Wählen.
             correct: false
             info: Eine Szene ist nicht das Ende.
@@ -34,6 +34,9 @@ blocks:
     id: prinzip
     title: Kriterium, Begründung, Beispiel
     blocks:
+      - type: definition
+        term: Rezension
+        explanation: "Die Besprechung eines Werks, etwa eines Buchs oder Films, mit begründetem Urteil."
       - type: text
         text: |-
           Bei B weißt du, worauf geachtet wurde (ob der Film komisch ist), warum (sein Tempo) und wo man es sieht (die Tür). Genau das macht ein Urteil aus: ein **Kriterium** (worauf du schaust), eine **Begründung** (warum so) und ein **Beispiel** (wo man es merkt). Zum Beispiel: Die Sprache ist stark, weil die Sätze kurz sind, etwa beim ersten Brief. „Spannend“ allein ist noch kein Urteil.
@@ -118,9 +121,9 @@ blocks:
           - text: Spannend, weil vorn im Buch eine sehr genaue Karte der ganzen kleinen Insel abgedruckt ist.
             correct: false
             info: Die Karte gehört zur Gestaltung, sie macht nicht spannend.
-          - text: Ich habe es in zwei Tagen gelesen, mehr sage ich nicht.
+          - text: "Spannend, weil ich beim Lesen an sehr vielen Stellen richtig mitgefiebert habe."
             correct: false
-            info: Das Tempo begründet nichts.
+            info: "„Mitgefiebert“ sagt noch einmal „spannend“, nennt aber keinen Grund im Buch."
           - text: Spannend, weil man lange nicht weiß, wer die Briefe schreibt, etwa beim dritten Brief.
             correct: true
             info: Kriterium, Grund und Stelle.

@@ -41,11 +41,14 @@ blocks:
     title: Der Plan mit Nummern
     blocks:
       - type: definition
+        term: Gliederung
+        explanation: "Der Plan eines Textes. Jeder Teil bekommt eine Nummer und ein Stichwort."
+      - type: definition
         term: Erörterung
         explanation: Ein Text, der eine Frage mit Argumenten klärt, oft eine Streitfrage.
       - type: text
         text: |-
-          Plan A wirkt, weil er steigt. Deshalb schreibst du eine **numerische Gliederung**: Jeder Teil bekommt eine Nummer, dahinter stehen nur Stichworte.
+          Plan A wirkt, weil er steigt. Deshalb schreibst du eine **numerische Gliederung**, nur in Stichworten.
 
           Vorn steht **1**, die Einleitung mit dem Anlass (warum die Frage gerade aufkommt) und der Frage. **2** ist der Hauptteil. Seine Argumente sind Unterpunkte, 2.1, 2.2, 2.3, ohne Lücke, und das schwerste steht zuletzt. **3** ist der Schluss: deine Antwort und ein Ausblick, also was nun geschehen soll. Zwei Gedanken zu einem Argument werden 2.3.1 und 2.3.2, ein einzelner Unterpunkt steht nie.
 
@@ -65,21 +68,20 @@ blocks:
       - type: multiple-choice
         id: gl-form
         text: Welche Fragen beantwortest du mit einer linearen Erörterung?
-        explanation: W-Fragen und Sachfragen fragen nach Gründen oder Folgen in eine Richtung. Sollen-Fragen verlangen
-          eine Entscheidung.
+        explanation: Entscheidend ist nicht das erste Wort, sondern ob die Antworten in eine Richtung zeigen oder zwischen Seiten wählen.
         options:
           - text: Welche Folgen hat es, wenn Kinder lange am Bildschirm sitzen?
             correct: true
             info: Gefragt sind Folgen, also Antworten in eine Richtung.
-          - text: Sollen Kinder unter zwölf Jahren ein eigenes Handy haben?
+          - text: "Was ist besser für den Schulweg: das Fahrrad oder der Bus?"
             correct: false
-            info: Das ist eine Entscheidungsfrage. Du wägst Ja und Nein ab, also dialektisch.
+            info: "Die Frage beginnt mit „Was“, verlangt aber eine Entscheidung zwischen zwei Seiten."
           - text: Warum lesen manche Jugendliche immer weniger Bücher?
             correct: true
             info: Die Frage sucht Gründe. Du zählst sie nach Gewicht auf, ohne Gegenseite.
-          - text: Soll der Schulhof am Wochenende für alle offen sein?
-            correct: false
-            info: Hier musst du dich entscheiden und beide Seiten prüfen.
+          - text: "Wodurch wird eine Pause für viele richtig erholsam?"
+            correct: true
+            info: "Gefragt ist, was hilft. Alle Antworten zeigen in eine Richtung."
       - type: single-choice
         id: gl-regel
         text: Die Argumente sind schon steigernd geordnet. Welche Nummerierung hält die Regeln ein?

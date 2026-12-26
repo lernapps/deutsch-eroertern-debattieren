@@ -67,9 +67,9 @@ blocks:
           - text: Ein Vater schreibt, das Training falle „für viele“ weg (M3).
             correct: true
             info: Zitat in Anführungszeichen mit Quelle.
-          - text: Laut M4 fährt der letzte Bus um 15.45 Uhr.
-            correct: true
-            info: Wiedergabe mit Quelle.
+          - text: "Laut M4 fährt der letzte Schulbus um 15.55 Uhr."
+            correct: false
+            info: "Die Quelle steht da, aber die Zahl ist falsch: 15.55 Uhr wäre das Unterrichtsende."
           - text: Das Training im Verein fällt dann für viele Kinder weg.
             correct: false
             info: Aus M3 übernommen, aber keine Quelle.

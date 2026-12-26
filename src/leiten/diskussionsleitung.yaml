@@ -33,11 +33,14 @@ blocks:
     id: prinzip
     title: Fünf Aufgaben der Leitung
     blocks:
+      - type: definition
+        term: Offene Frage
+        explanation: "Eine Frage, auf die man nicht nur mit Ja oder Nein antworten kann."
       - type: text
         text: |-
           Sagt Samira „Ich finde Bänke auch am besten“, steht die Runde nicht mehr auf gleichem Boden: Wer anders denkt, muss nun auch gegen die Leitung reden. Deshalb hält die Leitung ihre Meinung zurück und kümmert sich um das Gespräch.
 
-          Sie **eröffnet** und nennt Thema, Zeit und wie man sich meldet („Heute geht es um die Pause, wir haben 20 Minuten. Wer etwas sagen will, hebt die Hand.“) und **erteilt das Wort** („Erst Lena, dann Tom.“), damit niemand übergangen wird. Stockt es oder läuft es im Kreis, **gibt sie Impulse**, am besten mit **offenen Fragen**, auf die man nicht nur mit Ja oder Nein antworten kann: „Wer sieht einen Nachteil, und welchen?“ Sie kann zuspitzen („Also Ruhe oder Sport?“) oder zurückführen („Zurück zur Pause.“). Sie **fasst zusammen**, so dass jede Person sich wiederfindet („Zwei sind dafür, offen ist das Geld.“), und am Ende **schließt sie ab** („Wir halten fest: …“).
+          Sie **eröffnet** und nennt Thema, Zeit und wie man sich meldet („Heute geht es um die Pause, wir haben 20 Minuten. Wer etwas sagen will, hebt die Hand.“) und **erteilt das Wort** („Erst Lena, dann Tom.“), damit niemand übergangen wird. Stockt es oder läuft es im Kreis, **gibt sie Impulse**, am besten mit **offenen Fragen**: „Wer sieht einen Nachteil, und welchen?“ Sie kann zuspitzen („Also Ruhe oder Sport?“) oder zurückführen („Zurück zur Pause.“). Sie **fasst zusammen**, so dass jede Person sich wiederfindet („Zwei sind dafür, offen ist das Geld.“), und am Ende **schließt sie ab** („Wir halten fest: …“).
 
           Greift jemand eine Person an, bremst die Leitung ruhig („Bitte keine Angriffe“) und fragt nach dem Argument.
 
