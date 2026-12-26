@@ -6,13 +6,15 @@ competencies:
 scope: "Eine Debatte: ein Antrag als Ja-Nein-Frage, zugeloste Seiten, gleiche Redezeit, drei Runden (Eröffnung,
   freie Aussprache, Schlussrunde). Keine Namen geschützter Formate."
 blocks:
+  - type: text
+    text: |
+      Eine Diskussion sucht gemeinsam eine Lösung. Manchmal sollt ihr aber zeigen, was für und was gegen etwas spricht, bevor alle abstimmen, etwa über eine längere Mittagspause. Dann debattiert ihr: Du vertrittst eine Seite, auch eine, die nicht deine ist.
   - type: section
     id: einstieg
-    title: Probier zuerst
+    title: Worüber kann man streiten?
     blocks:
       - type: text
-        text: Anders als in der Diskussion stehen die Seiten in der Debatte fest. Eine Debatte ist ein Gespräch mit
-          Regeln. Die Seiten werden zugelost, auch wenn du privat anders denkst. Danach kennst du Ablauf und Regeln.
+        text: "Die Schülervertretung will debattieren. Drei Leute schlagen ein Thema vor."
       - type: single-choice
         id: de-start
         text: Über den **Antrag** wird debattiert. Welcher Antrag taugt?
@@ -31,37 +33,16 @@ blocks:
     id: prinzip
     title: Regeln und Runden
     blocks:
-      - type: table
-        caption: So läuft eine Debatte
-        header:
-          - Runde
-          - Redezeit und Inhalt
-        rowHeaders: true
-        rows:
-          - - Eröffnung
-            - 2 Minuten · jede Person stellt ihre Seite mit einem Argument vor
-          - - freie Aussprache
-            - zusammen 8 Minuten · kurze Beiträge, die anknüpfen
-          - - Schlussrunde
-            - 1 Minute · jede Person bilanziert, nichts Neues
-      - type: note
-        title: Regeln
-        blocks:
-          - type: text
-            text: |-
-              - Die Seiten werden zugelost, und du bleibst bei deiner.
-              - Beide Seiten reden gleich lang. Ist die Zeit um, klingelt eine Glocke.
-              - Du sprichst nur, wenn du das Wort hast.
-              - Du greifst Argumente an, nicht Menschen.
-              - Nach der Schlussrunde wird abgestimmt.
-      - type: example
-        title: Eine Eröffnung
-        blocks:
-          - type: text
-            text:
-              "„Unser Antrag: Die Pause soll länger werden. **Wir sagen Ja**, weil man dann in Ruhe essen kann (Begründung).
-              Wer in der Schlange steht, hat heute oft nur fünf Minuten am Tisch (Beispiel). Darum bitten wir um eure
-              Stimme.“"
+      - type: definition
+        term: Antrag
+        explanation: Die Ja-Nein-Frage, über die debattiert und am Ende abgestimmt wird.
+      - type: text
+        text: |-
+          Ein Antrag braucht zwei mögliche Antworten, sonst gibt es keine Seiten. Die Seiten werden **zugelost**, und du bleibst bei deiner, auch wenn du privat anders denkst. So hörst du, wie gut die andere Seite ist.
+
+          Die Debatte hat drei Runden. In der **Eröffnung** hat jede Person zwei Minuten und stellt ihre Seite mit einem Argument vor, etwa: „Unser Antrag: Die Pause soll länger werden. Wir sagen Ja, weil man dann in Ruhe essen kann. Wer in der Schlange steht, hat heute oft nur fünf Minuten am Tisch. Darum bitten wir um eure Stimme.“ In der **freien Aussprache** von zusammen acht Minuten knüpfen kurze Beiträge an das Gesagte an: erst wiedergeben, dann antworten. In der **Schlussrunde** hat jede Person eine Minute und zieht Bilanz, ohne Neues, denn darauf könnte niemand mehr antworten.
+
+          Damit das fair bleibt, reden beide Seiten gleich lang, eine Glocke zeigt das Ende, du sprichst nur, wenn du das Wort hast, und du greifst **Argumente** an, nicht Menschen. **Merke: Feste Seite, gleiche Zeit, Angriff nur auf Argumente.**
   - type: section
     id: ueben
     title: Üben
@@ -147,18 +128,22 @@ blocks:
     blocks:
       - type: open-task
         id: de-offen
-        task: Schreib zum Antrag „Soll es freitags keine Hausaufgaben geben?“ eine Eröffnungsrede für die Ja-Seite,
-          eine Antwort auf das Gegenargument „Dann lernt man weniger“ und eine kurze Schlussrede.
+        task: |-
+          Antrag: „Soll es freitags keine Hausaufgaben geben?“ Du hast die Ja-Seite. Die Gegenseite hat eröffnet:
+
+          „Wir sagen Nein. Wer freitags nichts übt, hat am Montag alles vergessen. Und viele machen ihre Aufgaben gern am Freitag, damit das Wochenende frei bleibt.“
+
+          Schreib deine Antwort auf **beide** Punkte und deine Schlussrede.
         points:
-          - text: Die Eröffnung nennt Antrag, Seite und ein Argument mit Beispiel.
+          - text: "Ich habe beide Punkte der Gegenseite richtig wiedergegeben: Vergessen bis Montag und das freie Wochenende."
             source: /leiten/debatte/#prinzip
-          - text: Die Antwort gibt das Gegenargument wieder und entkräftet es.
+          - text: "Auf das Vergessen antworte ich mit einem Grund, etwa: Geübt werden kann am Freitag im Unterricht."
             source: /leiten/debatte/#prinzip
-          - text: Die Schlussrede bilanziert ohne neues Argument.
+          - text: Auf das freie Wochenende antworte ich, dass ohne Hausaufgaben ohnehin das ganze Wochenende frei ist.
+            source: /leiten/debatte/#prinzip
+          - text: Meine Schlussrede sagt, welches Argument stehen geblieben ist, und bringt nichts Neues.
             source: /leiten/debatte/#prinzip
         solution: |-
-          Eröffnung: „Unser Antrag: Freitags soll es keine Hausaufgaben geben. Wir sagen Ja, weil Erholung beim Lernen hilft. Nach fünf Schultagen ist der Kopf voll, und wer dann noch übt, behält wenig. Wer am Freitagabend noch Aufgaben erledigt, beginnt das Wochenende zum Beispiel erst am Samstag. Ihr werdet sagen, Üben sei nötig. Das stimmt, aber dafür gibt es vier andere Tage. Darum bitten wir um eure Stimme.“
+          Antwort: „Ihr sagt, man vergesse bis Montag alles. Geübt werden kann aber am Freitag im Unterricht, wo jemand helfen kann. Und ihr sagt, viele erledigten die Aufgaben freitags, um das Wochenende frei zu haben. Ohne Hausaufgaben ist es schon am Freitagmittag frei, ohne dass jemand erst noch arbeiten muss.“
 
-          Antwort: „Ihr sagt, dann lerne man weniger. Geübt werden kann aber am Freitag im Unterricht, wo jemand helfen kann.“
-
-          Schluss: „In der Aussprache ging es vor allem um das Üben. Darauf haben wir eine Antwort gegeben: Es findet im Unterricht statt. Unser Argument der Erholung blieb unbeantwortet. Deshalb bleiben wir bei Ja.“
+          Schluss: „Ihr hattet zwei Punkte, das Vergessen und das freie Wochenende. Für das erste haben wir den Unterricht genannt, das zweite spricht sogar für uns. Stehen bleibt unser Ziel: ein Wochenende zum Erholen. Darum sagen wir Ja.“

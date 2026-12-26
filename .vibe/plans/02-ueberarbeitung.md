@@ -144,8 +144,8 @@ Checkliste (siehe „Notes“). Sie ersetzen Tabellen und Merke-Boxen, die dasse
 - [x] Dialektisch: muster, abwaegen-schreiben nach Nachtrag 7
 - [x] Gliedern: gliederung, einleitung-schluss, lineare-schreiben nach Nachtrag 7 (oben versehentlich vor der Arbeit abgehakt)
 - [x] Material: sichten, aus-material-schreiben nach Nachtrag 7
-- [ ] Untersuchen: zerlegen, absicht, analyse-schreiben nach Nachtrag 7, Klassenstufen aus Texten
-- [ ] Urteilen: kommentar, rezension nach Nachtrag 7
+- [x] Untersuchen: zerlegen, absicht, analyse-schreiben nach Nachtrag 7, Klassenstufen aus Texten
+- [x] Urteilen: kommentar, rezension nach Nachtrag 7
 - [ ] Leiten: diskussionsleitung, debatte nach Nachtrag 7, Klassenstufe aus Szene; Startseite
 <!-- tasks: slices (6 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
