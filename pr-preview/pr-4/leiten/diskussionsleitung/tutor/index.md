@@ -59,7 +59,7 @@ Sie **eröffnet** und nennt Thema, Zeit und wie man sich meldet („Heute geht e
 
 Greift jemand eine Person an, bremst die Leitung ruhig („Bitte keine Angriffe“) und fragt nach dem Argument.
 
-**Merke: Die Leitung ordnet das Gespräch, sie redet nicht mit.**
+**Merke: Die Leitung ordnet das Gespräch, sie ergreift nicht Partei.**
 
 ### Üben
 

@@ -45,9 +45,9 @@ Vom Plan zum Text und die Checkliste zum Überarbeiten.
 
 Einleitung, Überleitungen und Schluss kannst du. Nun sollst du alles am Stück schreiben, zum Beispiel an den Förderverein, der Geld für eine neue Idee an eurer Schule vergibt. Wer dann nur Behauptungen aneinanderreiht, überzeugt niemanden.
 
-### Drei Sätze, die nichts beweisen
+### Drei Sätze an die Schulleitung
 
-Lies diese Zeilen an die Schulleitung (ausgedacht). Sie haben Überleitungen und klingen wie ein Argument.
+Lies diese Zeilen an die Schulleitung (ausgedacht).
 
 - Aufgabe `ls-check1` (unten)
 
@@ -180,13 +180,13 @@ Interaktiv: Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schr
 
 ### Aufgabe ls-offen
 
-- Aufgabe: Der Förderverein vergibt 200 Euro für eine Idee an eurer Schule. Du willst eine Bücherecke in der Pausenhalle. Auf deinem Zettel stehen Notizen (ausgedacht): - „Die Ecke sieht jetzt kahl aus, dort stehen nur zwei Mülleimer.“ - „An Regentagen ist es in der Halle laut und voll.“ - „In unserer Befragung hatten 6 von 28 zu Hause fast keine Bücher.“ - „Regale müsste jemand aufbauen.“ Schreib dem Förderverein eine lineare Erörterung zur Frage „Warum lohnt sich eine Bücherecke in der Pausenhalle?“ mit Einleitung, drei Argumenten und Schluss. Eine Notiz gehört nicht hinein.
+- Aufgabe: Der Förderverein vergibt 200 Euro für eine Idee an eurer Schule. Du willst eine Bücherecke in der Pausenhalle. Auf deinem Zettel stehen Notizen (ausgedacht): - „Die Ecke sieht jetzt kahl aus, dort stehen nur zwei Mülleimer.“ - „An Regentagen wissen viele in der Pause nicht, wohin: In der Halle gibt es nichts zu tun.“ - „In unserer Befragung hatten 6 von 28 zu Hause fast keine Bücher.“ - „Regale müsste jemand aufbauen.“ Schreib dem Förderverein eine lineare Erörterung zur Frage „Warum lohnt sich eine Bücherecke in der Pausenhalle?“ mit Einleitung, drei Argumenten und Schluss. Eine Notiz gehört nicht hinein.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Die Notiz über die Regale habe ich weggelassen, weil sie nicht sagt, warum sich die Ecke lohnt. Quelle: [/gliedern/lineare-schreiben/#prinzip](../../../gliedern/lineare-schreiben/#prinzip)
-  - P2 (Inhalt) Aus jeder der anderen drei Notizen ist ein Absatz mit Begründung geworden, die sagt, was die Ecke ändert (gemütlicher, ruhiger, Bücher für alle). Quelle: [/gliedern/lineare-schreiben/#prinzip](../../../gliedern/lineare-schreiben/#prinzip)
+  - P2 (Inhalt) Aus jeder der anderen drei Notizen ist ein Absatz mit Begründung geworden, die sagt, was die Ecke ändert (gemütlicher, etwas zu tun an Regentagen, Bücher für alle). Quelle: [/gliedern/lineare-schreiben/#prinzip](../../../gliedern/lineare-schreiben/#prinzip)
   - P3 (Inhalt) Die Zahl 6 von 28 steht ganz zuletzt und zeigt, dass es um gleiche Chancen geht. Quelle: [/gliedern/gliederung/#prinzip](../../../gliedern/gliederung/#prinzip)
   - P4 (Inhalt) Der Schluss antwortet auf die Frage und sagt, was der Förderverein tun soll. Quelle: [/gliedern/einleitung-schluss/#prinzip](../../../gliedern/einleitung-schluss/#prinzip)
-- Musterantwort: [Einleitung] In unserer Pausenhalle steht eine Ecke leer. Warum lohnt sich dort eine Bücherecke? [2.1] Zunächst sähe die Halle gemütlicher aus, weil Regale und Sitzkissen die kahle Ecke füllen. Heute stehen dort nur zwei Mülleimer. [2.2] Außerdem gäbe es einen ruhigen Platz, weil man beim Lesen leise ist. An Regentagen, wenn die Halle laut und voll ist, könnte man sich dorthin zurückziehen. [2.3] Vor allem aber kämen alle an Bücher, und das gibt gleiche Chancen. In unserer Befragung hatten 6 von 28 zu Hause fast keine. [Schluss] Die Ecke lohnt sich also, weil sie vor allem gleiche Chancen schafft. Bitte bezahlen Sie von den 200 Euro ein erstes Regal.
+- Musterantwort: [Einleitung] In unserer Pausenhalle steht eine Ecke leer. Warum lohnt sich dort eine Bücherecke? [2.1] Zunächst sähe die Halle gemütlicher aus, weil Regale und Sitzkissen die kahle Ecke füllen. Heute stehen dort nur zwei Mülleimer. [2.2] Außerdem hätten viele an Regentagen etwas zu tun, weil sie sich dort ein Buch nehmen könnten, statt ziellos in der Halle zu stehen. [2.3] Vor allem aber kämen alle an Bücher, und das gibt gleiche Chancen. In unserer Befragung hatten 6 von 28 zu Hause fast keine. [Schluss] Die Ecke lohnt sich also, weil sie vor allem gleiche Chancen schafft. Bitte bezahlen Sie von den 200 Euro ein erstes Regal.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ls-offen](../?via=tutor#ls-offen)

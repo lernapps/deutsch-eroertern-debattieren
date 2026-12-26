@@ -89,12 +89,6 @@ Neues Materialpaket: Soll die Schule einen Wasserspender aufstellen? (alles erfu
 - N4 Schulärztin Dr. Aydın, Gespräch | „Wer zu wenig trinkt, bekommt leichter Kopfschmerzen und passt schlechter auf.“
 - N5 Aushang des Kiosks | Eine Flasche Wasser kostet 80 Cent.
 
-N1 als Zahlen: Was haben 120 Kinder in der Pause zu trinken? (erfunden):
-- Getränk | Kinder
-- nichts | 45
-- Süßgetränk | 30
-- Wasser oder Tee | 45
-
 - Aufgabe `am-offen` (unten)
 
 ### Aufgabe am-start
@@ -103,7 +97,7 @@ N1 als Zahlen: Was haben 120 Kinder in der Pause zu trinken? (erfunden):
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Laut M2 kann man sich nach Bewegung in der Pause besser konzentrieren. – Eigene Worte, gleicher Inhalt, Quelle genannt.
-  - ✗ Wer sich mittags bewegt, kann sich danach besser konzentrieren. – Das ist wörtlich übernommen, ohne Zeichen und Quelle.
+  - ✗ Wer sich mittags bewegt, kann sich danach besser konzentrieren. – Das ist fast wörtlich übernommen, ohne Zeichen und Quelle.
   - ✗ Laut M2 konzentriert sich jeder besser, der eine längere Pause hat. – Die Bedingung „rausgeht und sich bewegt“ fehlt.
 - Lösung: Laut M2 kann man sich nach Bewegung in der Pause besser konzentrieren.
 - Erklärung: Wiedergabe heißt: eigene Worte, gleicher Inhalt, Quelle vorne.
@@ -175,6 +169,6 @@ N1 als Zahlen: Was haben 120 Kinder in der Pause zu trinken? (erfunden):
   - P2 (Inhalt) Ich habe 45 ohne Getränk und 30 mit Süßgetränk von 120 richtig wiedergegeben und mit dem Trinken und Aufpassen aus N4 verbunden. Quelle: [/material/sichten/#prinzip](../../../material/sichten/#prinzip)
   - P3 (Inhalt) Ich habe die Kosten (N3) oder das Reinigen (N2) als Einwand genannt und gesagt, warum er mein Urteil nicht kippt. Quelle: [/material/sichten/#prinzip](../../../material/sichten/#prinzip)
   - P4 (Inhalt) Bei jedem Beleg steht N1 bis N5, und man sieht, welcher Satz mein Urteil ist. Quelle: [/material/aus-material-schreiben/#prinzip](../../../material/aus-material-schreiben/#prinzip)
-- Musterantwort: Sie schreiben, wer Durst habe, gehe zum Kiosk. Dort kostet eine Flasche Wasser aber 80 Cent (N5). In der Zählung hatten 45 von 120 Kindern nichts dabei und 30 ein Süßgetränk (N1), das sind zusammen mehr als die Hälfte. Die Schulärztin erklärt, wer zu wenig trinke, bekomme leichter Kopfschmerzen und passe schlechter auf (N4). Es stimmt, dass der Spender 40 Euro im Monat kostet (N3) und jede Woche gereinigt werden muss (N2). Schwerer wiegt für mich trotzdem die Gesundheit, weil sie das Lernen jeden Tag betrifft, während sich die Reinigung einteilen lässt. Deshalb bin ich für den Spender, sobald feststeht, wer ihn jede Woche putzt.
+- Musterantwort: Sie schreiben, wer Durst habe, gehe zum Kiosk. Dort kostet eine Flasche Wasser aber 80 Cent (N5), und das kann nicht jeder jeden Tag bezahlen. In der Zählung hatten 45 von 120 Kindern nichts dabei und 30 ein Süßgetränk (N1), das sind zusammen mehr als die Hälfte. Die Schulärztin erklärt, wer zu wenig trinke, bekomme leichter Kopfschmerzen und passe schlechter auf (N4). Es stimmt, dass der Spender 40 Euro im Monat kostet (N3) und jede Woche gereinigt werden muss (N2). Schwerer wiegt für mich trotzdem die Gesundheit, weil sie das Lernen jeden Tag betrifft, während sich die Reinigung einteilen lässt. Deshalb bin ich für den Spender, sobald feststeht, wer ihn jede Woche putzt.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#am-offen](../?via=tutor#am-offen)

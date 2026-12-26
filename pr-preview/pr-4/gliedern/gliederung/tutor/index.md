@@ -43,15 +43,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Eine Erörterung mit einer numerischen Gliederung planen.
 
-Du kannst Argumente nach Gewicht ordnen. Willst du aber der Schulleitung in einem längeren Text erklären, warum ein Schulgarten sinnvoll ist, verlierst du beim Schreiben schnell den Faden: Was kommt wann, und was gehört zusammen? Dafür machst du vorher einen Plan mit Nummern.
+Argumente ordnen kannst du. Erklärst du aber der Schulleitung in einem langen Text, warum ein Schulgarten sinnvoll ist, verlierst du leicht den Faden. Dafür machst du vorher einen Plan mit Nummern.
 
 ### Zweimal dieselben Gründe
 
 **Beispiel: Zwei Pläne für denselben Text (ausgedacht)**
 
-**Plan A:** Viele fänden den Schulhof schöner. Einige hätten ein neues Hobby. Acht Klassen würden dort jede Woche Biologie lernen.
+**Plan A:** Viele fänden den Schulhof schöner. Einige hätten ein neues Hobby. Wer gestresst ist, käme dort zur Ruhe und bliebe gesünder.
 
-**Plan B:** Acht Klassen würden dort jede Woche Biologie lernen. Viele fänden den Schulhof schöner. Einige hätten ein neues Hobby.
+**Plan B:** Wer gestresst ist, käme dort zur Ruhe und bliebe gesünder. Viele fänden den Schulhof schöner. Einige hätten ein neues Hobby.
 
 - Aufgabe `gl-start` (unten)
 
@@ -65,7 +65,7 @@ Vorn steht **1**, die Einleitung mit dem Anlass (warum die Frage gerade aufkommt
 
 Was wiegt schwer? Zuerst zählt, wie ernst die Folge ist, etwa für Gesundheit, Sicherheit, gleiche Chancen oder das Lernen: Das ist schwer. Mittel ist, was den Alltag spürbar ändert, ohne ernsten Schaden. Leicht ist, was nur Geschmack oder Bequemlichkeit betrifft. Viele Betroffene und ein Beleg (eine Zählung, Befragung oder Fachperson) machen ein Argument stärker, ersetzen aber keine ernste Folge.
 
-So geht die **lineare** Erörterung. Ob sie passt, verrät die Frage: „Warum ist ein Schulgarten sinnvoll?“ fragt nach Gründen, alle Antworten zeigen in dieselbe Richtung. „Soll die Schule einen Garten anlegen?“ verlangt Ja oder Nein und deshalb beide Seiten. Das ist die dialektische Erörterung.
+Ob eine **lineare** Erörterung passt, verrät die Frage: „Warum ist ein Schulgarten sinnvoll?“ fragt nach Gründen, alle Antworten zeigen in eine Richtung. „Soll die Schule einen Garten anlegen?“ verlangt Ja oder Nein und deshalb beide Seiten. Das ist die dialektische Erörterung.
 
 **Merke: Gliedern heißt nummerieren, und im Hauptteil steigt das Gewicht.**
 
@@ -92,7 +92,7 @@ Jetzt drei Argumente. Frag bei jedem: Wie ernst ist die Folge? Wie viele betriff
 - Aufgabe: Warum hat die Schulleitung nach Plan A mehr Grund, zuzustimmen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Plan A endet mit dem Grund, bei dem am meisten auf dem Spiel steht. – Was zuletzt kommt, bleibt im Kopf, und hier ist es das Lernen.
+  - ✓ Plan A endet mit dem Grund, bei dem am meisten auf dem Spiel steht. – Was zuletzt kommt, bleibt im Kopf, und hier ist es die Gesundheit.
   - ✗ Plan A beginnt mit dem Grund, dem die meisten Leute zustimmen. – Wie viele zustimmen, sagt wenig darüber, wie ernst die Folge ist.
   - ✗ Plan A nennt seine Gründe genauer und mit mehr Zahlen als B. – Die drei Sätze sind in beiden Plänen Wort für Wort gleich.
 - Lösung: Plan A endet mit dem Grund, bei dem am meisten auf dem Spiel steht.
@@ -221,13 +221,13 @@ Jetzt drei Argumente. Frag bei jedem: Wie ernst ist die Folge? Wie viele betriff
 
 ### Aufgabe gl-eigen
 
-- Aufgabe: Du bist in der Schülervertretung. Die Schulleitung fragt: „Warum sollte die Schulbibliothek in der Mittagspause öffnen? Schickt mir bis Freitag eure Gliederung.“ An der Pinnwand hängen Zettel (ausgedacht): - **A:** „Die Stühle dort sind bequemer als im Flur.“ - **B:** „Wer zu Hause keinen ruhigen Schreibtisch hat, könnte dort arbeiten. Bei unserer Befragung war das jede fünfte Person.“ - **C:** „Mittags bräuchte man eine Aufsicht, die kostet Zeit.“ - **D:** „Man könnte dort in Lexika nachschlagen.“ - **E:** „Ältere Jugendliche könnten dort bei Hausaufgaben helfen.“ Schreib die Gliederung für die Schulleitung. Nicht jeder Zettel passt, und zwei Zettel gehören zusammen unter einen Punkt. Schreib darunter einen Satz, warum dein letztes Argument am schwersten wiegt.
+- Aufgabe: Du bist in der Schülervertretung. Die Schulleitung fragt: „Warum sollte die Schulbibliothek in der Mittagspause öffnen? Schickt mir bis Freitag eure Gliederung.“ An der Pinnwand hängen Zettel (ausgedacht): - **A:** „Die Stühle dort sind bequemer als im Flur.“ - **B:** „Wer zu Hause keinen ruhigen Schreibtisch hat, könnte dort arbeiten. Bei unserer Befragung war das jede fünfte Person.“ - **C:** „Mittags bräuchte man eine Aufsicht, die kostet Zeit.“ - **D:** „Man könnte dort in Lexika nachschlagen.“ - **E:** „Beim Nachschlagen könnte man dort Ältere fragen, wenn man etwas nicht versteht.“ Schreib die Gliederung für die Schulleitung. Nicht jeder Zettel passt, und zwei Zettel gehören zusammen unter einen Punkt. Schreib darunter einen Satz, warum dein letztes Argument am schwersten wiegt.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Zettel C steht nicht unter meinen Argumenten, weil er gegen das Öffnen spricht und die Frage nur nach Gründen dafür fragt. Quelle: [/gliedern/gliederung/#prinzip](../../../gliedern/gliederung/#prinzip)
   - P2 (Inhalt) D und E stehen als zwei Unterpunkte unter einem gemeinsamen Argument, etwa „Hilfe beim Lernen“. Quelle: [/gliedern/gliederung/#prinzip](../../../gliedern/gliederung/#prinzip)
   - P3 (Inhalt) A steht vor der Lernhilfe (D und E), und B steht ganz zuletzt. Quelle: [/gliedern/gliederung/#prinzip](../../../gliedern/gliederung/#prinzip)
   - P4 (Inhalt) Bei B habe ich gesagt, dass es um gleiche Chancen geht: Manche haben sonst keinen Ort zum Arbeiten. Quelle: [/gliedern/gliederung/#prinzip](../../../gliedern/gliederung/#prinzip)
-- Musterantwort: **1** Anlass: Bibliothek mittags zu. Frage: Warum sollte sie öffnen? **2** Gründe dafür - **2.1** bequemere Plätze als im Flur - **2.2** Hilfe beim Lernen - **2.2.1** Nachschlagen in Lexika - **2.2.2** Ältere helfen bei Hausaufgaben - **2.3** ruhiger Arbeitsplatz für alle, die zu Hause keinen haben (jede fünfte Person) **3** Antwort: Öffnen lohnt sich vor allem für Kinder ohne Schreibtisch. Ausblick: Aufsicht klären. B wiegt am schwersten, weil es um gleiche Chancen geht. C kommt nicht hinein, weil er gegen das Öffnen spricht.
+- Musterantwort: **1** Anlass: Bibliothek mittags zu. Frage: Warum sollte sie öffnen? **2** Gründe dafür - **2.1** bequemere Plätze als im Flur - **2.2** Hilfe beim Lernen - **2.2.1** Nachschlagen in Lexika - **2.2.2** Ältere erklären, was man nicht versteht - **2.3** ruhiger Arbeitsplatz für alle, die zu Hause keinen haben (jede fünfte Person) **3** Antwort: Öffnen lohnt sich vor allem für Kinder ohne Schreibtisch. Ausblick: Aufsicht klären. B wiegt am schwersten, weil es um gleiche Chancen geht. C kommt nicht hinein, weil er gegen das Öffnen spricht.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#gl-eigen](../?via=tutor#gl-eigen)

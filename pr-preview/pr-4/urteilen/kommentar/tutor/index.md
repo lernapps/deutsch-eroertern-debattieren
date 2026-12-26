@@ -57,7 +57,7 @@ Interaktiv: Stadt will Hallenbad nur noch am Wochenende öffnen Am Dienstag hat 
 
 Der erste Text ist eine **Nachricht** (eine Meldung): Er sagt, was geschieht, ohne „leider“ und ohne „sollte“. Der zweite ist ein **Kommentar**: Er sagt, was davon zu halten ist, und begründet es.
 
-Damit Leser folgen, nennt er zuerst in einem Satz den **Anlass** („Das Hallenbad soll ab März werktags schließen.“) und dann seine **Position** („Wer so spart, spart an der falschen Stelle.“). Dann kommen die **Argumente**, steigernd, das stärkste zuletzt. Wer ein Gegenargument kennt, nennt es kurz und entkräftet es, denn die Leser denken es ohnehin: Ein Bad kostet Geld, aber Kinder, die nicht schwimmen können, kosten mehr. Am Ende steht ein **zugespitzter** Schluss, kurz, mit einem Bild oder Gegensatz („bevor das Wasser abgelassen ist“). Flach wäre „Deshalb bin ich dagegen“, und ein neues Argument gehört nicht mehr hinein.
+Damit Leser folgen, nennt er zuerst in einem Satz den **Anlass** („Nun soll das Bad also an fünf Tagen dunkel bleiben.“) und dann seine **Position** („Wer das Bad unter der Woche schließt, spart an der falschen Stelle.“). Dann kommen die **Argumente**, steigernd, das stärkste zuletzt. Wer ein Gegenargument kennt, nennt es kurz und entkräftet es, denn die Leser denken es ohnehin: Ein Bad kostet Geld, aber Kinder, die nicht schwimmen können, kosten mehr. Am Ende steht ein **zugespitzter** Schluss, kurz, mit einem Bild oder Gegensatz („bevor das Wasser abgelassen ist“). Flach wäre „Deshalb bin ich dagegen“, und ein neues Argument gehört nicht mehr hinein.
 
 **Merke: In der Meldung berichtest du, im Kommentar beziehst du Position und begründest sie.**
 

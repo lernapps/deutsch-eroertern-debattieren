@@ -59,7 +59,7 @@ Im Hauptteil darf der Leser nicht raten, wie ein Argument zum vorigen steht. Des
 
 Der Schluss beantwortet die Frage und blickt nach vorn: „Ein Garten ist also sinnvoll, vor allem weil er Ruhe für viele schafft. Im Frühjahr könnte ein Probebeet den Anfang machen.“ Ein neues Argument gehört nicht hinein, weil du es nicht mehr begründen kannst.
 
-**Merke: Die Einleitung fragt, der Schluss antwortet, und Neues gehört in keinen von beiden.**
+**Merke: Die Einleitung fragt, der Schluss antwortet, und Argumente stehen nur dazwischen.**
 
 ### Selbst üben
 

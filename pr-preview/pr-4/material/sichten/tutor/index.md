@@ -63,7 +63,9 @@ Die 82 von 200 sind nicht falsch, sie zeigen nur etwas anderes. Geh deshalb bei 
 
 Manches Material gehört zum Thema, stützt aber keine Seite, etwa ein Aushang darüber, wann es in der Mensa warmes Essen gibt. Und frag, wer spricht: Eine Umfrage zählt viele Antworten, ein Leserbrief ist eine einzige Stimme. Er zeigt, dass jemand eine Sorge hat, aber nicht, wie viele betroffen sind.
 
-**Merke: Zu jedem Beleg gehört die Quelle, etwa „M2“, sonst kann niemand nachsehen.**
+Schreib zu jedem Beleg die Quelle, etwa „M2“, sonst kann niemand nachsehen.
+
+**Merke: Ein Beleg zählt nur, wenn er genau deine Begründung stützt.**
 
 ### Belege zuordnen und prüfen
 

@@ -55,7 +55,7 @@ Die Schülervertretung will debattieren. Drei Leute schlagen ein Thema vor.
 
 - **Antrag**: Der Vorschlag, über den debattiert und abgestimmt wird, gestellt als Ja-Nein-Frage: „Soll …?“
 
-Ein Antrag braucht zwei mögliche Antworten, sonst gibt es keine Seiten. Die Seiten werden **zugelost**, und du bleibst bei deiner, auch wenn du privat anders denkst. So hörst du, wie gut die andere Seite ist.
+Ein Antrag braucht zwei mögliche Antworten, sonst gibt es keine Seiten. Die Seiten werden **zugelost**, und du bleibst bei deiner, auch wenn du privat anders denkst. So lernst du, auch eine Sicht zu vertreten, die nicht deine ist.
 
 Die Debatte hat drei Runden. In der **Eröffnung** hat jede Person zwei Minuten und stellt ihre Seite mit einem Argument vor, etwa: „Unser Antrag: Soll die Pause länger werden? Wir sagen Ja, weil man dann in Ruhe essen kann. Wer in der Schlange steht, hat heute oft nur fünf Minuten am Tisch. Darum bitten wir um eure Stimme.“ In der **freien Aussprache** von zusammen acht Minuten knüpfen kurze Beiträge an das Gesagte an: erst wiedergeben, dann antworten. In der **Schlussrunde** hat jede Person eine Minute und zieht Bilanz, ohne Neues, denn darauf könnte niemand mehr antworten.
 
@@ -79,7 +79,7 @@ Damit das fair bleibt, reden beide Seiten gleich lang, eine Glocke zeigt das End
 
 ### Aufgabe de-start
 
-- Aufgabe: Über den **Antrag** wird debattiert. Welcher Antrag taugt?
+- Aufgabe: Über den Antrag wird debattiert. Welcher Antrag taugt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Wie findet ihr unsere jetzige Mittagspause?“ – Darauf gibt es keine zwei Seiten.

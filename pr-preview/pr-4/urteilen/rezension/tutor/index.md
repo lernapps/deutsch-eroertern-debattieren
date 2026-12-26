@@ -53,11 +53,13 @@ Zwei Leute empfehlen dir denselben Film. Nach welcher Empfehlung weißt du, was 
 
 ### Kriterium, Begründung, Beispiel
 
-Bei B weißt du, worauf geachtet wurde (das Tempo), warum der Film komisch ist und wo man es sieht. Genau das macht ein Urteil aus: ein **Kriterium** (worauf du schaust), eine **Begründung** (warum so) und ein **Beispiel** (wo man es merkt). Zum Beispiel: Die Sprache ist stark, weil die Sätze kurz sind, etwa beim ersten Brief. „Spannend“ allein ist noch kein Urteil.
+Bei B weißt du, worauf geachtet wurde (ob der Film komisch ist), warum (sein Tempo) und wo man es sieht (die Tür). Genau das macht ein Urteil aus: ein **Kriterium** (worauf du schaust), eine **Begründung** (warum so) und ein **Beispiel** (wo man es merkt). Zum Beispiel: Die Sprache ist stark, weil die Sätze kurz sind, etwa beim ersten Brief. „Spannend“ allein ist noch kein Urteil.
 
-Kriterien für ein Buch sind **Figuren**, **Spannung**, **Sprache** und **Gestaltung** (Bild, Karte, Schrift). Beim Film zählen auch Kamera und Ton.
+Kriterien für ein Buch sind **Figuren**, **Spannung**, **Sprache** und **Gestaltung** (Bild, Karte, Schrift). Beim Film zählen auch Komik, Kamera und Ton.
 
-Eine **Rezension** führt die Leser der Reihe nach: erst die **Angaben** (Titel, wer das Werk gemacht hat, Gattung), dann knapp der **Inhalt**, dann das **Urteil** nach Kriterien und am Schluss die **Empfehlung**, für wen oder warum nicht. Inhalt und Urteil trennst du, damit man sieht, was passiert und was du davon hältst. **Merke: Verrate das Ende nicht**, sonst nimmst du anderen die Spannung.
+Eine **Rezension** führt die Leser der Reihe nach: erst die **Angaben** (Titel, wer das Werk gemacht hat, Gattung), dann knapp der **Inhalt**, dann das **Urteil** nach Kriterien und am Schluss die **Empfehlung**, für wen oder warum nicht. Inhalt und Urteil trennst du, damit man sieht, was passiert und was du davon hältst. Das Ende verrätst du nicht, sonst nimmst du anderen die Spannung.
+
+**Merke: Ein Urteil braucht Kriterium, Grund und Beispiel.**
 
 ### Üben
 
@@ -174,10 +176,10 @@ Interaktiv: Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeite
 
 ### Aufgabe re-offen
 
-- Aufgabe: Die Schülerzeitung braucht deine Rezension zum Jugendroman „Der Fahrstuhl zum Dach“ von T. Winter (ausgedacht). Auf deinem Zettel steht: - Drei Nachbarskinder, Nuri, Jo und Ella, stecken abends im Fahrstuhl eines Hochhauses fest. - „Mega spannend!!“ - Die Kapitel sind kurz und enden oft mitten in einer Frage. - Die Gespräche klingen echt, etwa wenn Jo und Ella im Dunkeln streiten. - Drei Kapitel lang erzählt nur der Hausmeister von früher, die Geschichte steht. - Am Ende stellt sich heraus, dass Nuri den Fahrstuhl selbst angehalten hat. Schreib die Rezension. Nicht jede Notiz darf so hinein.
+- Aufgabe: Die Schülerzeitung braucht deine Rezension zum Jugendroman „Der Fahrstuhl zum Dach“ von T. Winter (ausgedacht). Auf deinem Zettel steht: - Drei Nachbarskinder, Nuri, Jo und Ella, stecken abends im Fahrstuhl eines Hochhauses fest. - „Mega spannend!!“ - Die Kapitel sind kurz und enden oft mitten in einer Frage. - Die Gespräche klingen echt, etwa wenn Jo und Ella im Dunkeln streiten. - Drei Kapitel lang erzählt nur der Hausmeister von früher, die Geschichte steht. - Am Ende stellt sich heraus, dass Jo den Fahrstuhl heimlich angehalten hat. Schreib die Rezension. Nicht jede Notiz darf so hinein.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich habe verschwiegen, dass Nuri den Fahrstuhl angehalten hat. Quelle: [/urteilen/rezension/#prinzip](../../../urteilen/rezension/#prinzip)
+  - P1 (Inhalt) Ich habe verschwiegen, dass Jo den Fahrstuhl angehalten hat. Quelle: [/urteilen/rezension/#prinzip](../../../urteilen/rezension/#prinzip)
   - P2 (Inhalt) Aus „Mega spannend“ ist ein Urteil mit Grund geworden, etwa die kurzen Kapitel, die mit einer Frage enden. Quelle: [/urteilen/rezension/#prinzip](../../../urteilen/rezension/#prinzip)
   - P3 (Inhalt) Ich habe die Gespräche mit dem Streit im Dunkeln als Beispiel gelobt und die Hausmeister-Kapitel als Schwäche benannt. Quelle: [/urteilen/rezension/#prinzip](../../../urteilen/rezension/#prinzip)
   - P4 (Inhalt) Meine Empfehlung sagt, für wen sich das Buch lohnt. Quelle: [/urteilen/rezension/#prinzip](../../../urteilen/rezension/#prinzip)

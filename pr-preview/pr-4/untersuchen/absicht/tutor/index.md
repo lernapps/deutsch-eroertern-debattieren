@@ -59,7 +59,7 @@ Zwei Zeitungen melden dasselbe: „Die Stadt hat vier neue Spielplätze gebaut.�
 
 **Wozu schreibt die Person?** Sie will **informieren** (sachlich, ohne Wertung), **überzeugen** (These, Gründe, Antwort auf Einwände) oder **appellieren**, also dich zum Handeln bringen („Kommt!“). Ein Aufruf tut oft beides: Er nennt erst Gründe und fordert dann auf.
 
-**Wie spricht sie dich an?** Mit **sprachlichen Mitteln**. Eine **rhetorische Frage** erwartet keine Antwort, eine **Wiederholung** hämmert einen Gedanken ein, die **Wir-Form** macht dich zum Beteiligten. Nenne immer Mittel, Zitat und Wirkung: „‚Wir alle‘ (Z. 2) holt die Leser ins Boot.“ „Der Text benutzt tolle Mittel“ sagt nichts.
+**Wie spricht sie dich an?** Mit **sprachlichen Mitteln**. Eine **rhetorische Frage** erwartet keine Antwort, eine **Wiederholung** hämmert einen Gedanken ein, die **Wir-Form** macht dich zum Beteiligten, eine **Aufforderung** („Kommt!“) spricht dich direkt an, und ein **wertendes Wort** wie „immerhin“ schiebt dir ein Urteil unter. Nenne immer Mittel, Zitat und Wirkung: „Mit ‚nimmt uns Unterricht‘ (Z. 7) im Text ‚Hitzefrei ist keine Lösung‘ macht die Verfasserin die Leser zu Betroffenen.“ „Der Text benutzt tolle Mittel“ sagt nichts.
 
 ### Lesen und bestimmen
 
@@ -85,9 +85,9 @@ Interaktiv: Habt ihr auch genug von harten Bänken? Wir alle verbringen hier jed
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Es macht die Zahl genauer, sodass man sie prüfen kann. – Die Zahl bleibt gleich.
-  - ✓ Es lobt die Zahl und macht aus der Meldung eine Wertung. – Ohne das Wort bliebe nur die Tatsache.
+  - ✓ Es bewertet die Zahl und macht aus der Meldung eine Meinung. – Ohne das Wort bliebe nur die Tatsache.
   - ✗ Es fordert die Leser auf, die neuen Spielplätze zu nutzen. – Eine Aufforderung steht nicht da.
-- Lösung: Es lobt die Zahl und macht aus der Meldung eine Wertung.
+- Lösung: Es bewertet die Zahl und macht aus der Meldung eine Meinung.
 - Erklärung: Ein einziges Wort kann aus einer Meldung eine Wertung machen.
 - Link: [../?via=tutor#abs-start](../?via=tutor#abs-start)
 
@@ -152,7 +152,7 @@ Interaktiv: Habt ihr auch genug von harten Bänken? Wir alle verbringen hier jed
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ich habe gesagt, dass nur der erste Satz informiert und der Aushang euch vor allem zum Kommen bringen will, belegt mit „kommt am Dienstag“. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
   - P2 (Inhalt) Ich habe Frau Yilmaz als Autoritätsargument bestimmt: Sie leitet das Haus und kennt die Jugendarbeit seit Jahren. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
-  - P3 (Inhalt) Ich habe ein Mittel (rhetorische Frage, Wir-Form oder Aufforderung) wörtlich zitiert. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
+  - P3 (Inhalt) Ich habe ein Mittel (rhetorische Frage, Wir-Form, Aufforderung oder wertendes Wort) wörtlich zitiert. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
   - P4 (Inhalt) Ich habe gesagt, was das Mittel mit euch macht. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
 - Musterantwort: „Nur der erste Satz ist eine Info. Danach will der Aushang, dass wir am Dienstag kommen: ‚Kommt am Dienstag und macht mit!‘ Er stützt sich auf die Leiterin Frau Yilmaz, also auf ein Autoritätsargument. Mit der Frage ‚Wollt ihr mitbestimmen, was dort passiert?‘ spricht er uns direkt an. Man sagt innerlich Ja, bevor man überlegt hat, ob man wirklich hingehen will.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.

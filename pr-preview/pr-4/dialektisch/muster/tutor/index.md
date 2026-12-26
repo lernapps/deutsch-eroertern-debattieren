@@ -61,7 +61,7 @@ Eine Entscheidungsfrage („Sollen …?“) verlangt Rede und Gegenrede. So eine
 
 Bei der **Sanduhr** stehen erst alle Argumente der Gegenseite, vom stärksten zum schwächsten. Danach kommen deine, vom schwächsten zum stärksten. In der Mitte, an der engsten Stelle, liegen die leichten.
 
-Bild: Sanduhr: drei breiter werdende Balken der Gegenseite oben, von stark nach leicht, darunter drei eigene Balken von leicht nach stark. Bildunterschrift: Oben und unten sind die starken Argumente, in der Mitte die leichten.
+Bild: Sanduhr: drei schmaler werdende Balken der Gegenseite oben, von stark nach leicht, darunter drei eigene Balken von leicht nach stark. Bildunterschrift: Oben und unten sind die starken Argumente, in der Mitte die leichten.
 
 Beim **Reißverschluss** wechseln sich die Seiten ab wie die Zähne. Die Gegenseite beginnt, du endest, und jede Seite steigert sich. So hat Entwurf 2 gebaut: Haare (dagegen, leicht), Stimmung (dafür, leicht), Allergie (dagegen, stark), weniger Stress (dafür, stark).
 
@@ -89,7 +89,7 @@ Jetzt mit Nummern: Gliedere eine ganze Erörterung. Das Gewicht schätzt du selb
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Er endet mit dem stärksten Argument dafür. – Was zuletzt kommt, bleibt im Kopf.
-  - ✗ Er nennt die Gegenseite kürzer als Entwurf 1. – Die Gegensätze sind in beiden Entwürfen Wort für Wort gleich lang.
+  - ✗ Er nennt die Gegenseite kürzer als Entwurf 1. – Die Sätze der Gegenseite sind in beiden Entwürfen Wort für Wort gleich lang.
   - ✗ Er beginnt gleich mit dem stärksten Argument dafür. – Er beginnt mit den Haaren, also mit der Gegenseite.
 - Lösung: Er endet mit dem stärksten Argument dafür.
 - Erklärung: Nur die Reihenfolge ist anders. Am Ende steht, was du für das Stärkste hältst.
