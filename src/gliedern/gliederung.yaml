@@ -7,44 +7,61 @@ scope: |
   Eine numerische Gliederung für eine lineare Erörterung: 1 Einleitung, 2 Hauptteil mit den Argumenten als 2.1, 2.2, 2.3
   in steigender Stärke, 3 Schluss. Ein Punkt wird nur geteilt, wenn es mindestens zwei Unterpunkte gibt.
 blocks:
+  - type: text
+    text: |
+      Argumente ordnen kannst du. Erklärst du aber der Schulleitung in einem langen Text, warum ein Schulgarten sinnvoll ist, verlierst du leicht den Faden. Dafür machst du vorher einen Plan mit Nummern.
   - type: section
     id: einstieg
-    title: Probier zuerst
+    title: Zweimal dieselben Gründe
     blocks:
-      - type: text
-        text: |
-          Du kannst Argumente schon nach Stärke ordnen. Für einen langen Text brauchst du mehr: einen Plan mit Nummern.
-          Nach dieser Seite kannst du eine Erörterung so gliedern. Eine **Erörterung** ist ein Text, der eine
-          Frage mit Argumenten klärt, oft eine Streitfrage.
+      - type: example
+        title: "Zwei Pläne für denselben Text (ausgedacht)"
+        blocks:
+          - type: text
+            text: |-
+              **Plan A:** Viele fänden den Schulhof schöner. Einige hätten ein neues Hobby. Wer gestresst ist, käme dort zur Ruhe und bliebe gesünder.
+
+              **Plan B:** Wer gestresst ist, käme dort zur Ruhe und bliebe gesünder. Viele fänden den Schulhof schöner. Einige hätten ein neues Hobby.
       - type: single-choice
         id: gl-start
-        text: Du schreibst für ein Schulgartenprojekt. Welches Argument stellst du ans Ende, damit es am längsten wirkt?
-        explanation: Am Ende steht das stärkste Argument. Zuerst zählt, wie ernst die Folge ist.
+        text: Warum hat die Schulleitung nach Plan A mehr Grund, zuzustimmen?
         options:
-          - text: 90 von 100 Befragten fänden den Schulhof dann viel schöner.
-            correct: false
-            info: Eine große Zahl, aber die Folge ist klein.
-          - text: Acht Klassen würden dort jede Woche Biologie lernen.
+          - text: Plan A endet mit dem Grund, bei dem am meisten auf dem Spiel steht.
             correct: true
-            info: Viele, regelmäßig und fürs Lernen wichtig.
-          - text: Wer gern gärtnert, hätte dort ein neues Hobby.
+            info: Was zuletzt kommt, bleibt im Kopf, und hier ist es die Gesundheit.
+          - text: Plan A beginnt mit dem Grund, dem die meisten Leute zustimmen.
             correct: false
-            info: Es betrifft nur einige.
+            info: Wie viele zustimmen, sagt wenig darüber, wie ernst die Folge ist.
+          - text: Plan A nennt seine Gründe genauer und mit mehr Zahlen als B.
+            correct: false
+            info: Die drei Sätze sind in beiden Plänen Wort für Wort gleich.
+        explanation: Der schwerste Grund gehört ans Ende.
   - type: section
     id: prinzip
-    title: So sieht eine Gliederung aus
+    title: Der Plan mit Nummern
     blocks:
+      - type: definition
+        term: Erörterung
+        explanation: Ein Text, der eine Frage mit Argumenten klärt, oft eine Streitfrage.
       - type: text
         text: |-
-          Eine **numerische Gliederung** ist ein Plan, der jedem Teil eine Nummer gibt. Du schreibst sie kurz, in Stichworten oder knappen Sätzen,
-          also in kurzen Wortgruppen. Hier übst du die **lineare** Erörterung: Du gehst nur in eine Richtung, von
-          leicht nach schwer. Die dialektische mit Pro und Contra kommt im nächsten Kapitel.
+          Plan A wirkt, weil er steigt. Deshalb schreibst du eine **numerische Gliederung**: Jeder Teil bekommt eine Nummer, dahinter stehen nur Stichworte.
 
-          Welche Form passt, verrät die Frage. Eine **Sachfrage** oder W-Frage („Warum ist ein Schulgarten sinnvoll?“,
-          „Welche Folgen hat …?“) verlangt Antworten in eine Richtung: linear. Eine **Entscheidungsfrage** („Sollen …?“)
-          verlangt Ja oder Nein und deshalb beide Seiten: dialektisch.
+          Vorn steht **1**, die Einleitung mit dem Anlass (warum die Frage gerade aufkommt) und der Frage. **2** ist der Hauptteil. Seine Argumente sind Unterpunkte, 2.1, 2.2, 2.3, ohne Lücke, und das schwerste steht zuletzt. **3** ist der Schluss: deine Antwort und ein Ausblick, also was nun geschehen soll. Zwei Gedanken zu einem Argument werden 2.3.1 und 2.3.2, ein einzelner Unterpunkt steht nie.
 
-          Zuerst zählt, wie ernst die Folge ist, etwa für Gesundheit, Sicherheit oder gleiche Chancen. Viele Betroffene und ein Beleg machen ein Argument stärker, ersetzen aber keine ernste Folge. Ein Beleg ist eine Zählung, Befragung oder Fachperson.
+          Was wiegt schwer? Zuerst zählt, wie ernst die Folge ist, etwa für Gesundheit, Sicherheit, gleiche Chancen oder das Lernen: Das ist schwer. Mittel ist, was den Alltag spürbar ändert, ohne ernsten Schaden. Leicht ist, was nur Geschmack oder Bequemlichkeit betrifft. Viele Betroffene und ein Beleg (eine Zählung, Befragung oder Fachperson) machen ein Argument stärker, ersetzen aber keine ernste Folge.
+
+          Ob eine **lineare** Erörterung passt, verrät die Frage: „Warum ist ein Schulgarten sinnvoll?“ fragt nach Gründen, alle Antworten zeigen in eine Richtung. „Soll die Schule einen Garten anlegen?“ verlangt Ja oder Nein und deshalb beide Seiten. Das ist die dialektische Erörterung.
+
+          **Merke: Gliedern heißt nummerieren, und im Hauptteil steigt das Gewicht.**
+      - type: figure
+        image: images/gliederung.svg
+        alt: "Gliederung: 1 Einleitung. 2 Hauptteil mit 2.1 leichtem, 2.2 mittlerem und 2.3 schwerem Argument. 2.3 ist
+          in 2.3.1 und 2.3.2 geteilt. Die Balken neben den Argumenten werden länger. 3 Schluss."
+        caption: Je länger der Balken, desto schwerer wiegt das Argument.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+        author: Für diese App gezeichnet
       - type: multiple-choice
         id: gl-form
         text: Welche Fragen beantwortest du mit einer linearen Erörterung?
@@ -63,23 +80,6 @@ blocks:
           - text: Soll der Schulhof am Wochenende für alle offen sein?
             correct: false
             info: Hier musst du dich entscheiden und beide Seiten prüfen.
-      - type: figure
-        image: images/gliederung.svg
-        alt: "Gliederung: 1 Einleitung. 2 Hauptteil mit 2.1 leichtem, 2.2 mittlerem und 2.3 schwerem Argument. 2.3 ist
-          in 2.3.1 und 2.3.2 geteilt. Die Balken neben den Argumenten werden länger. 3 Schluss."
-        caption: Je länger der Balken, desto schwerer wiegt das Argument.
-        source: eigene Zeichnung
-        licence: CC-BY-4.0
-        author: Für diese App gezeichnet
-      - type: note
-        title: Regeln für die Nummern
-        blocks:
-          - type: text
-            text: |
-              - **1 Einleitung:** der Anlass (warum die Frage gerade aufkommt) und die Frage.
-              - **2 Hauptteil:** die Argumente als 2.1, 2.2, 2.3, ohne Lücke, das stärkste zuletzt.
-              - **3 Schluss:** Fazit (deine Antwort) und Ausblick (was nun geschehen soll).
-              - Teilst du einen Punkt, braucht er **mindestens zwei** Unterpunkte: 2.3.1 und 2.3.2.
       - type: single-choice
         id: gl-regel
         text: Die Argumente sind schon steigernd geordnet. Welche Nummerierung hält die Regeln ein?
@@ -175,29 +175,35 @@ blocks:
       - type: open-task
         id: gl-eigen
         task: |
-          Schreib zur Frage „Warum sollte die Schulbibliothek in der Mittagspause öffnen?“ eine numerische Gliederung.
-          Sammle drei Argumente für eine Seite und ordne sie. Ein Argument darfst du in zwei Unterpunkte teilen.
-          Schreib darunter einen Satz: Warum wiegt dein letztes Argument am schwersten?
+          Du bist in der Schülervertretung. Die Schulleitung fragt: „Warum sollte die Schulbibliothek in der Mittagspause öffnen? Schickt mir bis Freitag eure Gliederung.“ An der Pinnwand hängen Zettel (ausgedacht):
+
+          - **A:** „Die Stühle dort sind bequemer als im Flur.“
+          - **B:** „Wer zu Hause keinen ruhigen Schreibtisch hat, könnte dort arbeiten. Bei unserer Befragung war das jede fünfte Person.“
+          - **C:** „Mittags bräuchte man eine Aufsicht, die kostet Zeit.“
+          - **D:** „Man könnte dort in Lexika nachschlagen.“
+          - **E:** „Beim Nachschlagen könnte man dort Ältere fragen, wenn man etwas nicht versteht.“
+
+          Schreib die Gliederung für die Schulleitung. Nicht jeder Zettel passt, und zwei Zettel gehören zusammen unter einen Punkt. Schreib darunter einen Satz, warum dein letztes Argument am schwersten wiegt.
         points:
-          - text: Meine Gliederung hat Einleitung (1), Hauptteil (2) und Schluss (3).
+          - text: Zettel C steht nicht unter meinen Argumenten, weil er gegen das Öffnen spricht und die Frage nur nach Gründen dafür fragt.
             source: /gliedern/gliederung/#prinzip
-          - text: Die Argumente stehen als 2.1, 2.2, 2.3 und werden schwerer.
+          - text: D und E stehen als zwei Unterpunkte unter einem gemeinsamen Argument, etwa „Hilfe beim Lernen“.
             source: /gliedern/gliederung/#prinzip
-          - text: Kein Unterpunkt steht allein.
+          - text: A steht vor der Lernhilfe (D und E), und B steht ganz zuletzt.
             source: /gliedern/gliederung/#prinzip
-          - text: Die Punkte stehen in Stichworten, nur die Begründung darunter ist ein Satz.
-            kind: form
-        solution: |
+          - text: "Bei B habe ich gesagt, dass es um gleiche Chancen geht: Manche haben sonst keinen Ort zum Arbeiten."
+            source: /gliedern/gliederung/#prinzip
+        solution: |-
           **1** Anlass: Bibliothek mittags zu. Frage: Warum sollte sie öffnen?
 
-          **2** Argumente dafür
+          **2** Gründe dafür
 
-          - **2.1** gemütlicher Ort zum Schmökern
-          - **2.2** Hilfe bei Hausaufgaben
-            - **2.2.1** Lexika und Rechner
-            - **2.2.2** ältere Jugendliche als Helfer
-          - **2.3** ruhiger Arbeitsplatz für viele ohne eigenen Schreibtisch, laut Befragung jede dritte Person
+          - **2.1** bequemere Plätze als im Flur
+          - **2.2** Hilfe beim Lernen
+            - **2.2.1** Nachschlagen in Lexika
+            - **2.2.2** Ältere erklären, was man nicht versteht
+          - **2.3** ruhiger Arbeitsplatz für alle, die zu Hause keinen haben (jede fünfte Person)
 
-          **3** Fazit: Öffnen lohnt sich vor allem für Kinder ohne Schreibtisch. Ausblick: Aufsicht durch Eltern.
+          **3** Antwort: Öffnen lohnt sich vor allem für Kinder ohne Schreibtisch. Ausblick: Aufsicht klären.
 
-          2.3 wiegt am schwersten: Es betrifft viele, es geht um gleiche Chancen, und eine Befragung belegt es.
+          B wiegt am schwersten, weil es um gleiche Chancen geht. C kommt nicht hinein, weil er gegen das Öffnen spricht.

@@ -6,13 +6,13 @@ competencies:
 scope: Material sichten (stützt es Ja oder Nein, oder klingt es nur ähnlich), Belege mit Quelle einem Argument zuordnen.
   Ein Beleg nennt, woher man etwas weiß.
 blocks:
+  - type: text
+    text: |
+      Für deine Erörterungen hattest du die Gründe im Kopf. Geht es aber in der Schulkonferenz um die Mittagspause, glaubt dir niemand „Das ist halt so“. Du bringst Umfragen, Briefe und Fahrpläne mit, und jemand schaut nach, ob sie wirklich zeigen, was du behauptest.
   - type: section
     id: einstieg
-    title: Probier zuerst
+    title: Eine Zahl, die angeblich alles beweist
     blocks:
-      - type: text
-        text: Bisher hast du Belege aus dem Gedächtnis genommen. Jetzt kommen sie aus Material, und du sagst, woher.
-          Danach kannst du Material sichten, Belege zuordnen und prüfen.
       - type: table
         caption: "Material zur Frage: Soll die Mittagspause länger werden?"
         header:
@@ -30,57 +30,55 @@ blocks:
             - Der letzte Schulbus fährt um 15.45 Uhr. Bei längerer Pause würde der Unterricht erst um 15.55 Uhr enden.
           - - M5 Aushang der Mensa (erfunden)
             - Die Mensa verkauft von 11.30 bis 13.30 Uhr warme Gerichte.
+
       - type: single-choice
         id: si-start
-        text: Welches Material spricht gegen eine längere Mittagspause, weil der Heimweg schwierig würde?
-        explanation: M4 zeigt, dass der Unterricht dann nach dem letzten Bus endet.
+        text: "Jemand in der Schülervertretung sagt: „82 von 200 haben zu wenig Zeit zum Essen (M1). Also können sich nach einer längeren Pause alle besser konzentrieren.“ Stimmt der Schluss?"
         options:
-          - text: M3, der Leserbrief des Vaters.
+          - text: Ja, denn die Zahl ist aus einer Umfrage und sehr groß.
             correct: false
-            info: Er spricht über das Training, nicht über den Heimweg.
-          - text: M4, der Fahrplan der Linie 7.
+            info: Eine große Zahl zählt nur für das, was gefragt wurde.
+          - text: Nein, denn M1 handelt vom Essen und nicht vom Konzentrieren.
             correct: true
-            info: Der Unterricht endet dann nach dem letzten Bus.
-          - text: M1, die Umfrage an der Schule.
+            info: Die Zahl stimmt, stützt aber eine andere Aussage.
+          - text: Nein, denn eine Umfrage darf man nie als Beleg verwenden.
             correct: false
-            info: Sie zeigt fehlende Zeit beim Essen, spricht also dafür.
+            info: Umfragen taugen als Beleg, wenn sie zur Aussage passen.
+        explanation: Ein Beleg muss genau das zeigen, was du behauptest.
   - type: section
     id: prinzip
     title: Stützt das die Begründung?
     blocks:
       - type: text
-        text: "Geh bei jedem Material drei Schritte: Worum geht es? Spricht es für Ja oder Nein? Stützt es wirklich
-          die Begründung, oder klingt es nur ähnlich? Schreib zu jedem Beleg die Quelle, etwa „M2“. Ohne Quelle kann
-          niemand nachsehen. Eine Umfrage zählt viele Antworten, ein Leserbrief ist nur eine Stimme."
-      - type: example
-        title: Stützt oder klingt nur ähnlich?
-        blocks:
-          - type: text
-            text: |-
-              Begründung: „Man kann sich danach besser konzentrieren.“
+        text: |-
+          Die 82 von 200 sind nicht falsch, sie zeigen nur etwas anderes. Geh deshalb bei jedem Material drei Schritte: Worum geht es? Spricht es für Ja oder Nein? Und stützt es wirklich deine Begründung, oder klingt es nur ähnlich? Für „Danach lernt es sich leichter“ passt M2, die Schulärztin, die von Konzentration spricht. M1 spricht vom Essen.
 
-              **Stützt:** Die Schulärztin sagt, Bewegung helfe beim Konzentrieren (M2).
+          Manches Material gehört zum Thema, stützt aber keine Seite, etwa ein Aushang darüber, wann es in der Mensa warmes Essen gibt. Und frag, wer spricht: Eine Umfrage zählt viele Antworten, ein Leserbrief ist eine einzige Stimme. Er zeigt, dass jemand eine Sorge hat, aber nicht, wie viele betroffen sind.
 
-              **Klingt nur ähnlich:** 82 von 200 haben keine Zeit zum Essen (M1). Da geht es ums Essen, nicht um Konzentration.
+          Schreib zu jedem Beleg die Quelle, etwa „M2“, sonst kann niemand nachsehen.
+
+          **Merke: Ein Beleg zählt nur, wenn er genau deine Begründung stützt.**
   - type: section
     id: ueben
     title: Belege zuordnen und prüfen
     blocks:
-      - type: matching
-        id: si-zuordnen
-        text: Was tut das Material für die Frage?
-        explanation: "Lies, was wirklich dasteht, und frag: für Ja, für Nein oder gar nicht?"
-        pairs:
-          - left: M1 Umfrage
-            right: "für Ja: Vielen reicht die Zeit nicht."
-          - left: M2 Schulärztin
-            right: "für Ja: Danach lernt es sich leichter."
-          - left: M3 Leserbrief
-            right: "für Nein: Termine am Nachmittag leiden."
-          - left: M4 Fahrplan
-            right: "für Nein: Nicht alle kommen heim."
-          - left: M5 Aushang
-            right: passt zum Thema, stützt keine Seite
+      - type: multiple-choice
+        id: si-richtung
+        text: Welche Materialien sprechen gegen eine längere Mittagspause?
+        explanation: Prüf bei jedem, was wirklich dasteht und für welche Antwort es spricht.
+        options:
+          - text: M1, die Umfrage an der Schule
+            correct: false
+            info: Fehlende Zeit zum Essen spricht dafür, dass die Pause länger wird.
+          - text: M3, der Leserbrief des Vaters
+            correct: true
+            info: Er sorgt sich um das Training am Nachmittag.
+          - text: M4, der Fahrplan der Linie 7
+            correct: true
+            info: Der Unterricht endete erst, wenn der letzte Bus schon weg ist.
+          - text: M5, der Aushang der Mensa
+            correct: false
+            info: Die Zeiten für warmes Essen stützen keine der beiden Antworten.
       - type: vue-component
         id: si-pro
         component: Argumentbaukasten

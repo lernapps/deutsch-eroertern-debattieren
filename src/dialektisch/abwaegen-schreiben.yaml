@@ -6,13 +6,15 @@ competencies:
 scope: Überleitungen zwischen Pro und Contra, ein abwägender Schluss (welche Seite schwerer wiegt und warum, auch
   mit Bedingung) und die dialektische Erörterung mit Checkliste.
 blocks:
+  - type: text
+    text: |
+      Du kannst beide Seiten ordnen. Liest dein Text aber jemand, der anders denkt, etwa die Eltern, reicht Ordnung nicht. Sie wollen merken, dass du sie verstanden hast und am Ende trotzdem begründet entscheidest.
   - type: section
     id: einstieg
-    title: Probier zuerst
+    title: Drei Schlüsse
     blocks:
       - type: text
-        text: Du kannst beide Seiten ordnen. Nun brauchst du Brücken zwischen ihnen und einen Schluss, der entscheidet.
-          Danach schreibst du die ganze Erörterung.
+        text: "Drei Leute beenden ihre Erörterung zur Frage „Soll die Schule später beginnen?“. Lies, welcher Schluss dich wirklich zu einer Entscheidung führt."
       - type: single-choice
         id: ab-start
         text: "Frage: Soll die Schule später beginnen? Welcher Schluss wägt wirklich ab?"
@@ -31,8 +33,13 @@ blocks:
     id: prinzip
     title: Brücken und Urteil
     blocks:
+      - type: text
+        text: |-
+          Der gute Schluss nennt **beide** Gewichte und sagt, warum eines schwerer ist: Schlaf wiegt mehr als ein freier Nachmittag, weil ohne ihn jeder Vormittag leidet. Das heißt **abwägen**. Dazu passt eine Bedingung: „Zwar wird der Nachmittag kürzer. Schwerer wiegt jedoch, dass viele morgens kaum lernen können. Deshalb sollte die Schule später beginnen, zunächst für ein Probehalbjahr.“
+
+          Damit abgewogen werden kann, muss die Gegenseite vorher fair vorkommen, so, dass sie selbst zustimmen würde. „Manche wenden ein, ein späterer Beginn verkürze den Nachmittag“ ist fair. „Manche wollen bloß nicht, dass andere ausschlafen“ verspottet sie. Zwischen den Seiten baust du Brücken, die sagen, wie der nächste Satz zum vorigen steht.
       - type: table
-        caption: Überleitungen zwischen den Seiten
+        caption: Wörter für die Brücken
         header:
           - Du willst …
           - Dann schreib …
@@ -42,28 +49,10 @@ blocks:
             - Einerseits …, Manche wenden ein, dass …
           - - zu deiner Seite wechseln
             - Dem steht entgegen, dass …, Andererseits …
-          - - eingestehen und dennoch widersprechen
+          - - zugeben und dennoch widersprechen
             - Zwar …, aber …
           - - gewichten
             - Schwerer wiegt jedoch, dass …
-      - type: example
-        title: Ein abwägender Schluss
-        blocks:
-          - type: text
-            text: |-
-              „Zwar wird der Nachmittag kürzer. Schwerer wiegt jedoch, dass viele morgens kaum lernen können. Deshalb sollte die Schule später beginnen, zunächst für ein Probehalbjahr.“
-
-              Eingeständnis, Gewicht, Urteil, Bedingung.
-      - type: example
-        title: Fair oder verzerrt?
-        blocks:
-          - type: text
-            text: |-
-              **Fair:** „Manche wenden ein, ein späterer Beginn verkürze den Nachmittag.“
-
-              **Verzerrt:** „Manche wollen bloß nicht, dass andere ausschlafen.“
-
-              Fair ist die Gegenseite so dargestellt, dass sie selbst zustimmen würde.
   - type: section
     id: ueben
     title: Selbst üben
@@ -178,22 +167,27 @@ blocks:
     blocks:
       - type: open-task
         id: ab-offen
-        task: Schreib eine dialektische Erörterung zur Frage „Soll es eine Stunde Sport mehr in der Woche geben?“. Wähle
-          ein Muster und je zwei Argumente. Überarbeite sie beim Vergleichen mit den Prüfpunkten.
+        task: |-
+          Die Schulkonferenz fragt: „Soll es eine Stunde Sport mehr in der Woche geben?“ Du bist dafür. Auf dem Tisch liegt (ausgedacht):
+
+          - **Brief eines Elternpaars:** „Dann endet der Dienstag erst um 16 Uhr, und unser Kind muss die spätere Bahn nehmen.“
+          - **Stundenplan-AG:** „Der Plan ist voll. Eine Stunde mehr nimmt Zeit zum Üben am Nachmittag weg.“
+          - **Sportlehrkraft:** „Nur im Sportunterricht bewegen sich wirklich alle, auch die ohne Verein.“
+          - **Befragung in eurer Klasse:** 9 von 28 bewegen sich außerhalb der Schule fast nie.
+
+          Schreib der Schulkonferenz den Hauptteil und den Schluss einer dialektischen Erörterung. Wähle Sanduhr oder Reißverschluss.
         points:
-          - text: Beide Seiten kommen fair zu Wort.
+          - text: Ich habe beide Einwände so wiedergegeben, dass die anderen zustimmen würden (weniger Zeit zum Üben, Dienstag bis 16 Uhr mit späterer Bahn).
             source: /dialektisch/abwaegen-schreiben/#prinzip
-          - text: Der Hauptteil folgt Sanduhr oder Reißverschluss.
+          - text: Ich habe mit den 9 von 28 und der Lehrkraft begründet, warum gerade die Schulstunde diese Kinder erreicht.
+            source: /dialektisch/abwaegen-schreiben/#prinzip
+          - text: Mein Schluss stellt Bewegung gegen Übezeit und längeren Dienstag und sagt, warum eines schwerer wiegt.
+            source: /dialektisch/abwaegen-schreiben/#prinzip
+          - text: Mein Hauptteil endet mit meinem stärksten Argument, die Gegenseite kommt davor.
             source: /dialektisch/muster/#prinzip
-          - text: Überleitungen führen von Seite zu Seite.
-            source: /dialektisch/abwaegen-schreiben/#prinzip
-          - text: Der Schluss wägt ab und begründet das Urteil.
-            source: /dialektisch/abwaegen-schreiben/#prinzip
         solution: |-
-          [Einleitung] An unserer Schule wird über eine zusätzliche Sportstunde gesprochen. Soll sie kommen?
+          [Gegenseite] Die Stundenplan-AG wendet ein, die Stunde nehme Zeit zum Üben weg. Manche Eltern wenden außerdem ein, der Dienstag ende dann erst um 16 Uhr und ihr Kind müsse die spätere Bahn nehmen.
 
-          [Contra] Gegen die Stunde spricht, dass der Stundenplan schon voll ist und ein Nachmittag länger würde. Manche wenden außerdem ein, wer im Verein spiele, brauche sie nicht.
+          [Deine Seite] Dem steht entgegen, dass nur im Sportunterricht wirklich alle mitmachen, auch die ohne Verein. Vor allem aber bewegen sich laut unserer Befragung 9 von 28 außerhalb der Schule fast nie. Für sie ist die zusätzliche Stunde oft die einzige Bewegung.
 
-          [Pro] Dem steht entgegen, dass längst nicht alle im Verein sind und nur der Schulsport wirklich alle erreicht. Vor allem aber hält regelmäßige Bewegung gesund.
-
-          [Schluss] Zwar wird ein Nachmittag länger. Schwerer wiegt jedoch die Gesundheit, weil Bewegungsmangel jeden Schultag und viele Jahre nachwirkt. Die Stunde sollte kommen, wenn sie nicht am späten Nachmittag liegt.
+          [Schluss] Zwar wird der Dienstag länger. Schwerer wiegt jedoch die Gesundheit derer, die sich sonst kaum bewegen, denn eine spätere Bahn ist lästig und Üben lässt sich verlegen, Bewegungsmangel aber schadet auf Dauer. Die Stunde sollte kommen, am besten nicht ganz am Ende des Dienstags.

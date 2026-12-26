@@ -6,14 +6,15 @@ competencies:
 scope: Die Gesprächsleitung eröffnet, erteilt das Wort, gibt Impulse mit offenen Fragen, fasst beide Seiten zusammen
   und schließt ab. Sie redet nicht inhaltlich mit.
 blocks:
+  - type: text
+    text: |
+      Bisher hast du für eine Seite argumentiert. Sitzt ihr aber zu fünft zusammen, um über den Schulhof zu entscheiden, reden schnell alle durcheinander, und die Leisen kommen nicht vor. Dann braucht es jemanden, der das Gespräch führt, ohne selbst Partei zu sein.
   - type: section
     id: einstieg
-    title: Probier zuerst
+    title: Die Leitung hat auch eine Meinung
     blocks:
       - type: text
-        text: "Samira, Lena, Tom, Jonas und Aylin aus der 9b beraten über den Schulhof: Bänke, Pause und das Geld aus
-          einem Basar (Verkaufsfest). Wer leitet, redet nicht am meisten. Danach kannst du die fünf Aufgaben erkennen
-          und die passenden Sätze finden."
+        text: "Samira, Lena, Tom, Jonas und Aylin aus der Schülervertretung beraten über Bänke für den Schulhof und das Geld aus einem Basar (Verkaufsfest). Samira leitet."
       - type: single-choice
         id: dl-start
         text: "Die Leitung sagt: „Ich finde Bänke auch am besten.“ Was ist daran falsch?"
@@ -30,33 +31,17 @@ blocks:
             info: Ansagen und Zusammenfassen sind ihre Aufgabe.
   - type: section
     id: prinzip
-    title: Fünf Aufgaben
+    title: Fünf Aufgaben der Leitung
     blocks:
-      - type: table
-        caption: Was die Leitung tut
-        header:
-          - Aufgabe
-          - Beispielsatz
-        rowHeaders: true
-        rows:
-          - - Eröffnen
-            - „Heute geht es um die Pause, 20 Minuten.“
-          - - Wort erteilen
-            - „Erst Lena, dann Tom.“
-          - - Impuls geben
-            - "„Wer sieht einen Nachteil, und welchen?“ · zuspitzen: „Also Ruhe oder Sport?“ · zurückführen: „Zurück zur
-              Pause.“"
-          - - Zusammenfassen
-            - „Zwei dafür, offen ist das Geld.“
-          - - Abschließen
-            - "„Wir halten fest: …“"
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text:
-              "Fasse beide Seiten so zusammen, dass jede Person sich wiederfindet. Deine Meinung bleibt draußen. Eine
-              **offene Frage** lässt sich nicht nur mit Ja oder Nein beantworten: „Was spricht dagegen?“"
+      - type: text
+        text: |-
+          Sagt Samira „Ich finde Bänke auch am besten“, steht die Runde nicht mehr auf gleichem Boden: Wer anders denkt, muss nun auch gegen die Leitung reden. Deshalb hält die Leitung ihre Meinung zurück und kümmert sich um das Gespräch.
+
+          Sie **eröffnet** und nennt Thema, Zeit und wie man sich meldet („Heute geht es um die Pause, wir haben 20 Minuten. Wer etwas sagen will, hebt die Hand.“) und **erteilt das Wort** („Erst Lena, dann Tom.“), damit niemand übergangen wird. Stockt es oder läuft es im Kreis, **gibt sie Impulse**, am besten mit **offenen Fragen**, auf die man nicht nur mit Ja oder Nein antworten kann: „Wer sieht einen Nachteil, und welchen?“ Sie kann zuspitzen („Also Ruhe oder Sport?“) oder zurückführen („Zurück zur Pause.“). Sie **fasst zusammen**, so dass jede Person sich wiederfindet („Zwei sind dafür, offen ist das Geld.“), und am Ende **schließt sie ab** („Wir halten fest: …“).
+
+          Greift jemand eine Person an, bremst die Leitung ruhig („Bitte keine Angriffe“) und fragt nach dem Argument.
+
+          **Merke: Die Leitung ordnet das Gespräch, sie ergreift nicht Partei.**
   - type: section
     id: ueben
     title: Üben
@@ -133,20 +118,28 @@ blocks:
     blocks:
       - type: open-task
         id: dl-offen
-        task: "Frage: „Soll der Schulkiosk länger öffnen?“ Gesagt wurde bisher: Mira: „Die Schlange ist viel zu lang.“
-          Paul: „Dann kommt man zu spät in den Unterricht.“ Nia: „Wer soll dann verkaufen?“ Mira: „Vielleicht helfen
-          Eltern.“ Schreib als Leitung eine Eröffnung, einen Impuls, der daran anknüpft, und eine Zusammenfassung dieser
-          vier Beiträge."
+        task: |-
+          Du leitest eine Runde zur Frage „Soll der Schulkiosk länger öffnen?“. Gesagt wurde bisher:
+
+          - Mira: „Die Schlange ist viel zu lang.“
+          - Paul: „Dann kommt man zu spät in den Unterricht.“
+          - Nia: „Wer soll dann verkaufen?“
+          - Mira: „Vielleicht helfen Eltern.“
+          - Paul: „Eltern? Du hast ja wirklich nur Quatsch im Kopf.“
+
+          Danach wird es still. Schreib, was du als Leitung zu Beginn gesagt hättest, was du jetzt auf Paul antwortest und wie du zusammenfasst.
         points:
-          - text: Die Eröffnung nennt Thema und Zeit.
+          - text: "Meine Eröffnung nennt den Kiosk, die Zeit und wie man sich zu Wort meldet."
             source: /leiten/diskussionsleitung/#prinzip
-          - text: Der Impuls ist eine offene Frage.
+          - text: Meine Antwort auf Paul weist den Angriff zurück und fragt ihn mit einer offenen Frage, was gegen die Eltern spricht.
             source: /leiten/diskussionsleitung/#prinzip
-          - text: Die Zusammenfassung nennt beide Seiten ohne eigene Meinung.
+          - text: "Meine Zusammenfassung nennt die lange Schlange, die Sorge um den Unterricht und die offene Frage, wer verkauft."
+            source: /leiten/diskussionsleitung/#prinzip
+          - text: Ich habe an keiner Stelle gesagt, was ich selbst für richtig halte.
             source: /leiten/diskussionsleitung/#prinzip
         solution: |-
-          Eröffnung: „Willkommen. Wir sprechen 15 Minuten darüber, ob der Kiosk länger öffnen soll. Bitte lasst euch ausreden.“
+          Eröffnung: „Wir sprechen 15 Minuten darüber, ob der Kiosk länger öffnen soll. Wer etwas sagen will, meldet sich.“
 
-          Impuls: „Mira schlägt Eltern als Hilfe vor. Was müsste geklärt sein, damit das geht?“
+          An Paul: „Bitte ohne Angriffe, wir reden über die Idee. Paul, was spricht für dich dagegen, dass Eltern helfen?“
 
-          Zusammenfassung: „Mira findet die Schlange zu lang und denkt an Hilfe durch Eltern. Paul fürchtet Verspätungen, und Nia fragt, wer verkauft. Offen ist also beides: Personal und Zeit.“
+          Zusammenfassung: „Mira findet die Schlange zu lang und hat Eltern als Hilfe vorgeschlagen. Paul fürchtet, dass man zu spät in den Unterricht kommt. Noch offen ist Nias Frage, wer verkaufen soll.“

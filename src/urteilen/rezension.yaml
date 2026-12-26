@@ -6,13 +6,47 @@ competencies:
 scope: "Eine Rezension: Angaben zum Werk, knapper Inhalt ohne Ende, Urteil nach Kriterien (Figuren, Spannung, Sprache,
   Gestaltung) mit Begründung und Beispiel, Empfehlung. Inhalt und Urteil bleiben getrennt."
 blocks:
+  - type: text
+    text: |
+      Im Kommentar hast du über ein Ereignis geurteilt. Fragt dich jemand, ob sich ein Film oder Buch lohnt, willst du auch urteilen. „Mega!“ hilft aber keinem, zu entscheiden. Eine Rezension sagt, was gelingt und was nicht, so dass andere es nachprüfen können.
   - type: section
     id: einstieg
-    title: Lies zuerst
+    title: Zwei Meinungen zu einem Film
     blocks:
       - type: text
-        text: Eine Rezension hilft anderen zu entscheiden. Sie erzählt kurz den Inhalt und begründet dann das Urteil.
-          Danach kannst du begründen statt nur zu schwärmen.
+        text: Zwei Leute empfehlen dir denselben Film. Nach welcher Empfehlung weißt du, was dich erwartet?
+      - type: single-choice
+        id: re-vergleich
+        text: "Rezension A: „Mega Film, ich habe so gelacht, unbedingt ansehen!“ Rezension B: „Komisch ist der Film
+          durch sein Tempo, etwa wenn alle dieselbe Tür nehmen.“ Was macht B besser?"
+        explanation: Ein Urteil überzeugt, wenn andere es prüfen können.
+        options:
+          - text: B nennt ein Kriterium, einen Grund und eine Szene.
+            correct: true
+            info: So kann man das Urteil prüfen.
+          - text: B ist sachlicher, weil darin gar nicht gewertet wird.
+            correct: false
+            info: "B wertet durchaus: „Komisch“."
+          - text: B verrät mehr vom Ende und hilft so beim Wählen.
+            correct: false
+            info: Eine Szene ist nicht das Ende.
+  - type: section
+    id: prinzip
+    title: Kriterium, Begründung, Beispiel
+    blocks:
+      - type: text
+        text: |-
+          Bei B weißt du, worauf geachtet wurde (ob der Film komisch ist), warum (sein Tempo) und wo man es sieht (die Tür). Genau das macht ein Urteil aus: ein **Kriterium** (worauf du schaust), eine **Begründung** (warum so) und ein **Beispiel** (wo man es merkt). Zum Beispiel: Die Sprache ist stark, weil die Sätze kurz sind, etwa beim ersten Brief. „Spannend“ allein ist noch kein Urteil.
+
+          Kriterien für ein Buch sind **Figuren**, **Spannung**, **Sprache** und **Gestaltung** (Bild, Karte, Schrift). Beim Film zählen auch Komik, Kamera und Ton.
+
+          Eine **Rezension** führt die Leser der Reihe nach: erst die **Angaben** (Titel, wer das Werk gemacht hat, Gattung), dann knapp der **Inhalt**, dann das **Urteil** nach Kriterien und am Schluss die **Empfehlung**, für wen oder warum nicht. Inhalt und Urteil trennst du, damit man sieht, was passiert und was du davon hältst. Das Ende verrätst du nicht, sonst nimmst du anderen die Spannung.
+
+          **Merke: Ein Urteil braucht Kriterium, Grund und Beispiel.**
+  - type: section
+    id: ueben
+    title: Üben
+    blocks:
       - type: vue-component
         id: re-lesen
         component: TextReader
@@ -45,52 +79,6 @@ blocks:
           - text: Im alten Leuchtturm liegen Briefe ohne Absender.
             correct: false
             info: Auch das gehört zum Inhalt.
-  - type: section
-    id: prinzip
-    title: Kriterien, Begründung, Beispiel
-    blocks:
-      - type: table
-        caption: So ist eine Rezension aufgebaut
-        header:
-          - Teil
-          - Was drinsteht
-        rowHeaders: true
-        rows:
-          - - Angaben
-            - Titel, wer das Werk gemacht hat, Gattung
-          - - Inhalt
-            - knapp, ohne das Ende
-          - - Urteil
-            - nach Kriterien, mit Begründung und Beispiel
-          - - Empfehlung
-            - für wen, oder warum nicht
-      - type: text
-        text: Kriterien sind Figuren, Spannung, Sprache und Gestaltung (Bild, Karte, Schrift). Bei einem Film zählen
-          auch Kamera und Ton.
-      - type: table
-        caption: Ein Urteil hat drei Teile
-        header:
-          - Teil
-          - Frage und Beispiel
-        rowHeaders: true
-        rows:
-          - - Kriterium
-            - Worauf schaust du? · Sprache
-          - - Begründung
-            - Warum so? · kurze Sätze
-          - - Beispiel
-            - Wo merkt man das? · beim ersten Brief
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text:
-              "Verrate das Ende nicht. „Spannend“ allein ist kein Urteil: Sag, was spannend macht. Am Schluss empfiehlst
-              du oder rätst ab, und für wen."
-  - type: section
-    id: ueben
-    title: Üben
-    blocks:
       - type: vue-component
         id: re-mark
         component: MarkingExercise
@@ -172,21 +160,6 @@ blocks:
           - Zwei Geschwister sitzen nach einem Streit auf dem Festland fest.
           - Überzeugend sind die knappen Dialoge, weil man den Streit fast hört.
           - Wer Familiengeschichten mag, sollte zugreifen.
-      - type: single-choice
-        id: re-vergleich
-        text: "Rezension A: „Mega Film, ich habe so gelacht, unbedingt ansehen!“ Rezension B: „Komisch ist der Film
-          durch sein Tempo, etwa wenn alle dieselbe Tür nehmen.“ Was macht B besser?"
-        explanation: Ein Urteil überzeugt, wenn andere es prüfen können.
-        options:
-          - text: B nennt ein Kriterium, einen Grund und eine Szene.
-            correct: true
-            info: So kann man das Urteil prüfen.
-          - text: B ist sachlicher, weil darin gar nicht gewertet wird.
-            correct: false
-            info: "B wertet durchaus: „Komisch“."
-          - text: B verrät mehr vom Ende und hilft so beim Wählen.
-            correct: false
-            info: Eine Szene ist nicht das Ende.
       - type: vue-component
         component: SchreibfahrplanAnzeige
         props:
@@ -245,20 +218,29 @@ blocks:
     blocks:
       - type: open-task
         id: re-offen
-        task: Schreib eine Rezension zu einem Buch, Film oder Spiel, das du kennst oder dir ausdenkst. Trenne Inhalt
-          und Urteil.
+        task: |-
+          Die Schülerzeitung braucht deine Rezension zum Jugendroman „Der Fahrstuhl zum Dach“ von T. Winter (ausgedacht). Auf deinem Zettel steht:
+
+          - Drei Nachbarskinder, Nuri, Jo und Ella, stecken abends im Fahrstuhl eines Hochhauses fest.
+          - „Mega spannend!!“
+          - Die Kapitel sind kurz und enden oft mitten in einer Frage.
+          - Die Gespräche klingen echt, etwa wenn Jo und Ella im Dunkeln streiten.
+          - Drei Kapitel lang erzählt nur der Hausmeister von früher, die Geschichte steht.
+          - Am Ende stellt sich heraus, dass Jo den Fahrstuhl heimlich angehalten hat.
+
+          Schreib die Rezension. Nicht jede Notiz darf so hinein.
         points:
-          - text: Titel und wer das Werk gemacht hat stehen da.
+          - text: Ich habe verschwiegen, dass Jo den Fahrstuhl angehalten hat.
             source: /urteilen/rezension/#prinzip
-          - text: Der Inhalt ist kurz und verrät das Ende nicht.
+          - text: Aus „Mega spannend“ ist ein Urteil mit Grund geworden, etwa die kurzen Kapitel, die mit einer Frage enden.
             source: /urteilen/rezension/#prinzip
-          - text: Zwei Kriterien haben je Begründung und Beispiel.
+          - text: "Ich habe die Gespräche mit dem Streit im Dunkeln als Beispiel gelobt und die Hausmeister-Kapitel als Schwäche benannt."
             source: /urteilen/rezension/#prinzip
-          - text: Am Schluss steht eine klare Empfehlung.
+          - text: Meine Empfehlung sagt, für wen sich das Buch lohnt.
             source: /urteilen/rezension/#prinzip
         solution: |-
-          Der Film „Die letzte Straßenbahn“ (erfunden, Regie: M. Sommer) ist eine Komödie über eine Nachtfahrt. Der Fahrer Emil muss fünf sehr verschiedene Fahrgäste ans Ziel bringen, während die Strecke gesperrt wird.
+          „Der Fahrstuhl zum Dach“ von T. Winter ist ein Jugendroman. Drei Nachbarskinder, Nuri, Jo und Ella, bleiben abends in einem Fahrstuhl stecken und müssen miteinander auskommen.
 
-          Die Figuren überzeugen, weil jede ein eigenes Ziel hat: Die Studentin etwa will nur schlafen und wird doch zur Vermittlerin. Die Kamera macht die Enge spürbar, weil sie fast nie den Wagen verlässt, zum Beispiel im langen Streit an der Haltestelle, den man nur durch die Scheibe sieht. Schwächer ist der Ton, denn die Musik erklärt jedes Gefühl, besonders beim Abschied des alten Ehepaars.
+          Die Spannung trägt, weil die Kapitel kurz sind und oft mitten in einer Frage enden, so dass man weiterliest. Auch die Figuren überzeugen: Ihre Gespräche klingen echt, etwa wenn Jo und Ella im Dunkeln streiten. Schwächer ist der Mittelteil, in dem drei Kapitel lang nur der Hausmeister von früher erzählt und die Geschichte stillsteht.
 
-          Ich empfehle den Film allen, die leise Komik mögen und keine Verfolgungsjagd erwarten.
+          Wer Geschichten auf engem Raum mag und ein langsames Stück in der Mitte aushält, sollte zugreifen.

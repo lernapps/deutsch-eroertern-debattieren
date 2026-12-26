@@ -6,13 +6,15 @@ competencies:
 scope: "Faktenargument, Autoritätsargument, normatives Argument. Absicht: informieren, überzeugen, appellieren.
   Sprachliche Mittel (rhetorische Frage, Wiederholung, Wir-Form, Aufforderung) mit Zitat und Wirkung."
 blocks:
+  - type: text
+    text: |
+      Du findest These und Argumente. Ein Aufruf in der Schülerzeitung will aber oft mehr als recht haben: Du sollst am Freitag kommen und abstimmen. Merkst du, womit und wie ein Text das versucht, entscheidest du selbst, ob du mitgehst.
   - type: section
     id: einstieg
-    title: Probier zuerst
+    title: Ein kleines Wort
     blocks:
       - type: text
-        text: "Du findest These und Argumente. Jetzt fragst du: Womit argumentiert die Person, was will sie, und wie
-          spricht sie dich an? Danach kannst du Art, Absicht und Mittel bestimmen."
+        text: "Zwei Zeitungen melden dasselbe: „Die Stadt hat vier neue Spielplätze gebaut.“ Eine schreibt noch ein Wort dazu."
       - type: single-choice
         id: abs-start
         text: „Die Stadt hat immerhin vier neue Spielplätze gebaut.“ Was tut das Wort „immerhin“?
@@ -21,7 +23,7 @@ blocks:
           - text: Es macht die Zahl genauer, sodass man sie prüfen kann.
             correct: false
             info: Die Zahl bleibt gleich.
-          - text: Es lobt die Zahl und macht aus der Meldung eine Wertung.
+          - text: Es bewertet die Zahl und macht aus der Meldung eine Meinung.
             correct: true
             info: Ohne das Wort bliebe nur die Tatsache.
           - text: Es fordert die Leser auf, die neuen Spielplätze zu nutzen.
@@ -29,41 +31,17 @@ blocks:
             info: Eine Aufforderung steht nicht da.
   - type: section
     id: prinzip
-    title: Drei Fragen an den Text
+    title: Womit, wozu und wie
     blocks:
-      - type: table
-        caption: Art des Arguments
-        header:
-          - Art
-          - Stützt sich auf
-        rowHeaders: true
-        rows:
-          - - Faktenargument
-            - "Tatsachen, Zahlen: „30 von 200 stehen draußen.“"
-          - - Autoritätsargument
-            - "eine Fachperson: „Die Ärztin rät dazu.“"
-          - - normatives Argument
-            - "einen Wert: „Gerecht ist, wenn alle sitzen können.“"
-      - type: table
-        caption: Absicht und Sprache
-        header:
-          - Absicht
-          - Zeichen im Text
-        rowHeaders: true
-        rows:
-          - - informieren
-            - sachliche Aussagen, keine Wertung
-          - - überzeugen
-            - These, Gründe, Antwort auf Einwände
-          - - appellieren
-            - Aufforderung („Kommt!“), du oder wir
       - type: text
         text: |-
-          **Sprachliche Mittel** sind Werkzeuge der Sprache. Eine **rhetorische Frage** erwartet keine Antwort. Eine **Wiederholung** hämmert einen Gedanken ein. Die **Wir-Form** macht die Leser zu Beteiligten. Nenne immer Mittel, Zitat und Wirkung.
+          „Immerhin“ fügt keine Tatsache hinzu, sagt aber, was du davon halten sollst: Es **wertet**, ebenso wie „nur“ oder „endlich“. Ein Text wirkt also auf drei Weisen, und für jede hast du eine Frage.
 
-          **So:** „‚Wir alle‘ (Z. 2) holt die Leser ins Boot.“ **So nicht:** „Der Text benutzt tolle Mittel.“
+          **Worauf stützt sich ein Satz?** Auf eine Zahl oder Tatsache, die man prüfen kann („30 von 200 stehen draußen“): das **Faktenargument**. Auf eine Person mit Fachwissen („Die Ärztin rät dazu“): das **Autoritätsargument**. Auf einen Wert, der vielen wichtig ist („Gerecht ist, wenn alle sitzen können“): das **normative Argument**. Steht nichts davon da, ist es kein Argument, sondern eine **bloße Behauptung**. Das passt zu den Teilen von vorhin: Eine Zählung als Beleg ergibt ein Faktenargument, eine Fachperson als Beleg ein Autoritätsargument.
 
-          Schon ein kleines Wort wie „immerhin“, „nur“ oder „endlich“ **wertet**. Und ein Satz, der nichts stützt und nichts belegt, ist eine **bloße Behauptung**, kein Argument.
+          **Wozu schreibt die Person?** Sie will **informieren** (sachlich, ohne Wertung), **überzeugen** (These, Gründe, Antwort auf Einwände) oder **appellieren**, also dich zum Handeln bringen („Kommt!“). Ein Aufruf tut oft beides: Er nennt erst Gründe und fordert dann auf.
+
+          **Wie spricht sie dich an?** Mit **sprachlichen Mitteln**. Eine **rhetorische Frage** erwartet keine Antwort, eine **Wiederholung** hämmert einen Gedanken ein, die **Wir-Form** macht dich zum Beteiligten, eine **Aufforderung** („Kommt!“) spricht dich direkt an, und ein **wertendes Wort** wie „immerhin“ schiebt dir ein Urteil unter. Nenne immer Mittel, Zitat und Wirkung: „Mit ‚nimmt uns Unterricht‘ (Z. 7) im Text ‚Hitzefrei ist keine Lösung‘ macht die Verfasserin die Leser zu Betroffenen.“ „Der Text benutzt tolle Mittel“ sagt nichts.
   - type: section
     id: ueben
     title: Lesen und bestimmen
@@ -88,16 +66,16 @@ blocks:
           file: sofa
       - type: matching
         id: abs-arten
-        text: Welche Art Argument ist es?
-        explanation: Frag, worauf sich der Satz stützt.
+        text: Worauf stützt sich der Satz?
+        explanation: Frag, was den Satz trägt. Eine Zahl, eine Fachperson, ein Wert oder gar nichts.
         pairs:
-          - left: „45 von 120 Kindern haben nichts zu trinken dabei.“
+          - left: "„Eine Zählung ergab: 17 Leute saßen in der Pause auf dem Boden.“"
             right: Faktenargument
-          - left: „Die Ergotherapeutin Frau Berger sagt …“
+          - left: „Frau Berger arbeitet als Ergotherapeutin und rät, mittags entspannt zu sitzen.“
             right: Autoritätsargument
-          - left: „Niemand soll am Boden sitzen müssen.“
+          - left: „Es ist nur gerecht, wenn alle einen Platz haben.“
             right: normatives Argument
-          - left: „Gebraucht ist sowieso immer besser.“
+          - left: „Ein Sofa ist für unsere Halle einfach genau richtig.“
             right: bloße Behauptung
       - type: matching
         id: abs-absichten
@@ -178,19 +156,24 @@ blocks:
     blocks:
       - type: open-task
         id: abs-offen
-        task:
-          "Untersuche den Sofa-Text in fünf bis sechs Sätzen: Absicht, ein Argument mit seiner Art und ein sprachliches
-          Mittel mit Zitat und Wirkung."
+        task: |-
+          Am Schwarzen Brett hängt ein Aushang (ausgedacht). Dein Bruder sagt: „Das ist doch nur eine Info, oder?“
+
+          - Neue Öffnungszeit im Jugendhaus: Ab nächster Woche ist dienstags bis 20 Uhr offen.
+          - Wollt ihr mitbestimmen, was dort passiert?
+          - Wir brauchen euch, jede Stimme zählt!
+          - Die Leiterin Frau Yilmaz, seit zehn Jahren in der Jugendarbeit, sagt: „Wo Jugendliche mitplanen, bleiben sie dabei.“
+          - Also kommt am Dienstag und macht mit!
+
+          Erkläre ihm in fünf bis sechs Sätzen, was der Aushang will, womit er es stützt und mit welchem Mittel er euch anspricht.
         points:
-          - text: Die Absicht ist genannt und mit einer Stelle belegt.
+          - text: Ich habe gesagt, dass nur der erste Satz informiert und der Aushang euch vor allem zum Kommen bringen will, belegt mit „kommt am Dienstag“.
             source: /untersuchen/absicht/#prinzip
-          - text: Ein Argument und seine Art sind richtig bestimmt.
+          - text: "Ich habe Frau Yilmaz als Autoritätsargument bestimmt: Sie leitet das Haus und kennt die Jugendarbeit seit Jahren."
             source: /untersuchen/absicht/#prinzip
-          - text: Ein Mittel ist mit Zitat in Anführungszeichen und Zeilenangabe belegt.
+          - text: Ich habe ein Mittel (rhetorische Frage, Wir-Form, Aufforderung oder wertendes Wort) wörtlich zitiert.
             source: /untersuchen/absicht/#prinzip
-          - text: Die Wirkung des Mittels ist erklärt.
+          - text: Ich habe gesagt, was das Mittel mit euch macht.
             source: /untersuchen/absicht/#prinzip
-        solution: "Der Text will die Leser dazu bringen, am Freitag für das Sofa zu stimmen (Z. 8 f.). Er stützt sich
-          unter anderem auf eine Fachperson, Frau Berger, also auf ein Autoritätsargument. Mit der rhetorischen Frage
-          „Habt ihr auch genug von harten Bänken?“ (Z. 1) holt er die Leser ab: Sie nicken innerlich, bevor ein Grund
-          genannt ist."
+        solution: |-
+          „Nur der erste Satz ist eine Info. Danach will der Aushang, dass wir am Dienstag kommen: ‚Kommt am Dienstag und macht mit!‘ Er stützt sich auf die Leiterin Frau Yilmaz, also auf ein Autoritätsargument. Mit der Frage ‚Wollt ihr mitbestimmen, was dort passiert?‘ spricht er uns direkt an. Man sagt innerlich Ja, bevor man überlegt hat, ob man wirklich hingehen will.“

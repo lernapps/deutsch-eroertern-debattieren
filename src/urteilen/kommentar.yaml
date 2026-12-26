@@ -6,14 +6,15 @@ competencies:
 scope: "Ein Kommentar: Anlass nennen, Position beziehen, Argumente steigernd ordnen, ein Gegenargument entkräften,
   zugespitzt schließen. Meldung und Meinung bleiben getrennt."
 blocks:
+  - type: text
+    text: |
+      Du hast untersucht, wie andere argumentieren. Jetzt will die Stadt das Hallenbad werktags schließen, in dem vielleicht du schwimmen gelernt hast. Die Zeitung meldet es nur. Willst du, dass Leute deine Sicht lesen und mitdenken, schreibst du einen Kommentar.
   - type: section
     id: einstieg
-    title: Lies zuerst
+    title: Zwei Texte, ein Bad
     blocks:
       - type: text
-        text: "Du hast fremde Argumente untersucht, jetzt beziehst du selbst Position. Eine Nachricht (hier: Meldung)
-          sagt, was geschieht. Ein Kommentar sagt, was davon zu halten ist. Danach kannst du beides unterscheiden und
-          selbst kommentieren."
+        text: "Zum Hallenbad stehen zwei Texte in der Zeitung. Lies, ab wo du erfährst, was jemand davon hält."
       - type: vue-component
         id: ko-lesen
         component: TextReader
@@ -48,30 +49,15 @@ blocks:
             info: „sollte“ zeigt eine Meinung.
   - type: section
     id: prinzip
-    title: Die vier Teile
+    title: Melden und Stellung nehmen
     blocks:
-      - type: table
-        caption: So baut sich ein Kommentar auf
-        header:
-          - Teil
-          - Aufgabe und Beispiel
-        rowHeaders: true
-        rows:
-          - - Anlass
-            - "in einem Satz: Worum geht es? · „Das Hallenbad soll ab März werktags schließen.“"
-          - - Position
-            - was hältst du davon? · „spart an der falschen Stelle“
-          - - Argumente
-            - steigernd, das stärkste zuletzt · Schulen, Verein, Schwimmen lernen
-          - - Schluss
-            - zugespitzt, ohne Neues · „bevor das Wasser abgelassen ist“
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: "Meldung und Meinung trennst du. In der Meldung steht kein „leider“. Ein Gegenargument nennst du kurz
-              und entkräftest es. Zugespitzt ist ein Schluss, wenn er kurz ist und ein Bild oder einen Gegensatz nutzt.
-              Flach wäre: „Deshalb bin ich dagegen.“"
+      - type: text
+        text: |-
+          Der erste Text ist eine **Nachricht** (eine Meldung): Er sagt, was geschieht, ohne „leider“ und ohne „sollte“. Der zweite ist ein **Kommentar**: Er sagt, was davon zu halten ist, und begründet es.
+
+          Damit Leser folgen, nennt er zuerst in einem Satz den **Anlass** („Nun soll das Bad also an fünf Tagen dunkel bleiben.“) und dann seine **Position** („Wer das Bad unter der Woche schließt, spart an der falschen Stelle.“). Dann kommen die **Argumente**, steigernd, das stärkste zuletzt. Wer ein Gegenargument kennt, nennt es kurz und entkräftet es, denn die Leser denken es ohnehin: Ein Bad kostet Geld, aber Kinder, die nicht schwimmen können, kosten mehr. Am Ende steht ein **zugespitzter** Schluss, kurz, mit einem Bild oder Gegensatz („bevor das Wasser abgelassen ist“). Flach wäre „Deshalb bin ich dagegen“, und ein neues Argument gehört nicht mehr hinein.
+
+          **Merke: In der Meldung berichtest du, im Kommentar beziehst du Position und begründest sie.**
   - type: section
     id: ueben
     title: Üben
@@ -205,23 +191,26 @@ blocks:
     blocks:
       - type: open-task
         id: ko-offen
-        task: "Schreib einen Kommentar zur erfundenen Meldung: „Die Stadt will im Zentrum freitags keine Autos zulassen.“"
+        task: |-
+          Die Schülerzeitung bittet dich um einen Kommentar. Das liegt auf deinem Tisch (ausgedacht):
+
+          - **Meldung:** „Die Stadt will ein Jahr lang freitags von 12 bis 18 Uhr keine Autos ins Zentrum lassen. Der Stadtrat stimmt im März ab.“
+          - **Buchhändlerin Frau Lang:** „Freitagnachmittag verkaufe ich am meisten. Viele holen ihre Bestellung mit dem Auto ab.“
+          - **Elternrat:** „Freitagmittag wird der Schulweg über den Markt eng. Zweimal musste ein Auto vor einem Kind scharf bremsen.“
+
+          Schreib den Kommentar. Nimm Stellung und gehe auf die Stimme ein, die gegen deine Meinung spricht.
         points:
-          - text: Der Anlass steht in einem Satz ohne Wertung.
+          - text: Mein Anlass nennt das Probejahr am Freitagnachmittag, ohne schon zu werten.
             source: /urteilen/kommentar/#prinzip
-          - text: Deine Position ist deutlich.
+          - text: "Ich habe die Sorge von Frau Lang (oder des Elternrats) wiedergegeben und entkräftet, nicht bloß weggewischt."
             source: /urteilen/kommentar/#prinzip
-          - text: Die Argumente steigern sich, ein Gegenargument ist entkräftet.
+          - text: Meine Argumente steigen, und am Ende steht das, bei dem am meisten auf dem Spiel steht, etwa die Sicherheit auf dem Schulweg.
             source: /urteilen/kommentar/#prinzip
-          - text: Der Schluss ist zugespitzt und bringt nichts Neues.
+          - text: Mein Schlusssatz spitzt zu und bringt kein neues Argument.
             source: /urteilen/kommentar/#prinzip
         solution: |-
-          Freitags soll das Zentrum autofrei werden. Das ist ein Schritt, den die Stadt wagen sollte.
+          Ein Jahr lang soll das Zentrum freitagnachmittags autofrei sein. Die Stadt sollte das wagen.
 
-          Wer am Freitag über den Marktplatz geht, hört heute vor allem Motoren. Ohne Autos wird der Platz zum Treffpunkt, weil man sich dort wieder unterhalten kann.
+          Ohne Autos wird der Markt zu einem Platz, auf dem man stehen bleiben und reden kann. Die Buchhändlerin Frau Lang fürchtet um ihren besten Verkaufstag, und diese Sorge ist ernst. Doch wer Bestellungen abholt, kann am Rand des Zentrums parken, und wer in Ruhe bummelt, bleibt länger. Vor allem aber zählt der Schulweg: Zweimal musste dort schon ein Auto scharf vor einem Kind bremsen. Ein drittes Mal sollte es nicht geben.
 
-          Außerdem hätten die Cafés Platz für Tische im Freien, und davon lebt ein Zentrum. Wichtiger noch: Kinder kommen sicher über die Straße, weil niemand mehr zwischen parkenden Wagen hervortreten muss.
-
-          Die Geschäfte fürchten um Kundschaft, und diese Sorge ist ernst. Doch wer zu Fuß bummelt, bleibt länger, und am Rand der Innenstadt gibt es Parkplätze. Ein Probejahr würde zeigen, wer recht hat.
-
-          Am Ende zählt, wem die Stadt gehört: den Autos oder den Menschen.
+          Ein Freitag ohne Autos kostet ein paar Schritte mehr. Ein Unfall kostet mehr, als sich zurückholen lässt.

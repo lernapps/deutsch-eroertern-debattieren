@@ -1,6 +1,6 @@
 ---
 title: Hitzefrei ist keine Lösung
-author: Jana Wolff aus Klasse 10 (erfunden)
+author: Jana Wolff (erfunden)
 source: eigener Text für diese App, Person, Zählung und Zahlen erfunden
 licence: CC-BY-4.0
 ---
@@ -14,7 +14,7 @@ Denn Hitzefrei nimmt uns Unterricht,
 den wir später nachholen müssen.
 Außerdem warten zu Hause oft dieselben 31 Grad,
 und jüngere Kinder stehen vor verschlossener Tür.
-Die Klasse 9 hat im Juni eine Woche lang gemessen:
+Die Umwelt-AG hat im Juni eine Woche lang gemessen:
 In Räumen mit Außenrollos war es mittags
 im Schnitt vier Grad kühler als in Räumen ohne.
 Vier Grad sind der Unterschied zwischen Dösen und Denken.

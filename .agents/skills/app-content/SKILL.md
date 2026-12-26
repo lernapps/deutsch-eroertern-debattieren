@@ -30,9 +30,20 @@ Die „Ich kann“-Sätze stehen in der Karte (deutsch.json) und im Bauauftrag.
 
 ## Content structure
 
-Je Seite: Abschnitt `einstieg` (eine Aufgabe zum Ausprobieren), `prinzip` (Regel, Beispiel, Gegenbeispiel, typischer
-Fehler), `ueben` (leicht zu schwer), am Kapitelende `schreiben` mit `open-task` (2 bis 5 Prüfpunkte, Musterlösung).
-Jede Seite eine eigene Streitfrage oder ein eigener Text; keine durchgehende Geschichte. Höchstens 350 Wörter Lesetext.
+Je Inhaltsseite in dieser Reihenfolge:
+
+1. Ein Textblock vor dem ersten Abschnitt: knüpft an die vorige Seite an und nennt in einer Lage aus dem Leben, wozu man
+   das lernt (nicht „Hier lernst du …“).
+2. Abschnitt `einstieg`: ein Fund oder Rätsel, an dem man selbst etwas bemerkt (Titel benennt den Fund).
+3. Abschnitt `prinzip`: eine Erklärung im Fließtext, die diesen Fund erklärt, mit höchstens einem Merksatz. Keine zweite
+   Box mit demselben Inhalt. Tabelle nur als Wortvorrat, Definition nur für ein neues Fachwort, Bild nur, wenn es etwas
+   zeigt, was der Text nicht kann.
+4. Abschnitt `ueben`: leicht zu schwer, begründen und anwenden.
+5. Offene Aufgabe (außer `muster` und `sichten`): Lage mit Adressat, abgedrucktes Material (ausgedacht), Urteil oder
+   Transfer; 2 bis 5 Prüfpunkte nennen den Inhalt, der an diesem Material stehen muss; Musterlösung erfüllt genau diese.
+
+Jede Seite eine eigene Streitfrage oder ein eigener Text; keine durchgehende Geschichte. Höchstens 350 Wörter
+Erklärtext. Keine Klassenstufe in Texten, auch nicht in Szenen, Autorenzeilen oder Zählungen („Umwelt-AG“ statt Klasse).
 
 ## Terminology
 
@@ -53,11 +64,14 @@ Debatte: Rollen und Redezeiten im Text beschrieben, keine Namen geschützter For
   ihr Name die Lösung nicht verrät.
 - Schreibwege: Karten-Sortieren mit `Schreibfahrplan` nur in Kapitel 1 und 2 (`schreibformen-{linear,dialektisch}.yaml`).
   Ab Kapitel 3 zeigt `SchreibfahrplanAnzeige` die Station, dazu eine Aufgabe zum Überarbeiten eines Entwurfs.
-- Gewicht: Zuerst zählt die Schwere der Folge, dann wie viele, dann der Beleg. Beleg-Wörter und Mengenwörter stehen
+- Gewicht: Zuerst zählt die Schwere der Folge (schwer: Gesundheit, Sicherheit, gleiche Chancen, Lernen; mittel: Alltag spürbar
+  geändert; leicht: Geschmack, Bequemlichkeit), dann wie viele, dann der Beleg. Beleg-Wörter und Mengenwörter stehen
   bei allen Gewichten, damit man das Gewicht nicht am Satzanfang abliest.
 - Lesen und Markieren: `TextReader` und `MarkingExercise` (dünne Hüllen) mit Texten in `src/texts/*.md`; jeder Text
   braucht `source` und `licence`.
 - Pflichtübung je Seite: eine feste Frage der Runtime. Offene Aufgabe: `open-task`, `source` als `/kapitel/seite/#abschnitt`.
+  Zitate mit „>“ im Aufgabentext lehnt der Build ab: Material als Liste oder Absatz schreiben.
+- Zuordnungen: Etiketten neutral und gleich gebaut; sie verraten die Lösung sonst (Auswahlfrage statt Zuordnung).
 - Einfachauswahl: immer drei Antworten, richtige Stelle gemischt, richtige nicht auffällig die längste (Test
   `Zufall.test.ts`).
 
@@ -87,6 +101,11 @@ und Zahlen sind erfunden und auf der Seite als erfunden gekennzeichnet. Echte Ta
 - Zitate auf anderen Seiten und in Musterlösungen wörtlich am Text prüfen; Zeilenangaben an der angezeigten Zählung.
 - Eine „richtige“ Zusammenfassung nennt nur, was im Gespräch wirklich gesagt wurde.
 - Falsche Antworten sind knapp daneben (schiefe Zusammenfassung, neues Argument im Schluss), nicht unhöflich oder absurd.
+- Die erste Erklärung eines Fundes steht in `prinzip`, nie als Lösungshinweis in der Frage davor.
 - Musterlösungen erfüllen jeden Punkt ihrer Checkliste und antworten genau auf die gestellte Frage.
 - Wer eine Lösung oder Frage ändert, prüft, ob die Aufgaben darüber noch zum selben Text passen.
 - Karten im Schreibfahrplan sind als Frage oder Moment formuliert, damit nicht das erste Wort die Station verrät.
+- Merksatz und Erklärung sagen das, was der Fund gezeigt hat; das Beispiel in `prinzip` ist nie die richtige Option
+  einer Übung darunter.
+- Herkunftsmarkierte Figurennamen bekommen nicht die Rolle, die etwas falsch macht.
+- Zitate aus einem abgedruckten Text stehen in der Erklärung wörtlich.

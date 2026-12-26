@@ -1,7 +1,7 @@
 ---
 title: Neues Sofa für die Pausenhalle?
-author: Schülerzeitung (erfunden)
-source: eigener Text für diese App, Person und Zahlen erfunden
+author: M. Haas (erfunden)
+source: Schülerzeitung; eigener Text für diese App, Personen erfunden
 licence: CC-BY-4.0
 ---
 Habt ihr auch genug von harten Bänken?

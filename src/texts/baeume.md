@@ -1,6 +1,6 @@
 ---
 title: Mehr Bäume auf den Schulhof
-author: R. Demir aus Klasse 10 (erfunden)
+author: R. Demir (erfunden)
 source: eigener Text für diese App, Person und Zahlen erfunden
 licence: CC-BY-4.0
 ---
@@ -8,7 +8,7 @@ Unser Schulhof ist im Sommer eine graue Fläche.
 Die Stadt sollte dort endlich Bäume pflanzen.
 Denn an heißen Tagen wird der Beton so warm,
 dass viele in der Pause im Flur bleiben.
-Eine Zählung der Klasse 10 zeigt:
+Eine Zählung der Umwelt-AG zeigt:
 An sonnigen Tagen stehen nur 30 von 200 Kindern draußen.
 Manche sagen, Bäume kosten zu viel Pflege.
 Doch die Gartengruppe hat angeboten,
