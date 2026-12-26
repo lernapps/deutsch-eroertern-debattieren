@@ -16,8 +16,8 @@ blocks:
         text: "Lies diese Zeilen an die Schulleitung (ausgedacht). Sie haben Überleitungen und klingen wie ein Argument."
       - type: single-choice
         id: ls-check1
-        text: „Ein Garten ist gut. Außerdem ist er schön. Vor allem ist er toll.“ Welche Frage der Checkliste verneint
-          dieser Text am deutlichsten?
+        text: „Ein Garten ist gut. Außerdem ist er schön. Vor allem ist er toll.“ Welche Frage sollte sich die Person
+          beim Überarbeiten vor allem stellen?
         explanation: Überleitungen allein genügen nicht. Ohne Begründung und Beispiel steht nur eine Behauptung da.
         options:
           - text: Hat jedes Argument Begründung und Beispiel oder Beleg?

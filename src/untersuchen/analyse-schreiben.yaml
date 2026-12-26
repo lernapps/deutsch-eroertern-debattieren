@@ -15,6 +15,23 @@ blocks:
     blocks:
       - type: text
         text: "Jemand hat zu einem Sofa-Aufruf aus der Schülerzeitung die erste Zeile der Analyse geschrieben. Wer den Aufruf nicht kennt, weiß danach fast nichts."
+      # reading-text
+      - type: vue-component
+        id: an-sofa
+        component: TextReader
+        props:
+          id: sofa-analyse
+          name: Neues Sofa für die Pausenhalle, Aufruf von M. Haas
+          categories:
+            - id: mittel
+              name: Sprachliches Mittel
+          text:
+            file: sofa
+          credit:
+            file: sofa
+            as: credit
+        nojs:
+          file: sofa
       - type: multiple-choice
         id: an-start
         text: "Zum Sofa-Aufruf aus der Schülerzeitung beginnt jemand: „Im Text geht es um ein Sofa.“ Was fehlt dieser
@@ -39,7 +56,7 @@ blocks:
     blocks:
       - type: text
         text: |-
-          Wer den Text nicht kennt, braucht zuerst den Steckbrief. Deshalb nennt die **Einleitung** Autorin oder Autor, Titel, Textsorte, Quelle und Thema. Der **Hauptteil** führt dann durch den Text: zuerst knapp den Inhalt, ohne Wertung, danach den Aufbau und die Argumentation (These, Argumente, ihre Art, Einwände), dann die Sprache, jedes Mittel mit Zitat, Zeile und Wirkung. Der **Schluss** zieht ein Fazit, was der Text will und ob er es erreicht.
+          M. Haas fordert etwas, und wer den Text nicht kennt, braucht zuerst den Steckbrief. Deshalb nennt die **Einleitung** Autorin oder Autor, Titel, Textsorte, Quelle und Thema. Der **Hauptteil** führt dann durch den Text: zuerst knapp den Inhalt, ohne Wertung, danach den Aufbau und die Argumentation (These, Argumente, ihre Art, Einwände), dann die Sprache, jedes Mittel mit Zitat, Zeile und Wirkung. Der **Schluss** zieht ein Fazit, was der Text will und ob er es erreicht.
 
           Du schreibst im **Präsens**, weil der Text ja jetzt vor dir liegt. Deine Meinung zur Sache bleibt draußen: Du untersuchst, wie der Text überzeugt, nicht, ob du für Sofas bist. So kann ein Absatz zur Sprache klingen: „Der Text beginnt mit der rhetorischen Frage ‚Habt ihr auch genug von harten Bänken?‘ (Z. 1). Sie holt die Leser dort ab, wo sie selbst stehen, und macht sie für die Forderung bereit.“
   - type: section
@@ -51,7 +68,7 @@ blocks:
         text: Ordne die Sätze einer kurzen Analyse.
         explanation: Einleitung, Inhalt, Argumentation, Sprache, Fazit.
         items:
-          - Der Aufruf „Neues Sofa für die Pausenhalle?“ aus der Schülerzeitung wirbt für neue Sitzmöbel.
+          - Der Aufruf „Neues Sofa für die Pausenhalle?“ von M. Haas aus der Schülerzeitung wirbt für neue Sitzmöbel.
           - Der Text beklagt die harten Bänke, nennt Gründe und lädt zur Sitzung ein.
           - Die Aussage der Ergotherapeutin stützt die Forderung, ein Autoritätsargument.
           - Die Wiederholung „Niemand … niemand!“ macht die Forderung eindringlich.
@@ -167,6 +184,8 @@ blocks:
         id: an-offen
         task: Lies den Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff. Jemand aus eurer Klasse war nicht da und hat den Text nicht gelesen. Schreib ihr oder ihm eine Sachtextanalyse, aus der man ohne den Text versteht, was er fordert und wie er überzeugen will.
         points:
+          - text: Meine Einleitung nennt Jana Wolff, den Titel, die Textsorte Kommentar, die Schülerzeitung und das Thema, und ich schreibe im Präsens.
+            source: /untersuchen/analyse-schreiben/#prinzip
           - text: "Ich habe die These genannt: Die Schule braucht Räume, die kühl bleiben, nicht Hitzefrei."
             source: /untersuchen/analyse-schreiben/#prinzip
           - text: Ich habe den Beleg (vier Grad kühler mit Außenrollos) und den Einwand zu den Kosten mit der Antwort (Förderverein, lange Haltbarkeit) erklärt.
@@ -176,7 +195,7 @@ blocks:
           - text: "Mein Schluss sagt, was der Text erreichen will: überzeugen und die Stadt noch vor dem nächsten Sommer zum Handeln bringen."
             source: /untersuchen/absicht/#prinzip
         solution: |-
-          Der Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff (erfunden), ein eigener Text dieser App, behandelt heiße Klassenräume.
+          Der Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff (erfunden) aus der Schülerzeitung behandelt heiße Klassenräume.
 
           Die Verfasserin schildert zuerst einen Tag mit 31 Grad, lehnt Hitzefrei ab und fordert kühle Räume. Danach begründet sie dies, antwortet auf den Einwand der Kosten und ruft die Stadt zum Handeln auf.
 

@@ -37,7 +37,7 @@ blocks:
         text: |-
           „Immerhin“ fügt keine Tatsache hinzu, sagt aber, was du davon halten sollst: Es **wertet**, ebenso wie „nur“ oder „endlich“. Ein Text wirkt also auf drei Weisen, und für jede hast du eine Frage.
 
-          **Worauf stützt sich ein Satz?** Auf eine Zahl oder Tatsache, die man prüfen kann („30 von 200 stehen draußen“): das **Faktenargument**. Auf eine Person mit Fachwissen („Die Ärztin rät dazu“): das **Autoritätsargument**. Auf einen Wert, der vielen wichtig ist („Gerecht ist, wenn alle sitzen können“): das **normative Argument**. Steht nichts davon da, ist es kein Argument, sondern eine **bloße Behauptung**.
+          **Worauf stützt sich ein Satz?** Auf eine Zahl oder Tatsache, die man prüfen kann („30 von 200 stehen draußen“): das **Faktenargument**. Auf eine Person mit Fachwissen („Die Ärztin rät dazu“): das **Autoritätsargument**. Auf einen Wert, der vielen wichtig ist („Gerecht ist, wenn alle sitzen können“): das **normative Argument**. Steht nichts davon da, ist es kein Argument, sondern eine **bloße Behauptung**. Das passt zu den Teilen von vorhin: Eine Zählung als Beleg ergibt ein Faktenargument, eine Fachperson als Beleg ein Autoritätsargument.
 
           **Wozu schreibt die Person?** Sie will **informieren** (sachlich, ohne Wertung), **überzeugen** (These, Gründe, Antwort auf Einwände) oder **appellieren**, also dich zum Handeln bringen („Kommt!“). Ein Aufruf tut oft beides: Er nennt erst Gründe und fordert dann auf.
 
@@ -69,9 +69,9 @@ blocks:
         text: Worauf stützt sich der Satz?
         explanation: Frag, was den Satz trägt. Eine Zahl, eine Fachperson, ein Wert oder gar nichts.
         pairs:
-          - left: „Gestern saßen zur Pause 17 Leute auf dem Fußboden.“
+          - left: "„Eine Zählung ergab: 17 Leute saßen in der Pause auf dem Boden.“"
             right: Faktenargument
-          - left: „Frau Berger arbeitet als Ergotherapeutin und rät zu festen Sitzen.“
+          - left: „Frau Berger arbeitet als Ergotherapeutin und rät, mittags entspannt zu sitzen.“
             right: Autoritätsargument
           - left: „Es ist nur gerecht, wenn alle einen Platz haben.“
             right: normatives Argument
@@ -162,14 +162,14 @@ blocks:
           - Neue Öffnungszeit im Jugendhaus: Ab nächster Woche ist dienstags bis 20 Uhr offen.
           - Wollt ihr mitbestimmen, was dort passiert?
           - Wir brauchen euch, jede Stimme zählt!
-          - Die Leiterin Frau Yilmaz sagt: „Nur wer kommt, kann mitreden.“
+          - Die Leiterin Frau Yilmaz, seit zehn Jahren in der Jugendarbeit, sagt: „Wo Jugendliche mitplanen, bleiben sie dabei.“
           - Also kommt am Dienstag und macht mit!
 
           Erkläre ihm in fünf bis sechs Sätzen, was der Aushang will, womit er es stützt und mit welchem Mittel er euch anspricht.
         points:
           - text: Ich habe gesagt, dass nur der erste Satz informiert und der Aushang euch vor allem zum Kommen bringen will, belegt mit „kommt am Dienstag“.
             source: /untersuchen/absicht/#prinzip
-          - text: "Ich habe Frau Yilmaz als Autoritätsargument bestimmt: Sie ist die Leiterin des Hauses."
+          - text: "Ich habe Frau Yilmaz als Autoritätsargument bestimmt: Sie leitet das Haus und kennt die Jugendarbeit seit Jahren."
             source: /untersuchen/absicht/#prinzip
           - text: Ich habe ein Mittel (rhetorische Frage, Wir-Form oder Aufforderung) wörtlich zitiert.
             source: /untersuchen/absicht/#prinzip

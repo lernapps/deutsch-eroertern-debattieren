@@ -171,6 +171,7 @@ blocks:
           Die Schulkonferenz fragt: „Soll es eine Stunde Sport mehr in der Woche geben?“ Du bist dafür. Auf dem Tisch liegt (ausgedacht):
 
           - **Brief eines Elternpaars:** „Dann endet der Dienstag erst um 16 Uhr, und unser Kind muss die spätere Bahn nehmen.“
+          - **Stundenplan-AG:** „Der Plan ist voll. Eine Stunde mehr nimmt Zeit zum Üben am Nachmittag weg.“
           - **Sportlehrkraft:** „Nur im Sportunterricht bewegen sich wirklich alle, auch die ohne Verein.“
           - **Befragung in eurer Klasse:** 9 von 28 bewegen sich außerhalb der Schule fast nie.
 
@@ -185,8 +186,8 @@ blocks:
           - text: Mein Hauptteil endet mit meinem stärksten Argument, die Gegenseite kommt davor.
             source: /dialektisch/muster/#prinzip
         solution: |-
-          [Gegenseite] Manche Eltern wenden ein, der Dienstag ende dann erst um 16 Uhr und ihr Kind müsse die spätere Bahn nehmen.
+          [Gegenseite] Die Stundenplan-AG wendet ein, die Stunde nehme Zeit zum Üben weg. Manche Eltern wenden außerdem ein, der Dienstag ende dann erst um 16 Uhr und ihr Kind müsse die spätere Bahn nehmen.
 
           [Deine Seite] Dem steht entgegen, dass nur im Sportunterricht wirklich alle mitmachen, auch die ohne Verein. Vor allem aber bewegen sich laut unserer Befragung 9 von 28 außerhalb der Schule fast nie. Für sie ist die zusätzliche Stunde oft die einzige Bewegung.
 
-          [Schluss] Zwar wird der Dienstag länger. Schwerer wiegt jedoch die Gesundheit derer, die sich sonst kaum bewegen, denn eine spätere Bahn ist lästig, Bewegungsmangel schadet auf Dauer. Die Stunde sollte kommen, am besten nicht ganz am Ende des Dienstags.
+          [Schluss] Zwar wird der Dienstag länger. Schwerer wiegt jedoch die Gesundheit derer, die sich sonst kaum bewegen, denn eine spätere Bahn ist lästig und Üben lässt sich verlegen, Bewegungsmangel aber schadet auf Dauer. Die Stunde sollte kommen, am besten nicht ganz am Ende des Dienstags.

@@ -35,12 +35,12 @@ blocks:
     blocks:
       - type: definition
         term: Antrag
-        explanation: Die Ja-Nein-Frage, über die debattiert und am Ende abgestimmt wird.
+        explanation: "Der Vorschlag, über den debattiert und abgestimmt wird, gestellt als Ja-Nein-Frage: „Soll …?“"
       - type: text
         text: |-
           Ein Antrag braucht zwei mögliche Antworten, sonst gibt es keine Seiten. Die Seiten werden **zugelost**, und du bleibst bei deiner, auch wenn du privat anders denkst. So hörst du, wie gut die andere Seite ist.
 
-          Die Debatte hat drei Runden. In der **Eröffnung** hat jede Person zwei Minuten und stellt ihre Seite mit einem Argument vor, etwa: „Unser Antrag: Die Pause soll länger werden. Wir sagen Ja, weil man dann in Ruhe essen kann. Wer in der Schlange steht, hat heute oft nur fünf Minuten am Tisch. Darum bitten wir um eure Stimme.“ In der **freien Aussprache** von zusammen acht Minuten knüpfen kurze Beiträge an das Gesagte an: erst wiedergeben, dann antworten. In der **Schlussrunde** hat jede Person eine Minute und zieht Bilanz, ohne Neues, denn darauf könnte niemand mehr antworten.
+          Die Debatte hat drei Runden. In der **Eröffnung** hat jede Person zwei Minuten und stellt ihre Seite mit einem Argument vor, etwa: „Unser Antrag: Soll die Pause länger werden? Wir sagen Ja, weil man dann in Ruhe essen kann. Wer in der Schlange steht, hat heute oft nur fünf Minuten am Tisch. Darum bitten wir um eure Stimme.“ In der **freien Aussprache** von zusammen acht Minuten knüpfen kurze Beiträge an das Gesagte an: erst wiedergeben, dann antworten. In der **Schlussrunde** hat jede Person eine Minute und zieht Bilanz, ohne Neues, denn darauf könnte niemand mehr antworten.
 
           Damit das fair bleibt, reden beide Seiten gleich lang, eine Glocke zeigt das Ende, du sprichst nur, wenn du das Wort hast, und du greifst **Argumente** an, nicht Menschen. **Merke: Feste Seite, gleiche Zeit, Angriff nur auf Argumente.**
   - type: section
@@ -81,7 +81,7 @@ blocks:
           - Über den Antrag wird abgestimmt.
       - type: single-choice
         id: de-vorbereiten
-        text: Dir wird die Nein-Seite zum Antrag „Handys sollen in der Pause verboten werden“ zugelost, obwohl du dafür
+        text: Dir wird die Nein-Seite zum Antrag „Sollen Handys in der Pause verboten werden?“ zugelost, obwohl du dafür
           bist. Wie bereitest du dich vor?
         explanation: Wer die stärksten Einwände kennt, kann antworten.
         options:
@@ -129,7 +129,7 @@ blocks:
       - type: open-task
         id: de-offen
         task: |-
-          Antrag: „Soll es freitags keine Hausaufgaben geben?“ Du hast die Ja-Seite. Die Gegenseite hat eröffnet:
+          Antrag: „Soll es freitags keine Hausaufgaben geben?“ Du hast die Ja-Seite und hast eröffnet: „Wir sagen Ja, weil man sich am Wochenende erholen muss.“ Dann die Gegenseite:
 
           „Wir sagen Nein. Wer freitags nichts übt, hat am Montag alles vergessen. Und viele machen ihre Aufgaben gern am Freitag, damit das Wochenende frei bleibt.“
 
@@ -139,11 +139,11 @@ blocks:
             source: /leiten/debatte/#prinzip
           - text: "Auf das Vergessen antworte ich mit einem Grund, etwa: Geübt werden kann am Freitag im Unterricht."
             source: /leiten/debatte/#prinzip
-          - text: Auf das freie Wochenende antworte ich, dass ohne Hausaufgaben ohnehin das ganze Wochenende frei ist.
+          - text: Auf das freie Wochenende antworte ich mit einem Grund, etwa dass es ohne Hausaufgaben ohnehin frei ist.
             source: /leiten/debatte/#prinzip
           - text: Meine Schlussrede sagt, welches Argument stehen geblieben ist, und bringt nichts Neues.
             source: /leiten/debatte/#prinzip
         solution: |-
           Antwort: „Ihr sagt, man vergesse bis Montag alles. Geübt werden kann aber am Freitag im Unterricht, wo jemand helfen kann. Und ihr sagt, viele erledigten die Aufgaben freitags, um das Wochenende frei zu haben. Ohne Hausaufgaben ist es schon am Freitagmittag frei, ohne dass jemand erst noch arbeiten muss.“
 
-          Schluss: „Ihr hattet zwei Punkte, das Vergessen und das freie Wochenende. Für das erste haben wir den Unterricht genannt, das zweite spricht sogar für uns. Stehen bleibt unser Ziel: ein Wochenende zum Erholen. Darum sagen wir Ja.“
+          Schluss: „Ihr hattet zwei Punkte, das Vergessen und das freie Wochenende. Für das erste haben wir den Unterricht genannt, das zweite spricht sogar für uns. Stehen bleibt unser Argument: Am Wochenende muss man sich erholen. Darum sagen wir Ja.“
