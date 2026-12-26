@@ -143,7 +143,7 @@ Checkliste (siehe „Notes“). Sie ersetzen Tabellen und Merke-Boxen, die dasse
 - [x] Gliedern: gliederung, einleitung-schluss, lineare-schreiben nach Nachtrag 7
 - [x] Dialektisch: muster, abwaegen-schreiben nach Nachtrag 7
 - [x] Gliedern: gliederung, einleitung-schluss, lineare-schreiben nach Nachtrag 7 (oben versehentlich vor der Arbeit abgehakt)
-- [ ] Material: sichten, aus-material-schreiben nach Nachtrag 7
+- [x] Material: sichten, aus-material-schreiben nach Nachtrag 7
 - [ ] Untersuchen: zerlegen, absicht, analyse-schreiben nach Nachtrag 7, Klassenstufen aus Texten
 - [ ] Urteilen: kommentar, rezension nach Nachtrag 7
 - [ ] Leiten: diskussionsleitung, debatte nach Nachtrag 7, Klassenstufe aus Szene; Startseite

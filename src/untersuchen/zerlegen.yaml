@@ -7,13 +7,15 @@ scope:
   "Fremde Sachtexte zerlegen: These, Begründung, Beispiel, Beleg, Gegenargument, Entkräftung, Überredung, Information.
   Signalwörter wie „denn“, „zwar … aber“, „laut“."
 blocks:
+  - type: text
+    text: |
+      Bisher hast du Argumente selbst gebaut. Fordert aber jemand in der Schülerzeitung etwas und du sollst dafür unterschreiben, willst du wissen: Was davon ist begründet, was ist bloß ein Fall, und was nur Druck? Dafür nimmst du den Text in seine Teile auseinander.
   - type: section
     id: einstieg
-    title: Lies zuerst
+    title: Ein Kommentar unter der Lupe
     blocks:
       - type: text
-        text: Bisher hast du Argumente gebaut. Jetzt liest du den Text einer anderen Person und suchst die Bausteine.
-          Danach kannst du These und Argumente herausarbeiten.
+        text: "Lies den Kommentar. Achte darauf, welche Sätze die Forderung stützen und welcher ihr widerspricht."
       - type: vue-component
         id: ze-lesen
         component: TextReader
@@ -52,33 +54,17 @@ blocks:
             info: Das ist eine Antwort auf einen Einwand, nicht das Ziel.
   - type: section
     id: prinzip
-    title: Frag jeden Satz
+    title: Was tut der Satz für die These?
     blocks:
-      - type: table
-        caption: Acht Typen und ihre Fragen
-        header:
-          - Typ
-          - Frage und Signal
-        rowHeaders: true
-        rows:
-          - - These
-            - "Worüber streitet man? Signal: sollte, muss"
-          - - Begründung
-            - "Warum? Signal: denn, weil"
-          - - Beispiel
-            - "Welcher Fall? Signal: gestern, neulich"
-          - - Beleg
-            - "Wer hat es gezählt oder gesagt? Signal: laut, Befragung"
-          - - Gegenargument
-            - "Was spricht dagegen? Signal: zwar, manche sagen"
-          - - Entkräftung
-            - "Warum trägt das nicht? Signal: aber, doch"
-          - - Überredung
-            - "Wird gedrängt statt begründet? Signal: sonst, alle"
-          - - Information
-            - "Teilt der Satz nur mit? Signal: gibt, seit"
       - type: text
-        text: Ein Signalwort ist nur ein Hinweis. Entscheidend ist, was der Satz im Text tut.
+        text: |-
+          R. Demir will, dass die Stadt Bäume pflanzt. Dieser Satz ist die **These**: Darüber streitet man, oft erkennst du sie an „sollte“ oder „muss“. Jeden anderen Satz fragst du, was er **für diese These tut**.
+
+          Er kann sie stützen. Eine **Begründung** sagt, warum (Signal: „denn“, „weil“). Ein **Beispiel** erzählt einen einzelnen Fall („Gestern …“). Ein **Beleg** nennt, woher man etwas weiß, eine Zählung, Befragung oder Fachperson („laut …“). Er kann ihr auch widersprechen: Das **Gegenargument** nennt, was dagegen spricht („Manche sagen …“, „zwar“), und die **Entkräftung** antwortet darauf und zeigt, warum es nicht trägt („doch“, „aber“).
+
+          Und manche Sätze stützen gar nicht. Eine **Information** teilt nur etwas mit, etwa was vor dem Eingang steht. **Überredung** drängt, ohne einen Grund zu nennen („Sonst verpasst du alles!“).
+
+          Signalwörter helfen beim Suchen, entscheiden aber nicht: Ein „laut“ macht noch keinen Beleg, und ein Satz ohne „weil“ kann trotzdem begründen. **Merke: Entscheidend ist, was der Satz im Text tut.**
   - type: section
     id: ueben
     title: Markieren und zerlegen
@@ -167,17 +153,25 @@ blocks:
     blocks:
       - type: open-task
         id: ze-offen
-        task: "Erkläre in vier bis fünf Sätzen, wie R. Demir im Text „Mehr Bäume auf den Schulhof“ argumentiert: These,
-          Begründung, Beleg, Einwand."
+        task: |-
+          Deine Freundin Mia schickt dir einen Text (ausgedacht) und schreibt: „Die Sache mit der Nachbarin beweist es doch! Da kann man nicht widersprechen.“
+
+          - (1) Der Fahrradkeller braucht neue Lampen.
+          - (2) Denn dort ist es so dunkel, dass man sein Schloss kaum findet.
+          - (3) Gestern ist meine Nachbarin dort über ein Pedal gestolpert.
+          - (4) Wer dagegen ist, dem sind die Kinder egal.
+          - (5) Zwar kosten Lampen Geld.
+          - (6) Aber sparsame Lampen verbrauchen weniger Strom als die alten.
+
+          Antworte Mia: Ist die Forderung bewiesen? Erkläre ihr, was die Sätze tun und was noch fehlt.
         points:
-          - text: Die These ist mit eigenen Worten und richtig genannt.
+          - text: "Ich habe (3) als Beispiel bestimmt: ein einzelner Fall, der nicht zeigt, wie oft so etwas passiert."
             source: /untersuchen/zerlegen/#prinzip
-          - text: Begründung und Beleg sind unterschieden.
+          - text: "Ich habe (4) als Überredung erkannt: Der Satz macht Druck, nennt aber keinen Grund."
             source: /untersuchen/zerlegen/#prinzip
-          - text: Das Gegenargument und die Antwort darauf sind genannt.
+          - text: Ich habe (1) als These, (2) als Begründung und (5) und (6) als Einwand mit Antwort bestimmt.
             source: /untersuchen/zerlegen/#prinzip
-          - text: Mindestens eine Stelle ist mit Zeilenangabe belegt.
-            kind: form
-        solution: R. Demir fordert, dass die Stadt Bäume auf den Schulhof pflanzt (Z. 2). Begründet wird das damit,
-          dass der Beton an heißen Tagen viele im Flur hält (Z. 3 f.). Als Beleg dient eine Zählung der Klasse 10. Den
-          Einwand, Bäume machten Arbeit, beantwortet der Text mit dem Angebot der Gartengruppe.
+          - text: Ich habe gesagt, dass ein Beleg fehlt, etwa eine Zählung oder Befragung dazu, wie oft man dort stolpert oder suchen muss.
+            source: /untersuchen/zerlegen/#prinzip
+        solution: |-
+          „Nein, bewiesen ist das nicht. Satz 1 ist die These, 2 begründet sie. 3 erzählt nur, was einer Nachbarin passiert ist, das ist ein Beispiel, kein Beleg. Satz 4 macht Druck, ohne etwas zu begründen. 5 ist ein Gegenargument und 6 die Antwort darauf. Stark würde der Text erst mit einem Beleg, etwa wenn die Rad-AG zählt, wie viele im Keller schon gestolpert sind oder ihr Schloss nicht fanden.“

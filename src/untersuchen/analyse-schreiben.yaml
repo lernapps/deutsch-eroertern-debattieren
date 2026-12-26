@@ -6,14 +6,15 @@ competencies:
 scope: "Aufbau einer Sachtextanalyse: Einleitung mit Autorin oder Autor, Titel, Textsorte, Quelle, Thema; Hauptteil
   mit knappem Inhalt im Präsens, Aufbau, Argumentation, Sprache; Schluss mit Fazit zu Absicht und Wirkung."
 blocks:
+  - type: text
+    text: |
+      These, Argumente, Absicht und Mittel findest du. Stell dir vor, jemand aus eurer Klasse hat gefehlt und soll morgen mitreden, wie überzeugend ein Kommentar ist. Lauter lose Funde helfen da nicht. Es braucht einen Text, der alles in eine Ordnung bringt.
   - type: section
     id: einstieg
-    title: Probier zuerst
+    title: Ein Anfang, der wenig verrät
     blocks:
       - type: text
-        text:
-          Du kannst untersuchen. Eine Analyse ordnet deine Funde in einen Text. Danach weißt du, was an welche Stelle
-          gehört.
+        text: "Jemand hat zu einem Sofa-Aufruf aus der Schülerzeitung die erste Zeile der Analyse geschrieben. Wer den Aufruf nicht kennt, weiß danach fast nichts."
       - type: multiple-choice
         id: an-start
         text: "Zum Sofa-Aufruf aus der Schülerzeitung beginnt jemand: „Im Text geht es um ein Sofa.“ Was fehlt dieser
@@ -36,29 +37,11 @@ blocks:
     id: prinzip
     title: Der Bauplan der Analyse
     blocks:
-      - type: table
-        caption: Teile und Inhalt
-        header:
-          - Teil
-          - Was drinsteht
-        rowHeaders: true
-        rows:
-          - - Einleitung
-            - Autorin oder Autor, Titel, Textsorte, Quelle, Thema
-          - - Inhalt
-            - knapp, im Präsens, ohne Wertung
-          - - Aufbau und Argumentation
-            - These, Argumente, Art, Einwände
-          - - Sprache
-            - Mittel, Zitat mit Zeile, Wirkung
-          - - Schluss
-            - Fazit zu Absicht und Wirkung
-      - type: example
-        title: Ein Absatz zur Sprache
-        blocks:
-          - type: text
-            text: „Der Text beginnt mit der rhetorischen Frage ‚Habt ihr auch genug von harten Bänken?‘ (Z. 1). Sie holt
-              die Leser dort ab, wo sie selbst stehen, und macht sie für die Forderung bereit.“
+      - type: text
+        text: |-
+          Wer den Text nicht kennt, braucht zuerst den Steckbrief. Deshalb nennt die **Einleitung** Autorin oder Autor, Titel, Textsorte, Quelle und Thema. Der **Hauptteil** führt dann durch den Text: zuerst knapp den Inhalt, ohne Wertung, danach den Aufbau und die Argumentation (These, Argumente, ihre Art, Einwände), dann die Sprache, jedes Mittel mit Zitat, Zeile und Wirkung. Der **Schluss** zieht ein Fazit, was der Text will und ob er es erreicht.
+
+          Du schreibst im **Präsens**, weil der Text ja jetzt vor dir liegt. Deine Meinung zur Sache bleibt draußen: Du untersuchst, wie der Text überzeugt, nicht, ob du für Sofas bist. So kann ein Absatz zur Sprache klingen: „Der Text beginnt mit der rhetorischen Frage ‚Habt ihr auch genug von harten Bänken?‘ (Z. 1). Sie holt die Leser dort ab, wo sie selbst stehen, und macht sie für die Forderung bereit.“
   - type: section
     id: ueben
     title: Selbst üben
@@ -182,24 +165,23 @@ blocks:
             info: Das verfälscht den Text.
       - type: open-task
         id: an-offen
-        task: Lies den Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff. Schreib dazu eine Sachtextanalyse und
-          überarbeite sie beim Vergleichen mit den Prüfpunkten.
+        task: Lies den Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff. Jemand aus eurer Klasse war nicht da und hat den Text nicht gelesen. Schreib ihr oder ihm eine Sachtextanalyse, aus der man ohne den Text versteht, was er fordert und wie er überzeugen will.
         points:
-          - text: Die Einleitung nennt Autorin, Titel, Textsorte, Quelle und Thema.
+          - text: "Ich habe die These genannt: Die Schule braucht Räume, die kühl bleiben, nicht Hitzefrei."
             source: /untersuchen/analyse-schreiben/#prinzip
-          - text: Der Inhalt ist knapp und steht im Präsens.
-            source: /untersuchen/analyse-schreiben/#prinzip
-          - text: These, Argumente und Absicht sind benannt.
+          - text: Ich habe den Beleg (vier Grad kühler mit Außenrollos) und den Einwand zu den Kosten mit der Antwort (Förderverein, lange Haltbarkeit) erklärt.
             source: /untersuchen/absicht/#prinzip
-          - text: Jedes Mittel hat Zitat, Zeile und Wirkung, der Schluss zieht ein Fazit.
+          - text: "Ich habe ein Mittel mit Zitat, Zeile und Wirkung beschrieben, etwa „Wer soll so eine Arbeit schreiben?“ (Z. 3)."
             source: /untersuchen/analyse-schreiben/#prinzip
+          - text: "Mein Schluss sagt, was der Text erreichen will: überzeugen und die Stadt noch vor dem nächsten Sommer zum Handeln bringen."
+            source: /untersuchen/absicht/#prinzip
         solution: |-
-          Der Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff aus Klasse 10 (erfunden), ein eigener Text dieser App, behandelt heiße Klassenräume.
+          Der Kommentar „Hitzefrei ist keine Lösung“ von Jana Wolff (erfunden), ein eigener Text dieser App, behandelt heiße Klassenräume.
 
           Die Verfasserin schildert zuerst einen Tag mit 31 Grad, lehnt Hitzefrei ab und fordert kühle Räume. Danach begründet sie dies, antwortet auf den Einwand der Kosten und ruft die Stadt zum Handeln auf.
 
-          Ihre These lautet, die Schule brauche Räume, die kühl bleiben (Z. 6). Sie begründet sie damit, dass Hitzefrei Unterricht koste (Z. 7 f.) und zu Hause oft dieselbe Hitze herrsche (Z. 9 f.). Als Beleg dient eine Messung der Klasse 9 (Z. 11–13), also ein Faktenargument. Den Einwand, Rollos seien teuer (Z. 15), entkräftet sie mit dem Förderverein und der langen Haltbarkeit (Z. 16 f.).
+          Ihre These lautet, die Schule brauche Räume, die kühl bleiben (Z. 6). Sie begründet sie damit, dass Hitzefrei Unterricht koste (Z. 7 f.) und zu Hause oft dieselbe Hitze herrsche (Z. 9 f.). Als Beleg dient eine Messung der Umwelt-AG (Z. 11–13): Mit Außenrollos war es mittags vier Grad kühler, also ein Faktenargument. Den Einwand, Rollos seien teuer (Z. 15), entkräftet sie mit dem Förderverein und der langen Haltbarkeit (Z. 16 f.).
 
           Die rhetorische Frage „Wer soll so eine Arbeit schreiben?“ (Z. 3) lässt die Leser mitfühlen. Die Gegenüberstellung „zwischen Dösen und Denken“ (Z. 14) macht die vier Grad anschaulich.
 
-          Der Text will überzeugen und appelliert am Ende an die Stadt. Er wirkt glaubhaft, weil er zählt und einen Einwand ernst nimmt.
+          Der Text will überzeugen und appelliert am Ende, die Stadt solle noch vor dem nächsten Sommer handeln. Er wirkt glaubhaft, weil er eine Messung nennt und einen Einwand ernst nimmt.
