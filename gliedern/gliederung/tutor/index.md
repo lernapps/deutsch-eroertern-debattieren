@@ -43,36 +43,35 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Eine Erörterung mit einer numerischen Gliederung planen.
 
-### Probier zuerst
+Argumente ordnen kannst du. Erklärst du aber der Schulleitung in einem langen Text, warum ein Schulgarten sinnvoll ist, verlierst du leicht den Faden. Dafür machst du vorher einen Plan mit Nummern.
 
-Du kannst Argumente schon nach Stärke ordnen. Für einen langen Text brauchst du mehr: einen Plan mit Nummern.
-Nach dieser Seite kannst du eine Erörterung so gliedern. Eine **Erörterung** ist ein Text, der eine
-Frage mit Argumenten klärt, oft eine Streitfrage.
+### Zweimal dieselben Gründe
+
+**Beispiel: Zwei Pläne für denselben Text (ausgedacht)**
+
+**Plan A:** Viele fänden den Schulhof schöner. Einige hätten ein neues Hobby. Wer gestresst ist, käme dort zur Ruhe und bliebe gesünder.
+
+**Plan B:** Wer gestresst ist, käme dort zur Ruhe und bliebe gesünder. Viele fänden den Schulhof schöner. Einige hätten ein neues Hobby.
 
 - Aufgabe `gl-start` (unten)
 
-### So sieht eine Gliederung aus
+### Der Plan mit Nummern
 
-Eine **numerische Gliederung** ist ein Plan, der jedem Teil eine Nummer gibt. Du schreibst sie kurz, in Stichworten oder knappen Sätzen,
-also in kurzen Wortgruppen. Hier übst du die **lineare** Erörterung: Du gehst nur in eine Richtung, von
-leicht nach schwer. Die dialektische mit Pro und Contra kommt im nächsten Kapitel.
+- **Erörterung**: Ein Text, der eine Frage mit Argumenten klärt, oft eine Streitfrage.
 
-Welche Form passt, verrät die Frage. Eine **Sachfrage** oder W-Frage („Warum ist ein Schulgarten sinnvoll?“,
-„Welche Folgen hat …?“) verlangt Antworten in eine Richtung: linear. Eine **Entscheidungsfrage** („Sollen …?“)
-verlangt Ja oder Nein und deshalb beide Seiten: dialektisch.
+Plan A wirkt, weil er steigt. Deshalb schreibst du eine **numerische Gliederung**: Jeder Teil bekommt eine Nummer, dahinter stehen nur Stichworte.
 
-Zuerst zählt, wie ernst die Folge ist, etwa für Gesundheit, Sicherheit oder gleiche Chancen. Viele Betroffene und ein Beleg machen ein Argument stärker, ersetzen aber keine ernste Folge. Ein Beleg ist eine Zählung, Befragung oder Fachperson.
+Vorn steht **1**, die Einleitung mit dem Anlass (warum die Frage gerade aufkommt) und der Frage. **2** ist der Hauptteil. Seine Argumente sind Unterpunkte, 2.1, 2.2, 2.3, ohne Lücke, und das schwerste steht zuletzt. **3** ist der Schluss: deine Antwort und ein Ausblick, also was nun geschehen soll. Zwei Gedanken zu einem Argument werden 2.3.1 und 2.3.2, ein einzelner Unterpunkt steht nie.
 
-- Aufgabe `gl-form` (unten)
+Was wiegt schwer? Zuerst zählt, wie ernst die Folge ist, etwa für Gesundheit, Sicherheit, gleiche Chancen oder das Lernen: Das ist schwer. Mittel ist, was den Alltag spürbar ändert, ohne ernsten Schaden. Leicht ist, was nur Geschmack oder Bequemlichkeit betrifft. Viele Betroffene und ein Beleg (eine Zählung, Befragung oder Fachperson) machen ein Argument stärker, ersetzen aber keine ernste Folge.
+
+Ob eine **lineare** Erörterung passt, verrät die Frage: „Warum ist ein Schulgarten sinnvoll?“ fragt nach Gründen, alle Antworten zeigen in eine Richtung. „Soll die Schule einen Garten anlegen?“ verlangt Ja oder Nein und deshalb beide Seiten. Das ist die dialektische Erörterung.
+
+**Merke: Gliedern heißt nummerieren, und im Hauptteil steigt das Gewicht.**
 
 Bild: Gliederung: 1 Einleitung. 2 Hauptteil mit 2.1 leichtem, 2.2 mittlerem und 2.3 schwerem Argument. 2.3 ist in 2.3.1 und 2.3.2 geteilt. Die Balken neben den Argumenten werden länger. 3 Schluss. Bildunterschrift: Je länger der Balken, desto schwerer wiegt das Argument.
 
-**Merke: Regeln für die Nummern**
-
-- **1 Einleitung:** der Anlass (warum die Frage gerade aufkommt) und die Frage.
-- **2 Hauptteil:** die Argumente als 2.1, 2.2, 2.3, ohne Lücke, das stärkste zuletzt.
-- **3 Schluss:** Fazit (deine Antwort) und Ausblick (was nun geschehen soll).
-- Teilst du einen Punkt, braucht er **mindestens zwei** Unterpunkte: 2.3.1 und 2.3.2.
+- Aufgabe `gl-form` (unten)
 
 - Aufgabe `gl-regel` (unten)
 
@@ -90,14 +89,14 @@ Jetzt drei Argumente. Frag bei jedem: Wie ernst ist die Folge? Wie viele betriff
 
 ### Aufgabe gl-start
 
-- Aufgabe: Du schreibst für ein Schulgartenprojekt. Welches Argument stellst du ans Ende, damit es am längsten wirkt?
+- Aufgabe: Warum hat die Schulleitung nach Plan A mehr Grund, zuzustimmen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ 90 von 100 Befragten fänden den Schulhof dann viel schöner. – Eine große Zahl, aber die Folge ist klein.
-  - ✓ Acht Klassen würden dort jede Woche Biologie lernen. – Viele, regelmäßig und fürs Lernen wichtig.
-  - ✗ Wer gern gärtnert, hätte dort ein neues Hobby. – Es betrifft nur einige.
-- Lösung: Acht Klassen würden dort jede Woche Biologie lernen.
-- Erklärung: Am Ende steht das stärkste Argument. Zuerst zählt, wie ernst die Folge ist.
+  - ✓ Plan A endet mit dem Grund, bei dem am meisten auf dem Spiel steht. – Was zuletzt kommt, bleibt im Kopf, und hier ist es die Gesundheit.
+  - ✗ Plan A beginnt mit dem Grund, dem die meisten Leute zustimmen. – Wie viele zustimmen, sagt wenig darüber, wie ernst die Folge ist.
+  - ✗ Plan A nennt seine Gründe genauer und mit mehr Zahlen als B. – Die drei Sätze sind in beiden Plänen Wort für Wort gleich.
+- Lösung: Plan A endet mit dem Grund, bei dem am meisten auf dem Spiel steht.
+- Erklärung: Der schwerste Grund gehört ans Ende.
 - Link: [../?via=tutor#gl-start](../?via=tutor#gl-start)
 
 ### Aufgabe gl-form
@@ -165,8 +164,7 @@ Jetzt drei Argumente. Frag bei jedem: Wie ernst ist die Folge? Wie viele betriff
   - Nr. 27: Frage: Warum wäre ein späterer Schulbeginn sinnvoll? Gib jedem Baustein seine Nummer. Alle Argumente antworten in dieselbe Richtung. - Laut Verkehrsbetrieb wären die Busse morgens spürbar leerer. - Die Frage wird beantwortet, und es steht da, was nun geschehen soll. - An unserer Schule wird diskutiert, den Beginn auf neun Uhr zu legen. - Die Argumente (Hauptteil) - Man könnte gemütlicher frühstücken. → Lösung: - 1 An unserer Schule wird diskutiert, den Beginn auf neun Uhr zu legen. - 2 Die Argumente (Hauptteil) - 2.1 Man könnte gemütlicher frühstücken. - 2.2 Laut Verkehrsbetrieb wären die Busse morgens spürbar leerer. - 3 Die Frage wird beantwortet, und es steht da, was nun geschehen soll.
   - Nr. 28: Frage: Warum ist ein fleischfreier Tag in der Mensa sinnvoll? Gib jedem Baustein seine Nummer. Alle Argumente antworten in dieselbe Richtung. - Die Frage wird beantwortet, und es steht da, was nun geschehen soll. - Die Mensa plant einen neuen Speiseplan. - Laut Küchenleitung sähe der Speiseplan etwas bunter aus. - Man lernt Gerichte kennen, die man noch nie probiert hat. - Die Argumente (Hauptteil) → Lösung: - 1 Die Mensa plant einen neuen Speiseplan. - 2 Die Argumente (Hauptteil) - 2.1 Laut Küchenleitung sähe der Speiseplan etwas bunter aus. - 2.2 Man lernt Gerichte kennen, die man noch nie probiert hat. - 3 Die Frage wird beantwortet, und es steht da, was nun geschehen soll.
   - Nr. 29: Frage: Welche Gefahren bringen Schulranzen mit Flügeln? Gib jedem Baustein seine Nummer. Alle Argumente antworten in dieselbe Richtung. - Viele Spinde sind für Flügel zu klein. - Die Frage wird beantwortet, und es steht da, was nun geschehen soll. - Die Argumente (Hauptteil) - Laut Flugschule müsste man erst monatelang fliegen üben. - Ein Erfinder stellt Schulranzen mit Flügeln vor. → Lösung: - 1 Ein Erfinder stellt Schulranzen mit Flügeln vor. - 2 Die Argumente (Hauptteil) - 2.1 Viele Spinde sind für Flügel zu klein. - 2.2 Laut Flugschule müsste man erst monatelang fliegen üben. - 3 Die Frage wird beantwortet, und es steht da, was nun geschehen soll.
-  - Nr. 30: Frage: Welche Probleme bringt ein Schulgarten mit sich? Gib jedem Baustein seine Nummer. Alle Argumente antworten in dieselbe Richtung. - Die Frage wird beantwortet, und es steht da, was nun geschehen soll. - Laut Hausmeisterin müsste in den Ferien jemand gießen, und niemand hat sich gemeldet. - Manche mögen keine Erde an den Händen. - Die Argumente (Hauptteil) - Hinter der Turnhalle liegt eine Fläche brach. → Lösung: - 1 Hinter der Turnhalle liegt eine Fläche brach. - 2 Die Argumente (Hauptteil) - 2.1 Manche mögen keine Erde an den Händen. - 2.2 Laut Hausmeisterin müsste in den Ferien jemand gießen, und niemand hat sich gemeldet. - 3 Die Frage wird beantwortet, und es steht da, was nun geschehen soll.
-- Hier stehen die Nummern 1 bis 30 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 29 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe gl-fehler
 
@@ -219,18 +217,17 @@ Jetzt drei Argumente. Frag bei jedem: Wie ernst ist die Folge? Wie viele betriff
   - Nr. 26: Frage: Welche Gefahren bringen Schulranzen mit Flügeln? Gib jedem Baustein seine Nummer. Alle Argumente antworten in dieselbe Richtung. - Man könnte abstürzen und sich schwer verletzen. - Die Argumente (Hauptteil) - Viele Spinde sind für Flügel zu klein. - Die Frage wird beantwortet, und es steht da, was nun geschehen soll. - Laut Flugschule müsste man erst monatelang fliegen üben. - Ein Erfinder stellt Schulranzen mit Flügeln vor. → Lösung: - 1 Ein Erfinder stellt Schulranzen mit Flügeln vor. - 2 Die Argumente (Hauptteil) - 2.1 Viele Spinde sind für Flügel zu klein. - 2.2 Laut Flugschule müsste man erst monatelang fliegen üben. - 2.3 Man könnte abstürzen und sich schwer verletzen. - 3 Die Frage wird beantwortet, und es steht da, was nun geschehen soll.
   - Nr. 27: Frage: Warum wäre einheitliche Kleidung an unserer Schule sinnvoll? Gib jedem Baustein seine Nummer. Alle Argumente antworten in dieselbe Richtung. - Niemand würde mehr wegen seiner Kleidung ausgeschlossen. - Die Frage wird beantwortet, und es steht da, was nun geschehen soll. - Morgens würde man etwas schneller fertig. - Ein Elternbrief schlägt Schulkleidung vor. - Laut Umfrage würde Markenkleidung kaum noch eine Rolle spielen. - Die Argumente (Hauptteil) → Lösung: - 1 Ein Elternbrief schlägt Schulkleidung vor. - 2 Die Argumente (Hauptteil) - 2.1 Morgens würde man etwas schneller fertig. - 2.2 Laut Umfrage würde Markenkleidung kaum noch eine Rolle spielen. - 2.3 Niemand würde mehr wegen seiner Kleidung ausgeschlossen. - 3 Die Frage wird beantwortet, und es steht da, was nun geschehen soll.
   - Nr. 28: Frage: Warum wäre ein späterer Schulbeginn sinnvoll? Gib jedem Baustein seine Nummer. Alle Argumente antworten in dieselbe Richtung. - Die Frage wird beantwortet, und es steht da, was nun geschehen soll. - An unserer Schule wird diskutiert, den Beginn auf neun Uhr zu legen. - Man könnte gemütlicher frühstücken. - Ausgeschlafen lernt man besser, und das zählt in jeder Stunde. - Die Argumente (Hauptteil) - Laut Verkehrsbetrieb wären die Busse morgens spürbar leerer. → Lösung: - 1 An unserer Schule wird diskutiert, den Beginn auf neun Uhr zu legen. - 2 Die Argumente (Hauptteil) - 2.1 Man könnte gemütlicher frühstücken. - 2.2 Laut Verkehrsbetrieb wären die Busse morgens spürbar leerer. - 2.3 Ausgeschlafen lernt man besser, und das zählt in jeder Stunde. - 3 Die Frage wird beantwortet, und es steht da, was nun geschehen soll.
-  - Nr. 29: Frage: Warum ist ein fleischfreier Tag in der Mensa sinnvoll? Gib jedem Baustein seine Nummer. Alle Argumente antworten in dieselbe Richtung. - Die Frage wird beantwortet, und es steht da, was nun geschehen soll. - Die Mensa plant einen neuen Speiseplan. - Laut Küchenleitung sähe der Speiseplan etwas bunter aus. - Man lernt Gerichte kennen, die man noch nie probiert hat. - Wer zu Hause kein Gemüse bekommt, äße endlich welches. - Die Argumente (Hauptteil) → Lösung: - 1 Die Mensa plant einen neuen Speiseplan. - 2 Die Argumente (Hauptteil) - 2.1 Laut Küchenleitung sähe der Speiseplan etwas bunter aus. - 2.2 Man lernt Gerichte kennen, die man noch nie probiert hat. - 2.3 Wer zu Hause kein Gemüse bekommt, äße endlich welches. - 3 Die Frage wird beantwortet, und es steht da, was nun geschehen soll.
-- Hier stehen die Nummern 1 bis 29 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 28 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe gl-eigen
 
-- Aufgabe: Schreib zur Frage „Warum sollte die Schulbibliothek in der Mittagspause öffnen?“ eine numerische Gliederung. Sammle drei Argumente für eine Seite und ordne sie. Ein Argument darfst du in zwei Unterpunkte teilen. Schreib darunter einen Satz: Warum wiegt dein letztes Argument am schwersten?
+- Aufgabe: Du bist in der Schülervertretung. Die Schulleitung fragt: „Warum sollte die Schulbibliothek in der Mittagspause öffnen? Schickt mir bis Freitag eure Gliederung.“ An der Pinnwand hängen Zettel (ausgedacht): - **A:** „Die Stühle dort sind bequemer als im Flur.“ - **B:** „Wer zu Hause keinen ruhigen Schreibtisch hat, könnte dort arbeiten. Bei unserer Befragung war das jede fünfte Person.“ - **C:** „Mittags bräuchte man eine Aufsicht, die kostet Zeit.“ - **D:** „Man könnte dort in Lexika nachschlagen.“ - **E:** „Beim Nachschlagen könnte man dort Ältere fragen, wenn man etwas nicht versteht.“ Schreib die Gliederung für die Schulleitung. Nicht jeder Zettel passt, und zwei Zettel gehören zusammen unter einen Punkt. Schreib darunter einen Satz, warum dein letztes Argument am schwersten wiegt.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Meine Gliederung hat Einleitung (1), Hauptteil (2) und Schluss (3). Quelle: [/gliedern/gliederung/#prinzip](../../../gliedern/gliederung/#prinzip)
-  - P2 (Inhalt) Die Argumente stehen als 2.1, 2.2, 2.3 und werden schwerer. Quelle: [/gliedern/gliederung/#prinzip](../../../gliedern/gliederung/#prinzip)
-  - P3 (Inhalt) Kein Unterpunkt steht allein. Quelle: [/gliedern/gliederung/#prinzip](../../../gliedern/gliederung/#prinzip)
-  - P4 (Form) Die Punkte stehen in Stichworten, nur die Begründung darunter ist ein Satz.
-- Musterantwort: **1** Anlass: Bibliothek mittags zu. Frage: Warum sollte sie öffnen? **2** Argumente dafür - **2.1** gemütlicher Ort zum Schmökern - **2.2** Hilfe bei Hausaufgaben - **2.2.1** Lexika und Rechner - **2.2.2** ältere Jugendliche als Helfer - **2.3** ruhiger Arbeitsplatz für viele ohne eigenen Schreibtisch, laut Befragung jede dritte Person **3** Fazit: Öffnen lohnt sich vor allem für Kinder ohne Schreibtisch. Ausblick: Aufsicht durch Eltern. 2.3 wiegt am schwersten: Es betrifft viele, es geht um gleiche Chancen, und eine Befragung belegt es.
+  - P1 (Inhalt) Zettel C steht nicht unter meinen Argumenten, weil er gegen das Öffnen spricht und die Frage nur nach Gründen dafür fragt. Quelle: [/gliedern/gliederung/#prinzip](../../../gliedern/gliederung/#prinzip)
+  - P2 (Inhalt) D und E stehen als zwei Unterpunkte unter einem gemeinsamen Argument, etwa „Hilfe beim Lernen“. Quelle: [/gliedern/gliederung/#prinzip](../../../gliedern/gliederung/#prinzip)
+  - P3 (Inhalt) A steht vor der Lernhilfe (D und E), und B steht ganz zuletzt. Quelle: [/gliedern/gliederung/#prinzip](../../../gliedern/gliederung/#prinzip)
+  - P4 (Inhalt) Bei B habe ich gesagt, dass es um gleiche Chancen geht: Manche haben sonst keinen Ort zum Arbeiten. Quelle: [/gliedern/gliederung/#prinzip](../../../gliedern/gliederung/#prinzip)
+- Musterantwort: **1** Anlass: Bibliothek mittags zu. Frage: Warum sollte sie öffnen? **2** Gründe dafür - **2.1** bequemere Plätze als im Flur - **2.2** Hilfe beim Lernen - **2.2.1** Nachschlagen in Lexika - **2.2.2** Ältere erklären, was man nicht versteht - **2.3** ruhiger Arbeitsplatz für alle, die zu Hause keinen haben (jede fünfte Person) **3** Antwort: Öffnen lohnt sich vor allem für Kinder ohne Schreibtisch. Ausblick: Aufsicht klären. B wiegt am schwersten, weil es um gleiche Chancen geht. C kommt nicht hinein, weil er gegen das Öffnen spricht.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#gl-eigen](../?via=tutor#gl-eigen)

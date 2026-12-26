@@ -43,31 +43,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Argumentarten, die Absicht und sprachliche Mittel bestimmen.
 
-### Probier zuerst
+Du findest These und Argumente. Ein Aufruf in der Schülerzeitung will aber oft mehr als recht haben: Du sollst am Freitag kommen und abstimmen. Merkst du, womit und wie ein Text das versucht, entscheidest du selbst, ob du mitgehst.
 
-Du findest These und Argumente. Jetzt fragst du: Womit argumentiert die Person, was will sie, und wie spricht sie dich an? Danach kannst du Art, Absicht und Mittel bestimmen.
+### Ein kleines Wort
+
+Zwei Zeitungen melden dasselbe: „Die Stadt hat vier neue Spielplätze gebaut.“ Eine schreibt noch ein Wort dazu.
 
 - Aufgabe `abs-start` (unten)
 
-### Drei Fragen an den Text
+### Womit, wozu und wie
 
-Art des Arguments:
-- Art | Stützt sich auf
-- Faktenargument | Tatsachen, Zahlen: „30 von 200 stehen draußen.“
-- Autoritätsargument | eine Fachperson: „Die Ärztin rät dazu.“
-- normatives Argument | einen Wert: „Gerecht ist, wenn alle sitzen können.“
+„Immerhin“ fügt keine Tatsache hinzu, sagt aber, was du davon halten sollst: Es **wertet**, ebenso wie „nur“ oder „endlich“. Ein Text wirkt also auf drei Weisen, und für jede hast du eine Frage.
 
-Absicht und Sprache:
-- Absicht | Zeichen im Text
-- informieren | sachliche Aussagen, keine Wertung
-- überzeugen | These, Gründe, Antwort auf Einwände
-- appellieren | Aufforderung („Kommt!“), du oder wir
+**Worauf stützt sich ein Satz?** Auf eine Zahl oder Tatsache, die man prüfen kann („30 von 200 stehen draußen“): das **Faktenargument**. Auf eine Person mit Fachwissen („Die Ärztin rät dazu“): das **Autoritätsargument**. Auf einen Wert, der vielen wichtig ist („Gerecht ist, wenn alle sitzen können“): das **normative Argument**. Steht nichts davon da, ist es kein Argument, sondern eine **bloße Behauptung**. Das passt zu den Teilen von vorhin: Eine Zählung als Beleg ergibt ein Faktenargument, eine Fachperson als Beleg ein Autoritätsargument.
 
-**Sprachliche Mittel** sind Werkzeuge der Sprache. Eine **rhetorische Frage** erwartet keine Antwort. Eine **Wiederholung** hämmert einen Gedanken ein. Die **Wir-Form** macht die Leser zu Beteiligten. Nenne immer Mittel, Zitat und Wirkung.
+**Wozu schreibt die Person?** Sie will **informieren** (sachlich, ohne Wertung), **überzeugen** (These, Gründe, Antwort auf Einwände) oder **appellieren**, also dich zum Handeln bringen („Kommt!“). Ein Aufruf tut oft beides: Er nennt erst Gründe und fordert dann auf.
 
-**So:** „‚Wir alle‘ (Z. 2) holt die Leser ins Boot.“ **So nicht:** „Der Text benutzt tolle Mittel.“
-
-Schon ein kleines Wort wie „immerhin“, „nur“ oder „endlich“ **wertet**. Und ein Satz, der nichts stützt und nichts belegt, ist eine **bloße Behauptung**, kein Argument.
+**Wie spricht sie dich an?** Mit **sprachlichen Mitteln**. Eine **rhetorische Frage** erwartet keine Antwort, eine **Wiederholung** hämmert einen Gedanken ein, die **Wir-Form** macht dich zum Beteiligten, eine **Aufforderung** („Kommt!“) spricht dich direkt an, und ein **wertendes Wort** wie „immerhin“ schiebt dir ein Urteil unter. Nenne immer Mittel, Zitat und Wirkung: „Mit ‚nimmt uns Unterricht‘ (Z. 7) im Text ‚Hitzefrei ist keine Lösung‘ macht die Verfasserin die Leser zu Betroffenen.“ „Der Text benutzt tolle Mittel“ sagt nichts.
 
 ### Lesen und bestimmen
 
@@ -93,18 +85,18 @@ Interaktiv: Habt ihr auch genug von harten Bänken? Wir alle verbringen hier jed
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Es macht die Zahl genauer, sodass man sie prüfen kann. – Die Zahl bleibt gleich.
-  - ✓ Es lobt die Zahl und macht aus der Meldung eine Wertung. – Ohne das Wort bliebe nur die Tatsache.
+  - ✓ Es bewertet die Zahl und macht aus der Meldung eine Meinung. – Ohne das Wort bliebe nur die Tatsache.
   - ✗ Es fordert die Leser auf, die neuen Spielplätze zu nutzen. – Eine Aufforderung steht nicht da.
-- Lösung: Es lobt die Zahl und macht aus der Meldung eine Wertung.
+- Lösung: Es bewertet die Zahl und macht aus der Meldung eine Meinung.
 - Erklärung: Ein einziges Wort kann aus einer Meldung eine Wertung machen.
 - Link: [../?via=tutor#abs-start](../?via=tutor#abs-start)
 
 ### Aufgabe abs-arten
 
-- Aufgabe: Welche Art Argument ist es?
+- Aufgabe: Worauf stützt sich der Satz?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „45 von 120 Kindern haben nichts zu trinken dabei.“ – Faktenargument; „Die Ergotherapeutin Frau Berger sagt …“ – Autoritätsargument; „Niemand soll am Boden sitzen müssen.“ – normatives Argument; „Gebraucht ist sowieso immer besser.“ – bloße Behauptung
-- Erklärung: Frag, worauf sich der Satz stützt.
+- Lösung: „Eine Zählung ergab: 17 Leute saßen in der Pause auf dem Boden.“ – Faktenargument; „Frau Berger arbeitet als Ergotherapeutin und rät, mittags entspannt zu sitzen.“ – Autoritätsargument; „Es ist nur gerecht, wenn alle einen Platz haben.“ – normatives Argument; „Ein Sofa ist für unsere Halle einfach genau richtig.“ – bloße Behauptung
+- Erklärung: Frag, was den Satz trägt. Eine Zahl, eine Fachperson, ein Wert oder gar nichts.
 - Link: [../?via=tutor#abs-arten](../?via=tutor#abs-arten)
 
 ### Aufgabe abs-absichten
@@ -155,13 +147,13 @@ Interaktiv: Habt ihr auch genug von harten Bänken? Wir alle verbringen hier jed
 
 ### Aufgabe abs-offen
 
-- Aufgabe: Untersuche den Sofa-Text in fünf bis sechs Sätzen: Absicht, ein Argument mit seiner Art und ein sprachliches Mittel mit Zitat und Wirkung.
+- Aufgabe: Am Schwarzen Brett hängt ein Aushang (ausgedacht). Dein Bruder sagt: „Das ist doch nur eine Info, oder?“ - Neue Öffnungszeit im Jugendhaus: Ab nächster Woche ist dienstags bis 20 Uhr offen. - Wollt ihr mitbestimmen, was dort passiert? - Wir brauchen euch, jede Stimme zählt! - Die Leiterin Frau Yilmaz, seit zehn Jahren in der Jugendarbeit, sagt: „Wo Jugendliche mitplanen, bleiben sie dabei.“ - Also kommt am Dienstag und macht mit! Erkläre ihm in fünf bis sechs Sätzen, was der Aushang will, womit er es stützt und mit welchem Mittel er euch anspricht.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Absicht ist genannt und mit einer Stelle belegt. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
-  - P2 (Inhalt) Ein Argument und seine Art sind richtig bestimmt. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
-  - P3 (Inhalt) Ein Mittel ist mit Zitat in Anführungszeichen und Zeilenangabe belegt. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
-  - P4 (Inhalt) Die Wirkung des Mittels ist erklärt. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
-- Musterantwort: Der Text will die Leser dazu bringen, am Freitag für das Sofa zu stimmen (Z. 8 f.). Er stützt sich unter anderem auf eine Fachperson, Frau Berger, also auf ein Autoritätsargument. Mit der rhetorischen Frage „Habt ihr auch genug von harten Bänken?“ (Z. 1) holt er die Leser ab: Sie nicken innerlich, bevor ein Grund genannt ist.
+  - P1 (Inhalt) Ich habe gesagt, dass nur der erste Satz informiert und der Aushang euch vor allem zum Kommen bringen will, belegt mit „kommt am Dienstag“. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
+  - P2 (Inhalt) Ich habe Frau Yilmaz als Autoritätsargument bestimmt: Sie leitet das Haus und kennt die Jugendarbeit seit Jahren. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
+  - P3 (Inhalt) Ich habe ein Mittel (rhetorische Frage, Wir-Form, Aufforderung oder wertendes Wort) wörtlich zitiert. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
+  - P4 (Inhalt) Ich habe gesagt, was das Mittel mit euch macht. Quelle: [/untersuchen/absicht/#prinzip](../../../untersuchen/absicht/#prinzip)
+- Musterantwort: „Nur der erste Satz ist eine Info. Danach will der Aushang, dass wir am Dienstag kommen: ‚Kommt am Dienstag und macht mit!‘ Er stützt sich auf die Leiterin Frau Yilmaz, also auf ein Autoritätsargument. Mit der Frage ‚Wollt ihr mitbestimmen, was dort passiert?‘ spricht er uns direkt an. Man sagt innerlich Ja, bevor man überlegt hat, ob man wirklich hingehen will.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#abs-offen](../?via=tutor#abs-offen)

@@ -43,35 +43,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Beide Seiten nach einem Muster ordnen und gliedern.
 
-### Probier zuerst
+Eine lineare Erörterung läuft in eine Richtung. Fragt aber jemand „Sollen Hunde mit ins Büro?“, gibt es Leute auf beiden Seiten. Verschweigst du die Gegenseite, merken sie es sofort. Also müssen beide Seiten in deinen Text, und zwar so, dass am Ende deine trägt.
 
-Die lineare Erörterung kennt nur eine Richtung. Eine Entscheidungsfrage („Sollen …?“) verlangt beide Seiten. **Dialektisch** heißt: Rede und Gegenrede. Danach kannst du beide Seiten ordnen.
+### Vier Argumente, zwei Reihenfolgen
+
+**Beispiel: Du bist dafür, dass Hunde mit ins Büro dürfen (ausgedacht)**
+
+**Entwurf 1:** Viele sind mit Hund weniger gestresst. Manche haben eine Allergie. Ein Hund sorgt für nette Stimmung. Hundehaare liegen herum.
+
+**Entwurf 2:** Hundehaare liegen herum. Ein Hund sorgt für nette Stimmung. Manche haben eine Allergie. Viele sind mit Hund weniger gestresst.
 
 - Aufgabe `mu-start` (unten)
 
-### Zwei Muster
+### Sanduhr und Reißverschluss
 
-**Sanduhr:** Erst stehen alle Argumente der Gegenseite, vom stärksten zum schwächsten. Dann deine, vom schwächsten zum stärksten.
+Eine Entscheidungsfrage („Sollen …?“) verlangt Rede und Gegenrede. So eine Erörterung heißt **dialektisch**. Entwurf 2 macht zwei Dinge richtig: Er lässt die Gegenseite zu Wort kommen, und er endet mit deinem stärksten Argument. Dafür gibt es zwei Muster.
 
-Bild: Sanduhr: drei breiter werdende Balken der Gegenseite oben, von stark nach leicht, darunter drei eigene Balken von leicht nach stark. Bildunterschrift: Oben und unten sind die starken Argumente, in der Mitte die leichten.
+Bei der **Sanduhr** stehen erst alle Argumente der Gegenseite, vom stärksten zum schwächsten. Danach kommen deine, vom schwächsten zum stärksten. In der Mitte, an der engsten Stelle, liegen die leichten.
 
-**Reißverschluss:** Die Seiten wechseln sich ab. Die Gegenseite beginnt, du endest. Jede Seite steigert sich, die Paare werden also stärker.
+Bild: Sanduhr: drei schmaler werdende Balken der Gegenseite oben, von stark nach leicht, darunter drei eigene Balken von leicht nach stark. Bildunterschrift: Oben und unten sind die starken Argumente, in der Mitte die leichten.
+
+Beim **Reißverschluss** wechseln sich die Seiten ab wie die Zähne. Die Gegenseite beginnt, du endest, und jede Seite steigert sich. So hat Entwurf 2 gebaut: Haare (dagegen, leicht), Stimmung (dafür, leicht), Allergie (dagegen, stark), weniger Stress (dafür, stark).
+
+**Merke: Dein stärkstes Argument steht ganz zuletzt.** Es gibt auch Texte, die mit der eigenen Seite beginnen. In dieser App endest du immer mit deiner.
 
 Bild: Reißverschluss: Balken abwechselnd links (dagegen) und rechts (dafür), von leicht nach stark. Bildunterschrift: Links und rechts greifen ineinander.
-
-**Beispiel: So sieht es mit Argumenten aus**
-
-Frage: Sollen Hunde mit ins Büro? Du bist dafür.
-
-**Sanduhr:** dagegen: Allergien (stark), dagegen: Haare (leicht), dafür: nette Stimmung (leicht), dafür: weniger Stress (stark).
-
-**Reißverschluss:** dagegen: Haare, dafür: nette Stimmung, dagegen: Allergien, dafür: weniger Stress.
-
-**Falsch:** dafür: weniger Stress, dagegen: Haare … Das stärkste eigene Argument ist verschenkt, weil danach noch die Gegenseite kommt.
-
-**Merke: Merke**
-
-Dein stärkstes Argument steht immer ganz zuletzt. Manchmal siehst du auch Texte, die mit der eigenen Seite beginnen. In dieser App endest du immer mit deiner.
 
 ### Ordnen und gliedern
 
@@ -89,14 +85,14 @@ Jetzt mit Nummern: Gliedere eine ganze Erörterung. Das Gewicht schätzt du selb
 
 ### Aufgabe mu-start
 
-- Aufgabe: Du bist für einen Schulgarten. Wo steht dein stärkstes Argument, damit es am längsten wirkt?
+- Aufgabe: Beide Entwürfe haben dieselben Sätze. Warum überzeugt Entwurf 2 eher, dass Hunde mitdürfen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ganz am Ende des Hauptteils. – Danach kommt nur noch dein Urteil.
-  - ✗ Gleich am Anfang des Hauptteils. – Dann folgt noch die ganze Gegenseite und drängt es zurück.
-  - ✗ In der Mitte zwischen beiden Seiten. – Dort geht es zwischen den Gegenargumenten unter.
-- Lösung: Ganz am Ende des Hauptteils.
-- Erklärung: Was zuletzt kommt, bleibt im Kopf. Deshalb endet der Hauptteil mit dem stärksten eigenen Argument.
+  - ✓ Er endet mit dem stärksten Argument dafür. – Was zuletzt kommt, bleibt im Kopf.
+  - ✗ Er nennt die Gegenseite kürzer als Entwurf 1. – Die Sätze der Gegenseite sind in beiden Entwürfen Wort für Wort gleich lang.
+  - ✗ Er beginnt gleich mit dem stärksten Argument dafür. – Er beginnt mit den Haaren, also mit der Gegenseite.
+- Lösung: Er endet mit dem stärksten Argument dafür.
+- Erklärung: Nur die Reihenfolge ist anders. Am Ende steht, was du für das Stärkste hältst.
 - Link: [../?via=tutor#mu-start](../?via=tutor#mu-start)
 
 ### Aufgabe mu-erkennen

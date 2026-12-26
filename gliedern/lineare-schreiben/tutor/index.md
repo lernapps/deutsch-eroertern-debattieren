@@ -43,35 +43,47 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Vom Plan zum Text und die Checkliste zum Überarbeiten.
 
-### Probier zuerst
+Einleitung, Überleitungen und Schluss kannst du. Nun sollst du alles am Stück schreiben, zum Beispiel an den Förderverein, der Geld für eine neue Idee an eurer Schule vergibt. Wer dann nur Behauptungen aneinanderreiht, überzeugt niemanden.
 
-Du hast Gliederung, Einleitung, Überleitungen und Schluss geübt. Jetzt schreibst du alles am Stück. Danach weißt du, was du in welcher Reihenfolge tust. Dein **Adressat** ist, wer den Text liest.
+### Drei Sätze an die Schulleitung
 
-- Aufgabe `ls-vorher` (unten)
+Lies diese Zeilen an die Schulleitung (ausgedacht).
 
-### Der Schreibfahrplan
+- Aufgabe `ls-check1` (unten)
 
-Interaktiv: Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schreiben, 4 Überarbeiten mit fünf Fragen: Führt die Einleitung zur Frage hin? Hat jedes Argument Begründung und Beispiel oder Beleg? Steigt das Gewicht? Verbinden passende Überleitungen die Argumente miteinander? Beantwortet der Schluss die Frage?
+### Vom Plan zum Absatz
 
-**Beispiel: So kann ein Absatz aussehen**
+„Ein Garten ist gut. Außerdem ist er schön. Vor allem ist er toll.“ Die Überleitungen stimmen, und trotzdem erfährst du nicht, **warum**. Ein Argument braucht eine **Begründung** (weil …) und ein **Beispiel** oder einen **Beleg**, an dem man es sieht. So wird aus „ist gut“ ein Absatz:
 
 „Vor allem aber hätten viele einen ruhigen Ort. Denn wer Stress hat, erholt sich im Grünen leichter. Eine Befragung an unserer Schule zeigt, dass jede zweite Person sich so einen Platz wünscht.“
 
-Überleitung, Begründung, Beleg: So bleibt kein Argument eine bloße Behauptung.
+Damit das bei jedem Argument gelingt, arbeitest du in vier Stationen: Du klärst, für wen du schreibst und wozu (dein **Adressat** ist, wer den Text liest), du planst mit der Gliederung, du schreibst und du überarbeitest. Alle Argumente antworten in dieselbe Richtung, weil die Frage nach Gründen fragt.
+
+Interaktiv: Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schreiben, 4 Überarbeiten mit fünf Fragen: Führt die Einleitung zur Frage hin? Hat jedes Argument Begründung und Beispiel oder Beleg? Steigt das Gewicht? Verbinden passende Überleitungen die Argumente miteinander? Beantwortet der Schluss die Frage?
 
 ### Fahrplan und Checkliste
 
-- Aufgabe `ls-fahrplan` (unten)
+- Aufgabe `ls-vorher` (unten)
 
-- Aufgabe `ls-check1` (unten)
+- Aufgabe `ls-fahrplan` (unten)
 
 - Aufgabe `ls-check2` (unten)
 
 ### Deine Erörterung
 
-- Aufgabe `ls-absatz` (unten)
-
 - Aufgabe `ls-offen` (unten)
+
+### Aufgabe ls-check1
+
+- Aufgabe: „Ein Garten ist gut. Außerdem ist er schön. Vor allem ist er toll.“ Welche Frage sollte sich die Person beim Überarbeiten vor allem stellen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Hat jedes Argument Begründung und Beispiel oder Beleg? – Keiner der drei Sätze sagt, warum, oder zeigt es.
+  - ✗ Verbinden Überleitungen die Argumente? – „Außerdem“ und „Vor allem“ sind da.
+  - ✗ Führt die Einleitung zur Frage hin? – Eine Einleitung zeigt der Ausschnitt gar nicht.
+- Lösung: Hat jedes Argument Begründung und Beispiel oder Beleg?
+- Erklärung: Überleitungen allein genügen nicht. Ohne Begründung und Beispiel steht nur eine Behauptung da.
+- Link: [../?via=tutor#ls-check1](../?via=tutor#ls-check1)
 
 ### Aufgabe ls-vorher
 
@@ -151,19 +163,8 @@ Interaktiv: Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schr
   - Nr. 53: An welche Station gehört jede Karte? Anlass: Viele finden die Mittagspause zu kurz. Adressat: die Schulkonferenz Schreibform: lineare Erörterung: Warum wäre eine längere Pause sinnvoll? - „Verlangt die Frage eine Seite oder beide?“ - „Am Anfang stehen Anlass und Frage.“ - „Welche Nummer bekommt jedes Argument?“ - „Aus jedem Gliederungspunkt wird ein Absatz mit Überleitung.“ - „Dreimal „außerdem“ klingt eintönig: Eines muss weg.“ → Lösung: - „Verlangt die Frage eine Seite oder beide?“ → 1 Ziel und Adressat - „Am Anfang stehen Anlass und Frage.“ → 3 Schreiben - „Welche Nummer bekommt jedes Argument?“ → 2 Plan - „Aus jedem Gliederungspunkt wird ein Absatz mit Überleitung.“ → 3 Schreiben - „Dreimal „außerdem“ klingt eintönig: Eines muss weg.“ → 4 Überarbeiten
   - Nr. 54: An welche Station gehört jede Karte? Anlass: Viele finden die Mittagspause zu kurz. Adressat: die Schulkonferenz Schreibform: lineare Erörterung: Warum wäre eine längere Pause sinnvoll? - „Wen will ich eigentlich überzeugen?“ - „Am Anfang stehen Anlass und Frage.“ - „Aus jedem Gliederungspunkt wird ein Absatz mit Überleitung.“ - „Dreimal „außerdem“ klingt eintönig: Eines muss weg.“ - „Welche Nummer bekommt jedes Argument?“ → Lösung: - „Wen will ich eigentlich überzeugen?“ → 1 Ziel und Adressat - „Am Anfang stehen Anlass und Frage.“ → 3 Schreiben - „Aus jedem Gliederungspunkt wird ein Absatz mit Überleitung.“ → 3 Schreiben - „Dreimal „außerdem“ klingt eintönig: Eines muss weg.“ → 4 Überarbeiten - „Welche Nummer bekommt jedes Argument?“ → 2 Plan
   - Nr. 55: An welche Station gehört jede Karte? Anlass: Viele finden die Mittagspause zu kurz. Adressat: die Schulkonferenz Schreibform: lineare Erörterung: Warum wäre eine längere Pause sinnvoll? - „Welche Nummer bekommt jedes Argument?“ - „Verlangt die Frage eine Seite oder beide?“ - „Welche Argumente wiegen wie viel?“ - „Am Anfang stehen Anlass und Frage.“ - „Hat jedes Argument auf dem Papier Begründung und Beispiel?“ → Lösung: - „Welche Nummer bekommt jedes Argument?“ → 2 Plan - „Verlangt die Frage eine Seite oder beide?“ → 1 Ziel und Adressat - „Welche Argumente wiegen wie viel?“ → 2 Plan - „Am Anfang stehen Anlass und Frage.“ → 3 Schreiben - „Hat jedes Argument auf dem Papier Begründung und Beispiel?“ → 4 Überarbeiten
-- Hier stehen die Nummern 1 bis 55 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe ls-check1
-
-- Aufgabe: „Ein Garten ist gut. Außerdem ist er schön. Vor allem ist er toll.“ Welche Frage der Checkliste verneint dieser Text am deutlichsten?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Hat jedes Argument Begründung und Beispiel oder Beleg? – Keiner der drei Sätze sagt, warum, oder zeigt es.
-  - ✗ Verbinden Überleitungen die Argumente? – „Außerdem“ und „Vor allem“ sind da.
-  - ✗ Führt die Einleitung zur Frage hin? – Eine Einleitung zeigt der Ausschnitt gar nicht.
-- Lösung: Hat jedes Argument Begründung und Beispiel oder Beleg?
-- Erklärung: Überleitungen allein genügen nicht. Ohne Begründung und Beispiel steht nur eine Behauptung da.
-- Link: [../?via=tutor#ls-check1](../?via=tutor#ls-check1)
+  - Nr. 56: An welche Station gehört jede Karte? Anlass: Hinter der Turnhalle liegt eine Fläche brach. Adressat: die Schulleitung Schreibform: lineare Erörterung: Warum ist ein Schulgarten sinnvoll? - „Am Anfang stehen Anlass und Frage.“ - „Verlangt die Frage eine Seite oder beide?“ - „Welche Nummer bekommt jedes Argument?“ - „Dreimal „außerdem“ klingt eintönig: Eines muss weg.“ - „Wen will ich eigentlich überzeugen?“ → Lösung: - „Am Anfang stehen Anlass und Frage.“ → 3 Schreiben - „Verlangt die Frage eine Seite oder beide?“ → 1 Ziel und Adressat - „Welche Nummer bekommt jedes Argument?“ → 2 Plan - „Dreimal „außerdem“ klingt eintönig: Eines muss weg.“ → 4 Überarbeiten - „Wen will ich eigentlich überzeugen?“ → 1 Ziel und Adressat
+- Hier stehen die Nummern 1 bis 56 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ls-check2
 
@@ -177,27 +178,15 @@ Interaktiv: Vier Stationen: 1 Ziel und Adressat, 2 Plan (die Gliederung), 3 Schr
 - Erklärung: In der linearen Erörterung antworten alle Argumente in dieselbe Richtung.
 - Link: [../?via=tutor#ls-check2](../?via=tutor#ls-check2)
 
-### Aufgabe ls-absatz
-
-- Aufgabe: Mach aus dem Gliederungspunkt „2.2 Lernen in der Pause“ (Frage: Warum sollte die Schulbibliothek mittags öffnen?) einen Absatz mit drei bis vier Sätzen.
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
-- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Der Absatz beginnt mit einer Überleitung. Quelle: [/gliedern/einleitung-schluss/#prinzip](../../../gliedern/einleitung-schluss/#prinzip)
-  - P2 (Inhalt) Eine Begründung sagt, warum. Quelle: [/gliedern/lineare-schreiben/#prinzip](../../../gliedern/lineare-schreiben/#prinzip)
-  - P3 (Inhalt) Ein Beispiel oder Beleg zeigt, dass es stimmt. Quelle: [/gliedern/lineare-schreiben/#prinzip](../../../gliedern/lineare-schreiben/#prinzip)
-- Musterantwort: [Überleitung] Außerdem [Argument] könnten viele die Pause zum Lernen nutzen, [Begründung] weil es dort ruhig ist und Nachschlagewerke bereitstehen. [Beispiel] Wer nachmittags Training hat, erledigt so schon mittags die Vokabeln. So wird die Pause auch zur Lernzeit.
-- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#ls-absatz](../?via=tutor#ls-absatz)
-
 ### Aufgabe ls-offen
 
-- Aufgabe: Schreib eine lineare Erörterung zur Frage „Welche Vorteile hätte eine Bücherecke in der Pausenhalle?“ mit Einleitung, drei Argumenten und Schluss. Überarbeite sie beim Vergleichen mit den Prüfpunkten.
+- Aufgabe: Der Förderverein vergibt 200 Euro für eine Idee an eurer Schule. Du willst eine Bücherecke in der Pausenhalle. Auf deinem Zettel stehen Notizen (ausgedacht): - „Die Ecke sieht jetzt kahl aus, dort stehen nur zwei Mülleimer.“ - „An Regentagen wissen viele in der Pause nicht, wohin: In der Halle gibt es nichts zu tun.“ - „In unserer Befragung hatten 6 von 28 zu Hause fast keine Bücher.“ - „Regale müsste jemand aufbauen.“ Schreib dem Förderverein eine lineare Erörterung zur Frage „Warum lohnt sich eine Bücherecke in der Pausenhalle?“ mit Einleitung, drei Argumenten und Schluss. Eine Notiz gehört nicht hinein.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Einleitung führt zur Frage hin, ohne sie zu beantworten. Quelle: [/gliedern/einleitung-schluss/#prinzip](../../../gliedern/einleitung-schluss/#prinzip)
-  - P2 (Inhalt) Jedes Argument hat Begründung und Beispiel oder Beleg. Quelle: [/gliedern/lineare-schreiben/#prinzip](../../../gliedern/lineare-schreiben/#prinzip)
-  - P3 (Inhalt) Die Argumente steigen im Gewicht und sind durch Überleitungen verbunden. Quelle: [/gliedern/gliederung/#prinzip](../../../gliedern/gliederung/#prinzip)
-  - P4 (Inhalt) Der Schluss beantwortet die Frage und gibt einen Ausblick. Quelle: [/gliedern/einleitung-schluss/#prinzip](../../../gliedern/einleitung-schluss/#prinzip)
-- Musterantwort: [Einleitung] In unserer Pausenhalle steht eine Ecke leer. Welche Vorteile hätte dort eine Bücherecke? [2.1] Zunächst sähe die Halle gemütlicher aus, weil Regale und Sitzkissen die kahle Ecke füllen. Heute stehen dort zum Beispiel nur zwei Mülleimer. [2.2] Außerdem gäbe es einen ruhigen Platz für die Pause, weil wer liest, leise ist. An Regentagen könnten sich Kinder dorthin zurückziehen, statt im Gedränge zu stehen. [2.3] Vor allem aber kämen auch Kinder an Bücher, die zu Hause kaum welche haben, und das gibt allen gleiche Chancen. In einer Befragung unserer Klasse gaben 6 von 28 an, zu Hause fast keine Bücher zu haben. [Schluss] Eine Bücherecke brächte also Gemütlichkeit, Ruhe und vor allem gleiche Chancen. Die Schule könnte zunächst mit einem Regal beginnen.
+  - P1 (Inhalt) Die Notiz über die Regale habe ich weggelassen, weil sie nicht sagt, warum sich die Ecke lohnt. Quelle: [/gliedern/lineare-schreiben/#prinzip](../../../gliedern/lineare-schreiben/#prinzip)
+  - P2 (Inhalt) Aus jeder der anderen drei Notizen ist ein Absatz mit Begründung geworden, die sagt, was die Ecke ändert (gemütlicher, etwas zu tun an Regentagen, Bücher für alle). Quelle: [/gliedern/lineare-schreiben/#prinzip](../../../gliedern/lineare-schreiben/#prinzip)
+  - P3 (Inhalt) Die Zahl 6 von 28 steht ganz zuletzt und zeigt, dass es um gleiche Chancen geht. Quelle: [/gliedern/gliederung/#prinzip](../../../gliedern/gliederung/#prinzip)
+  - P4 (Inhalt) Der Schluss antwortet auf die Frage und sagt, was der Förderverein tun soll. Quelle: [/gliedern/einleitung-schluss/#prinzip](../../../gliedern/einleitung-schluss/#prinzip)
+- Musterantwort: [Einleitung] In unserer Pausenhalle steht eine Ecke leer. Warum lohnt sich dort eine Bücherecke? [2.1] Zunächst sähe die Halle gemütlicher aus, weil Regale und Sitzkissen die kahle Ecke füllen. Heute stehen dort nur zwei Mülleimer. [2.2] Außerdem hätten viele an Regentagen etwas zu tun, weil sie sich dort ein Buch nehmen könnten, statt ziellos in der Halle zu stehen. [2.3] Vor allem aber kämen alle an Bücher, und das gibt gleiche Chancen. In unserer Befragung hatten 6 von 28 zu Hause fast keine. [Schluss] Die Ecke lohnt sich also, weil sie vor allem gleiche Chancen schafft. Bitte bezahlen Sie von den 200 Euro ein erstes Regal.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ls-offen](../?via=tutor#ls-offen)

@@ -43,26 +43,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Anlass, Position, gesteigerte Argumente und zugespitzter Schluss.
 
-### Lies zuerst
+Du hast untersucht, wie andere argumentieren. Jetzt will die Stadt das Hallenbad werktags schließen, in dem vielleicht du schwimmen gelernt hast. Die Zeitung meldet es nur. Willst du, dass Leute deine Sicht lesen und mitdenken, schreibst du einen Kommentar.
 
-Du hast fremde Argumente untersucht, jetzt beziehst du selbst Position. Eine Nachricht (hier: Meldung) sagt, was geschieht. Ein Kommentar sagt, was davon zu halten ist. Danach kannst du beides unterscheiden und selbst kommentieren.
+### Zwei Texte, ein Bad
+
+Zum Hallenbad stehen zwei Texte in der Zeitung. Lies, ab wo du erfährst, was jemand davon hält.
 
 Interaktiv: Stadt will Hallenbad nur noch am Wochenende öffnen Am Dienstag hat der Stadtrat beraten. Das Hallenbad soll ab März von Montag bis Freitag geschlossen bleiben. Die Stadt will dadurch Geld für Strom und Personal sparen. Entschieden ist noch nichts. Schwimmen lernt man nicht nur am Sonntag Nun soll das Bad also an fünf Tagen dunkel bleiben. Wer das Bad unter der Woche schließt, spart an der falschen Stelle. Denn die Schulen schwimmen dienstags und donnerstags, und der Verein trainiert am Nachmittag. Natürlich kostet ein Bad Geld. Aber Kinder, die nicht schwimmen können, kosten mehr. Der Stadtrat sollte Nein sagen, bevor das Wasser abgelassen ist.
 
 - Aufgabe `ko-start` (unten)
 
-### Die vier Teile
+### Melden und Stellung nehmen
 
-So baut sich ein Kommentar auf:
-- Teil | Aufgabe und Beispiel
-- Anlass | in einem Satz: Worum geht es? · „Das Hallenbad soll ab März werktags schließen.“
-- Position | was hältst du davon? · „spart an der falschen Stelle“
-- Argumente | steigernd, das stärkste zuletzt · Schulen, Verein, Schwimmen lernen
-- Schluss | zugespitzt, ohne Neues · „bevor das Wasser abgelassen ist“
+Der erste Text ist eine **Nachricht** (eine Meldung): Er sagt, was geschieht, ohne „leider“ und ohne „sollte“. Der zweite ist ein **Kommentar**: Er sagt, was davon zu halten ist, und begründet es.
 
-**Merke: Merke**
+Damit Leser folgen, nennt er zuerst in einem Satz den **Anlass** („Nun soll das Bad also an fünf Tagen dunkel bleiben.“) und dann seine **Position** („Wer das Bad unter der Woche schließt, spart an der falschen Stelle.“). Dann kommen die **Argumente**, steigernd, das stärkste zuletzt. Wer ein Gegenargument kennt, nennt es kurz und entkräftet es, denn die Leser denken es ohnehin: Ein Bad kostet Geld, aber Kinder, die nicht schwimmen können, kosten mehr. Am Ende steht ein **zugespitzter** Schluss, kurz, mit einem Bild oder Gegensatz („bevor das Wasser abgelassen ist“). Flach wäre „Deshalb bin ich dagegen“, und ein neues Argument gehört nicht mehr hinein.
 
-Meldung und Meinung trennst du. In der Meldung steht kein „leider“. Ein Gegenargument nennst du kurz und entkräftest es. Zugespitzt ist ein Schluss, wenn er kurz ist und ein Bild oder einen Gegensatz nutzt. Flach wäre: „Deshalb bin ich dagegen.“
+**Merke: In der Meldung berichtest du, im Kommentar beziehst du Position und begründest sie.**
 
 ### Üben
 
@@ -155,13 +152,13 @@ Interaktiv: Die vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeite
 
 ### Aufgabe ko-offen
 
-- Aufgabe: Schreib einen Kommentar zur erfundenen Meldung: „Die Stadt will im Zentrum freitags keine Autos zulassen.“
+- Aufgabe: Die Schülerzeitung bittet dich um einen Kommentar. Das liegt auf deinem Tisch (ausgedacht): - **Meldung:** „Die Stadt will ein Jahr lang freitags von 12 bis 18 Uhr keine Autos ins Zentrum lassen. Der Stadtrat stimmt im März ab.“ - **Buchhändlerin Frau Lang:** „Freitagnachmittag verkaufe ich am meisten. Viele holen ihre Bestellung mit dem Auto ab.“ - **Elternrat:** „Freitagmittag wird der Schulweg über den Markt eng. Zweimal musste ein Auto vor einem Kind scharf bremsen.“ Schreib den Kommentar. Nimm Stellung und gehe auf die Stimme ein, die gegen deine Meinung spricht.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Der Anlass steht in einem Satz ohne Wertung. Quelle: [/urteilen/kommentar/#prinzip](../../../urteilen/kommentar/#prinzip)
-  - P2 (Inhalt) Deine Position ist deutlich. Quelle: [/urteilen/kommentar/#prinzip](../../../urteilen/kommentar/#prinzip)
-  - P3 (Inhalt) Die Argumente steigern sich, ein Gegenargument ist entkräftet. Quelle: [/urteilen/kommentar/#prinzip](../../../urteilen/kommentar/#prinzip)
-  - P4 (Inhalt) Der Schluss ist zugespitzt und bringt nichts Neues. Quelle: [/urteilen/kommentar/#prinzip](../../../urteilen/kommentar/#prinzip)
-- Musterantwort: Freitags soll das Zentrum autofrei werden. Das ist ein Schritt, den die Stadt wagen sollte. Wer am Freitag über den Marktplatz geht, hört heute vor allem Motoren. Ohne Autos wird der Platz zum Treffpunkt, weil man sich dort wieder unterhalten kann. Außerdem hätten die Cafés Platz für Tische im Freien, und davon lebt ein Zentrum. Wichtiger noch: Kinder kommen sicher über die Straße, weil niemand mehr zwischen parkenden Wagen hervortreten muss. Die Geschäfte fürchten um Kundschaft, und diese Sorge ist ernst. Doch wer zu Fuß bummelt, bleibt länger, und am Rand der Innenstadt gibt es Parkplätze. Ein Probejahr würde zeigen, wer recht hat. Am Ende zählt, wem die Stadt gehört: den Autos oder den Menschen.
+  - P1 (Inhalt) Mein Anlass nennt das Probejahr am Freitagnachmittag, ohne schon zu werten. Quelle: [/urteilen/kommentar/#prinzip](../../../urteilen/kommentar/#prinzip)
+  - P2 (Inhalt) Ich habe die Sorge von Frau Lang (oder des Elternrats) wiedergegeben und entkräftet, nicht bloß weggewischt. Quelle: [/urteilen/kommentar/#prinzip](../../../urteilen/kommentar/#prinzip)
+  - P3 (Inhalt) Meine Argumente steigen, und am Ende steht das, bei dem am meisten auf dem Spiel steht, etwa die Sicherheit auf dem Schulweg. Quelle: [/urteilen/kommentar/#prinzip](../../../urteilen/kommentar/#prinzip)
+  - P4 (Inhalt) Mein Schlusssatz spitzt zu und bringt kein neues Argument. Quelle: [/urteilen/kommentar/#prinzip](../../../urteilen/kommentar/#prinzip)
+- Musterantwort: Ein Jahr lang soll das Zentrum freitagnachmittags autofrei sein. Die Stadt sollte das wagen. Ohne Autos wird der Markt zu einem Platz, auf dem man stehen bleiben und reden kann. Die Buchhändlerin Frau Lang fürchtet um ihren besten Verkaufstag, und diese Sorge ist ernst. Doch wer Bestellungen abholt, kann am Rand des Zentrums parken, und wer in Ruhe bummelt, bleibt länger. Vor allem aber zählt der Schulweg: Zweimal musste dort schon ein Auto scharf vor einem Kind bremsen. Ein drittes Mal sollte es nicht geben. Ein Freitag ohne Autos kostet ein paar Schritte mehr. Ein Unfall kostet mehr, als sich zurückholen lässt.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ko-offen](../?via=tutor#ko-offen)

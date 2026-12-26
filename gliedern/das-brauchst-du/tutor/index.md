@@ -48,7 +48,7 @@ Kannst du das schon? **Argumente ordnen:** Ich kann Argumente nach ihrer Stärke
 
 Wie schwer ein Argument wiegt:
 - Frage (die erste zählt am meisten) | Schwerer ist es, wenn …
-- Wie ernst ist die Folge? | es um Gesundheit, Sicherheit oder gleiche Chancen geht
+- Wie ernst ist die Folge? | es um Gesundheit, Sicherheit, gleiche Chancen oder das Lernen geht
 - Wie viele betrifft es? | viele betroffen sind
 - Ist es belegt? | eine Zählung, Befragung oder Fachperson es stützt
 

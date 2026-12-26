@@ -43,9 +43,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Aus Texten, Umfragen und Fahrplänen Belege mit Quelle ziehen.
 
-### Probier zuerst
+Für deine Erörterungen hattest du die Gründe im Kopf. Geht es aber in der Schulkonferenz um die Mittagspause, glaubt dir niemand „Das ist halt so“. Du bringst Umfragen, Briefe und Fahrpläne mit, und jemand schaut nach, ob sie wirklich zeigen, was du behauptest.
 
-Bisher hast du Belege aus dem Gedächtnis genommen. Jetzt kommen sie aus Material, und du sagst, woher. Danach kannst du Material sichten, Belege zuordnen und prüfen.
+### Eine Zahl, die angeblich alles beweist
 
 Material zur Frage: Soll die Mittagspause länger werden?:
 - Quelle | Inhalt
@@ -59,19 +59,17 @@ Material zur Frage: Soll die Mittagspause länger werden?:
 
 ### Stützt das die Begründung?
 
-Geh bei jedem Material drei Schritte: Worum geht es? Spricht es für Ja oder Nein? Stützt es wirklich die Begründung, oder klingt es nur ähnlich? Schreib zu jedem Beleg die Quelle, etwa „M2“. Ohne Quelle kann niemand nachsehen. Eine Umfrage zählt viele Antworten, ein Leserbrief ist nur eine Stimme.
+Die 82 von 200 sind nicht falsch, sie zeigen nur etwas anderes. Geh deshalb bei jedem Material drei Schritte: Worum geht es? Spricht es für Ja oder Nein? Und stützt es wirklich deine Begründung, oder klingt es nur ähnlich? Für „Danach lernt es sich leichter“ passt M2, die Schulärztin, die von Konzentration spricht. M1 spricht vom Essen.
 
-**Beispiel: Stützt oder klingt nur ähnlich?**
+Manches Material gehört zum Thema, stützt aber keine Seite, etwa ein Aushang darüber, wann es in der Mensa warmes Essen gibt. Und frag, wer spricht: Eine Umfrage zählt viele Antworten, ein Leserbrief ist eine einzige Stimme. Er zeigt, dass jemand eine Sorge hat, aber nicht, wie viele betroffen sind.
 
-Begründung: „Man kann sich danach besser konzentrieren.“
+Schreib zu jedem Beleg die Quelle, etwa „M2“, sonst kann niemand nachsehen.
 
-**Stützt:** Die Schulärztin sagt, Bewegung helfe beim Konzentrieren (M2).
-
-**Klingt nur ähnlich:** 82 von 200 haben keine Zeit zum Essen (M1). Da geht es ums Essen, nicht um Konzentration.
+**Merke: Ein Beleg zählt nur, wenn er genau deine Begründung stützt.**
 
 ### Belege zuordnen und prüfen
 
-- Aufgabe `si-zuordnen` (unten)
+- Aufgabe `si-richtung` (unten)
 
 - Aufgabe `si-pro` (unten)
 
@@ -81,23 +79,28 @@ Begründung: „Man kann sich danach besser konzentrieren.“
 
 ### Aufgabe si-start
 
-- Aufgabe: Welches Material spricht gegen eine längere Mittagspause, weil der Heimweg schwierig würde?
+- Aufgabe: Jemand in der Schülervertretung sagt: „82 von 200 haben zu wenig Zeit zum Essen (M1). Also können sich nach einer längeren Pause alle besser konzentrieren.“ Stimmt der Schluss?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ M3, der Leserbrief des Vaters. – Er spricht über das Training, nicht über den Heimweg.
-  - ✓ M4, der Fahrplan der Linie 7. – Der Unterricht endet dann nach dem letzten Bus.
-  - ✗ M1, die Umfrage an der Schule. – Sie zeigt fehlende Zeit beim Essen, spricht also dafür.
-- Lösung: M4, der Fahrplan der Linie 7.
-- Erklärung: M4 zeigt, dass der Unterricht dann nach dem letzten Bus endet.
+  - ✗ Ja, denn die Zahl ist aus einer Umfrage und sehr groß. – Eine große Zahl zählt nur für das, was gefragt wurde.
+  - ✓ Nein, denn M1 handelt vom Essen und nicht vom Konzentrieren. – Die Zahl stimmt, stützt aber eine andere Aussage.
+  - ✗ Nein, denn eine Umfrage darf man nie als Beleg verwenden. – Umfragen taugen als Beleg, wenn sie zur Aussage passen.
+- Lösung: Nein, denn M1 handelt vom Essen und nicht vom Konzentrieren.
+- Erklärung: Ein Beleg muss genau das zeigen, was du behauptest.
 - Link: [../?via=tutor#si-start](../?via=tutor#si-start)
 
-### Aufgabe si-zuordnen
+### Aufgabe si-richtung
 
-- Aufgabe: Was tut das Material für die Frage?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: M1 Umfrage – für Ja: Vielen reicht die Zeit nicht.; M2 Schulärztin – für Ja: Danach lernt es sich leichter.; M3 Leserbrief – für Nein: Termine am Nachmittag leiden.; M4 Fahrplan – für Nein: Nicht alle kommen heim.; M5 Aushang – passt zum Thema, stützt keine Seite
-- Erklärung: Lies, was wirklich dasteht, und frag: für Ja, für Nein oder gar nicht?
-- Link: [../?via=tutor#si-zuordnen](../?via=tutor#si-zuordnen)
+- Aufgabe: Welche Materialien sprechen gegen eine längere Mittagspause?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ M1, die Umfrage an der Schule – Fehlende Zeit zum Essen spricht dafür, dass die Pause länger wird.
+  - ✓ M3, der Leserbrief des Vaters – Er sorgt sich um das Training am Nachmittag.
+  - ✓ M4, der Fahrplan der Linie 7 – Der Unterricht endete erst, wenn der letzte Bus schon weg ist.
+  - ✗ M5, der Aushang der Mensa – Die Zeiten für warmes Essen stützen keine der beiden Antworten.
+- Lösung: M3, der Leserbrief des Vaters; M4, der Fahrplan der Linie 7
+- Erklärung: Prüf bei jedem, was wirklich dasteht und für welche Antwort es spricht.
+- Link: [../?via=tutor#si-richtung](../?via=tutor#si-richtung)
 
 ### Aufgabe si-pro
 
@@ -152,8 +155,7 @@ Begründung: „Man kann sich danach besser konzentrieren.“
   - Nr. 40: Frage: „Soll die Mittagspause länger werden?“ Du bist dagegen. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Nein, die Mittagspause soll so bleiben.“ - „Die Busse passen dann bestimmt nicht mehr zum Unterricht.“ - „Der letzte Schulbus fährt um 15.45 Uhr, bei längerer Pause würde der Unterricht erst um 15.55 Uhr enden.“ - „Manche kommen dann nicht mehr mit dem Bus heim.“ - „Manche könnten dann ihr Training verpassen.“ - „Für viele Vereine wird es dann sicher eng.“ - „Ein Vater schreibt, dass dann für viele das Training wegfalle.“ - „Bewegung hilft bekanntlich jedem Menschen beim Lernen.“ - „Nach der Pause kann man sich besser konzentrieren.“ - „Die Schulärztin sagt, Bewegung in einer längeren Pause helfe beim Konzentrieren.“ - „Ja, die Mittagspause soll länger werden.“ → Lösung: - These: „Nein, die Mittagspause soll so bleiben.“ - Begründung: „Manche kommen dann nicht mehr mit dem Bus heim.“ - Beispiel oder Beleg: „Der letzte Schulbus fährt um 15.45 Uhr, bei längerer Pause würde der Unterricht erst um 15.55 Uhr enden.“
   - Nr. 41: Frage: „Soll die Mittagspause länger werden?“ Du bist dagegen. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Ein Vater schreibt, dass dann für viele das Training wegfalle.“ - „Manche könnten dann ihr Training verpassen.“ - „Die Schulärztin sagt, Bewegung in einer längeren Pause helfe beim Konzentrieren.“ - „Manche kommen dann nicht mehr mit dem Bus heim.“ - „Nach der Pause kann man sich besser konzentrieren.“ - „Der letzte Schulbus fährt um 15.45 Uhr, bei längerer Pause würde der Unterricht erst um 15.55 Uhr enden.“ - „Nein, die Mittagspause soll so bleiben.“ - „Für viele Vereine wird es dann sicher eng.“ - „Bewegung hilft bekanntlich jedem Menschen beim Lernen.“ - „Die Busse passen dann bestimmt nicht mehr zum Unterricht.“ - „Ja, die Mittagspause soll länger werden.“ → Lösung: - These: „Nein, die Mittagspause soll so bleiben.“ - Begründung: „Manche könnten dann ihr Training verpassen.“ - Beispiel oder Beleg: „Ein Vater schreibt, dass dann für viele das Training wegfalle.“
   - Nr. 42: Frage: „Soll die Mittagspause länger werden?“ Du bist dafür. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Der letzte Schulbus fährt um 15.45 Uhr, bei längerer Pause würde der Unterricht erst um 15.55 Uhr enden.“ - „82 von 200 haben keine Zeit zum Essen.“ - „Die Busse passen dann bestimmt nicht mehr zum Unterricht.“ - „Nach der Pause kann man sich besser konzentrieren.“ - „Die Schulärztin sagt, Bewegung in einer längeren Pause helfe beim Konzentrieren.“ - „Manche kommen dann nicht mehr mit dem Bus heim.“ - „Viele haben dann Zeit, in Ruhe zu essen.“ - „Ja, die Mittagspause soll länger werden.“ - „In der Umfrage sagen 82 von 200, ihnen fehle die Zeit zum Essen.“ - „Nein, die Mittagspause soll so bleiben.“ - „Bewegung hilft bekanntlich jedem Menschen beim Lernen.“ → Lösung: - These: „Ja, die Mittagspause soll länger werden.“ - Begründung: „Nach der Pause kann man sich besser konzentrieren.“ - Beispiel oder Beleg: „Die Schulärztin sagt, Bewegung in einer längeren Pause helfe beim Konzentrieren.“
-  - Nr. 43: Frage: „Soll die Mittagspause länger werden?“ Du bist dafür. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „In der Umfrage sagen 82 von 200, ihnen fehle die Zeit zum Essen.“ - „82 von 200 haben keine Zeit zum Essen.“ - „Manche könnten dann ihr Training verpassen.“ - „Ein Vater schreibt, dass dann für viele das Training wegfalle.“ - „Ja, die Mittagspause soll länger werden.“ - „Viele haben dann Zeit, in Ruhe zu essen.“ - „Nach der Pause kann man sich besser konzentrieren.“ - „Die Schulärztin sagt, Bewegung in einer längeren Pause helfe beim Konzentrieren.“ - „Nein, die Mittagspause soll so bleiben.“ - „Für viele Vereine wird es dann sicher eng.“ - „Bewegung hilft bekanntlich jedem Menschen beim Lernen.“ → Lösung: - These: „Ja, die Mittagspause soll länger werden.“ - Begründung: „Viele haben dann Zeit, in Ruhe zu essen.“ - Beispiel oder Beleg: „In der Umfrage sagen 82 von 200, ihnen fehle die Zeit zum Essen.“
-- Hier stehen die Nummern 1 bis 43 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 42 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe si-traegt
 

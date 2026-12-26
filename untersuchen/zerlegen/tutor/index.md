@@ -43,28 +43,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 These, Begründungen, Belege und Gegenargumente in fremden Texten finden.
 
-### Lies zuerst
+Bisher hast du Argumente selbst gebaut. Fordert aber jemand in der Schülerzeitung etwas und du sollst dafür unterschreiben, willst du wissen: Was davon ist begründet, was ist bloß ein Fall, und was nur Druck? Dafür nimmst du den Text in seine Teile auseinander.
 
-Bisher hast du Argumente gebaut. Jetzt liest du den Text einer anderen Person und suchst die Bausteine. Danach kannst du These und Argumente herausarbeiten.
+### Ein Kommentar unter der Lupe
 
-Interaktiv: Unser Schulhof ist im Sommer eine graue Fläche. Die Stadt sollte dort endlich Bäume pflanzen. Denn an heißen Tagen wird der Beton so warm, dass viele in der Pause im Flur bleiben. Eine Zählung der Klasse 10 zeigt: An sonnigen Tagen stehen nur 30 von 200 Kindern draußen. Manche sagen, Bäume kosten zu viel Pflege. Doch die Gartengruppe hat angeboten, die Bäume in den ersten Jahren zu gießen. Wer Kinder draußen haben will, braucht Schatten.
+Lies den Kommentar. Achte darauf, welche Sätze die Forderung stützen und welcher ihr widerspricht.
+
+Interaktiv: Unser Schulhof ist im Sommer eine graue Fläche. Die Stadt sollte dort endlich Bäume pflanzen. Denn an heißen Tagen wird der Beton so warm, dass viele in der Pause im Flur bleiben. Eine Zählung der Umwelt-AG zeigt: An sonnigen Tagen stehen nur 30 von 200 Kindern draußen. Manche sagen, Bäume kosten zu viel Pflege. Doch die Gartengruppe hat angeboten, die Bäume in den ersten Jahren zu gießen. Wer Kinder draußen haben will, braucht Schatten.
 
 - Aufgabe `ze-start` (unten)
 
-### Frag jeden Satz
+### Was tut der Satz für die These?
 
-Acht Typen und ihre Fragen:
-- Typ | Frage und Signal
-- These | Worüber streitet man? Signal: sollte, muss
-- Begründung | Warum? Signal: denn, weil
-- Beispiel | Welcher Fall? Signal: gestern, neulich
-- Beleg | Wer hat es gezählt oder gesagt? Signal: laut, Befragung
-- Gegenargument | Was spricht dagegen? Signal: zwar, manche sagen
-- Entkräftung | Warum trägt das nicht? Signal: aber, doch
-- Überredung | Wird gedrängt statt begründet? Signal: sonst, alle
-- Information | Teilt der Satz nur mit? Signal: gibt, seit
+R. Demir will, dass die Stadt Bäume pflanzt. Dieser Satz ist die **These**: Darüber streitet man, oft erkennst du sie an „sollte“ oder „muss“. Jeden anderen Satz fragst du, was er **für diese These tut**.
 
-Ein Signalwort ist nur ein Hinweis. Entscheidend ist, was der Satz im Text tut.
+Er kann sie stützen. Eine **Begründung** sagt, warum (Signal: „denn“, „weil“). Ein **Beispiel** erzählt einen einzelnen Fall („Gestern …“). Ein **Beleg** nennt, woher man etwas weiß, eine Zählung, Befragung oder Fachperson („laut …“). Er kann ihr auch widersprechen: Das **Gegenargument** nennt, was dagegen spricht („Manche sagen …“, „zwar“), und die **Entkräftung** antwortet darauf und zeigt, warum es nicht trägt („doch“, „aber“).
+
+Und manche Sätze stützen gar nicht. Eine **Information** teilt nur etwas mit, etwa was vor dem Eingang steht. **Überredung** drängt, ohne einen Grund zu nennen („Sonst verpasst du alles!“).
+
+Signalwörter helfen beim Suchen, entscheiden aber nicht: Ein „laut“ macht noch keinen Beleg, und ein Satz ohne „weil“ kann trotzdem begründen. **Merke: Entscheidend ist, was der Satz im Text tut.**
 
 ### Markieren und zerlegen
 
@@ -100,9 +97,9 @@ Ein Signalwort ist nur ein Hinweis. Entscheidend ist, was der Satz im Text tut.
   - F2: Es ist eine Stelle markiert, die nicht zum Auftrag gehört, oder eine Markierung ist viel zu lang.
 - Link zu Nummer n: `../?ze-mark=n&via=tutor#ze-mark`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Markiere den Satz, in dem die These zum ersten Mal steht. Unser Schulhof ist im Sommer eine graue Fläche. Die Stadt sollte dort endlich Bäume pflanzen. Denn an heißen Tagen wird der Beton so warm, dass viele in der Pause im Flur bleiben. Eine Zählung der Klasse 10 zeigt: An sonnigen Tagen stehen nur 30 von 200 Kindern draußen. Manche sagen, Bäume kosten zu viel Pflege. Doch die Gartengruppe hat angeboten, die Bäume in den ersten Jahren zu gießen. Wer Kinder draußen haben will, braucht Schatten. → Lösung: - Z. 2: „Die Stadt sollte dort endlich Bäume pflanzen.“
-  - Nr. 2: Markiere den Beleg. Unser Schulhof ist im Sommer eine graue Fläche. Die Stadt sollte dort endlich Bäume pflanzen. Denn an heißen Tagen wird der Beton so warm, dass viele in der Pause im Flur bleiben. Eine Zählung der Klasse 10 zeigt: An sonnigen Tagen stehen nur 30 von 200 Kindern draußen. Manche sagen, Bäume kosten zu viel Pflege. Doch die Gartengruppe hat angeboten, die Bäume in den ersten Jahren zu gießen. Wer Kinder draußen haben will, braucht Schatten. → Lösung: - Z. 6: „An sonnigen Tagen stehen nur 30 von 200 Kindern draußen.“
-  - Nr. 3: Markiere das Gegenargument. Unser Schulhof ist im Sommer eine graue Fläche. Die Stadt sollte dort endlich Bäume pflanzen. Denn an heißen Tagen wird der Beton so warm, dass viele in der Pause im Flur bleiben. Eine Zählung der Klasse 10 zeigt: An sonnigen Tagen stehen nur 30 von 200 Kindern draußen. Manche sagen, Bäume kosten zu viel Pflege. Doch die Gartengruppe hat angeboten, die Bäume in den ersten Jahren zu gießen. Wer Kinder draußen haben will, braucht Schatten. → Lösung: - Z. 7: „Manche sagen, Bäume kosten zu viel Pflege.“
+  - Nr. 1: Markiere den Satz, in dem die These zum ersten Mal steht. Unser Schulhof ist im Sommer eine graue Fläche. Die Stadt sollte dort endlich Bäume pflanzen. Denn an heißen Tagen wird der Beton so warm, dass viele in der Pause im Flur bleiben. Eine Zählung der Umwelt-AG zeigt: An sonnigen Tagen stehen nur 30 von 200 Kindern draußen. Manche sagen, Bäume kosten zu viel Pflege. Doch die Gartengruppe hat angeboten, die Bäume in den ersten Jahren zu gießen. Wer Kinder draußen haben will, braucht Schatten. → Lösung: - Z. 2: „Die Stadt sollte dort endlich Bäume pflanzen.“
+  - Nr. 2: Markiere den Beleg. Unser Schulhof ist im Sommer eine graue Fläche. Die Stadt sollte dort endlich Bäume pflanzen. Denn an heißen Tagen wird der Beton so warm, dass viele in der Pause im Flur bleiben. Eine Zählung der Umwelt-AG zeigt: An sonnigen Tagen stehen nur 30 von 200 Kindern draußen. Manche sagen, Bäume kosten zu viel Pflege. Doch die Gartengruppe hat angeboten, die Bäume in den ersten Jahren zu gießen. Wer Kinder draußen haben will, braucht Schatten. → Lösung: - Z. 6: „An sonnigen Tagen stehen nur 30 von 200 Kindern draußen.“
+  - Nr. 3: Markiere das Gegenargument. Unser Schulhof ist im Sommer eine graue Fläche. Die Stadt sollte dort endlich Bäume pflanzen. Denn an heißen Tagen wird der Beton so warm, dass viele in der Pause im Flur bleiben. Eine Zählung der Umwelt-AG zeigt: An sonnigen Tagen stehen nur 30 von 200 Kindern draußen. Manche sagen, Bäume kosten zu viel Pflege. Doch die Gartengruppe hat angeboten, die Bäume in den ersten Jahren zu gießen. Wer Kinder draußen haben will, braucht Schatten. → Lösung: - Z. 7: „Manche sagen, Bäume kosten zu viel Pflege.“
 
 ### Aufgabe ze-zerlegen
 
@@ -115,7 +112,7 @@ Ein Signalwort ist nur ein Hinweis. Entscheidend ist, was der Satz im Text tut.
   - F3: Einen Störer (Drohung, Versprechen, „alle machen das“) als Grund gezählt.
 - Link zu Nummer n: `../?ze-zerlegen=n&via=tutor#ze-zerlegen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Text: Fahrradständer vor die Schule. Was tut jeder Teil? Wähle für jeden Satz den Typ. - „Vor dem Eingang unserer Schule stehen zehn Fahrradständer.“ - „Die Stadt sollte dreißig weitere aufstellen.“ - „Denn viele kommen mit dem Rad und lehnen es an den Zaun.“ - „Laut einer Zählung der Klasse 9 standen am Montag 47 Räder ohne Ständer da.“ - „Zwar fehlt dann Platz für zwei Autos.“ - „Aber die Autos können auf dem großen Parkplatz um die Ecke stehen.“ → Lösung: - „Vor dem Eingang unserer Schule stehen zehn Fahrradständer.“ → Information - „Die Stadt sollte dreißig weitere aufstellen.“ → These - „Denn viele kommen mit dem Rad und lehnen es an den Zaun.“ → Begründung - „Laut einer Zählung der Klasse 9 standen am Montag 47 Räder ohne Ständer da.“ → Beleg - „Zwar fehlt dann Platz für zwei Autos.“ → Gegenargument - „Aber die Autos können auf dem großen Parkplatz um die Ecke stehen.“ → Entkräftung
+  - Nr. 1: Text: Fahrradständer vor die Schule. Was tut jeder Teil? Wähle für jeden Satz den Typ. - „Vor dem Eingang unserer Schule stehen zehn Fahrradständer.“ - „Die Stadt sollte dreißig weitere aufstellen.“ - „Denn viele kommen mit dem Rad und lehnen es an den Zaun.“ - „Laut einer Zählung der Rad-AG standen am Montag 47 Räder ohne Ständer da.“ - „Zwar fehlt dann Platz für zwei Autos.“ - „Aber die Autos können auf dem großen Parkplatz um die Ecke stehen.“ → Lösung: - „Vor dem Eingang unserer Schule stehen zehn Fahrradständer.“ → Information - „Die Stadt sollte dreißig weitere aufstellen.“ → These - „Denn viele kommen mit dem Rad und lehnen es an den Zaun.“ → Begründung - „Laut einer Zählung der Rad-AG standen am Montag 47 Räder ohne Ständer da.“ → Beleg - „Zwar fehlt dann Platz für zwei Autos.“ → Gegenargument - „Aber die Autos können auf dem großen Parkplatz um die Ecke stehen.“ → Entkräftung
   - Nr. 2: Text: Ein leiser Raum in der Pause. Was tut jeder Teil? Wähle für jeden Satz den Typ. - „In der großen Pause sind 600 Kinder auf Hof und Fluren.“ - „Die Schule braucht einen Ruheraum.“ - „Wer müde ist, findet nirgends Erholung, weil überall gerufen wird.“ - „Gestern saß Kim mit Kopfhörern auf der Treppe, um zu lesen.“ - „Manche finden, ein Ruheraum brauche zu viel Aufsicht.“ - „Doch ältere Jugendliche könnten abwechselnd nach dem Rechten sehen.“ → Lösung: - „In der großen Pause sind 600 Kinder auf Hof und Fluren.“ → Information - „Die Schule braucht einen Ruheraum.“ → These - „Wer müde ist, findet nirgends Erholung, weil überall gerufen wird.“ → Begründung - „Gestern saß Kim mit Kopfhörern auf der Treppe, um zu lesen.“ → Beispiel - „Manche finden, ein Ruheraum brauche zu viel Aufsicht.“ → Gegenargument - „Doch ältere Jugendliche könnten abwechselnd nach dem Rechten sehen.“ → Entkräftung
   - Nr. 3: Text: Mehr Sport oder nicht. Was tut jeder Teil? Wähle für jeden Satz den Typ. - „Ein neuer Stundenplan wird in diesem Jahr beraten.“ - „Eine dritte Sportstunde sollte unbedingt hinein.“ - „Wer sich bewegt, sitzt am Nachmittag ruhiger.“ - „Eine Befragung der Lehrkräfte zeigt, dass es nach dem Sport leiser ist.“ - „Los, stimmt dafür, sonst verpasst ihr die Chance eures Lebens!“ → Lösung: - „Ein neuer Stundenplan wird in diesem Jahr beraten.“ → Information - „Eine dritte Sportstunde sollte unbedingt hinein.“ → These - „Wer sich bewegt, sitzt am Nachmittag ruhiger.“ → Begründung - „Eine Befragung der Lehrkräfte zeigt, dass es nach dem Sport leiser ist.“ → Beleg - „Los, stimmt dafür, sonst verpasst ihr die Chance eures Lebens!“ → Überredung
   - Nr. 4: Text: Bücherei am Samstag. Was tut jeder Teil? Wähle für jeden Satz den Typ. - „Manche meinen, die Stadt sollte lieber sparen.“ - „Ein offener Samstag kostet aber nur eine halbe Stelle.“ - „Die Leiterin der Bücherei rechnet mit 200 Gästen am Vormittag.“ - „Viele Familien haben nämlich unter der Woche keine Zeit.“ - „Darum gehört die Bücherei auch samstags geöffnet.“ → Lösung: - „Manche meinen, die Stadt sollte lieber sparen.“ → Gegenargument - „Ein offener Samstag kostet aber nur eine halbe Stelle.“ → Entkräftung - „Die Leiterin der Bücherei rechnet mit 200 Gästen am Vormittag.“ → Beleg - „Viele Familien haben nämlich unter der Woche keine Zeit.“ → Begründung - „Darum gehört die Bücherei auch samstags geöffnet.“ → These
@@ -135,13 +132,13 @@ Ein Signalwort ist nur ein Hinweis. Entscheidend ist, was der Satz im Text tut.
 
 ### Aufgabe ze-offen
 
-- Aufgabe: Erkläre in vier bis fünf Sätzen, wie R. Demir im Text „Mehr Bäume auf den Schulhof“ argumentiert: These, Begründung, Beleg, Einwand.
+- Aufgabe: Deine Freundin Mia schickt dir einen Text (ausgedacht) und schreibt: „Die Sache mit dem Pedal beweist es doch! Da kann man nicht widersprechen.“ - (1) Der Fahrradkeller braucht neue Lampen. - (2) Denn dort ist es so dunkel, dass man sein Schloss kaum findet. - (3) Gestern ist dort jemand aus der Parallelklasse über ein Pedal gestolpert. - (4) Wer dagegen ist, dem sind die Kinder egal. - (5) Zwar kosten Lampen Geld. - (6) Aber sparsame Lampen verbrauchen weniger Strom als die alten. Antworte Mia: Ist die Forderung bewiesen? Erkläre ihr, was die Sätze tun und was noch fehlt.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die These ist mit eigenen Worten und richtig genannt. Quelle: [/untersuchen/zerlegen/#prinzip](../../../untersuchen/zerlegen/#prinzip)
-  - P2 (Inhalt) Begründung und Beleg sind unterschieden. Quelle: [/untersuchen/zerlegen/#prinzip](../../../untersuchen/zerlegen/#prinzip)
-  - P3 (Inhalt) Das Gegenargument und die Antwort darauf sind genannt. Quelle: [/untersuchen/zerlegen/#prinzip](../../../untersuchen/zerlegen/#prinzip)
-  - P4 (Form) Mindestens eine Stelle ist mit Zeilenangabe belegt.
-- Musterantwort: R. Demir fordert, dass die Stadt Bäume auf den Schulhof pflanzt (Z. 2). Begründet wird das damit, dass der Beton an heißen Tagen viele im Flur hält (Z. 3 f.). Als Beleg dient eine Zählung der Klasse 10. Den Einwand, Bäume machten Arbeit, beantwortet der Text mit dem Angebot der Gartengruppe.
+  - P1 (Inhalt) Ich habe (3) als Beispiel bestimmt: ein einzelner Fall, der nicht zeigt, wie oft so etwas passiert. Quelle: [/untersuchen/zerlegen/#prinzip](../../../untersuchen/zerlegen/#prinzip)
+  - P2 (Inhalt) Ich habe (4) als Überredung erkannt: Der Satz macht Druck, nennt aber keinen Grund. Quelle: [/untersuchen/zerlegen/#prinzip](../../../untersuchen/zerlegen/#prinzip)
+  - P3 (Inhalt) Ich habe (1) als These, (2) als Begründung und (5) und (6) als Einwand mit Antwort bestimmt. Quelle: [/untersuchen/zerlegen/#prinzip](../../../untersuchen/zerlegen/#prinzip)
+  - P4 (Inhalt) Ich habe gesagt, dass ein Beleg fehlt, etwa eine Zählung oder Befragung dazu, wie oft man dort stolpert oder suchen muss. Quelle: [/untersuchen/zerlegen/#prinzip](../../../untersuchen/zerlegen/#prinzip)
+- Musterantwort: „Nein, bewiesen ist das nicht. Satz 1 ist die These, 2 begründet sie. 3 erzählt nur, was einer Person passiert ist, das ist ein Beispiel, kein Beleg. Satz 4 macht Druck, ohne etwas zu begründen. 5 ist ein Gegenargument und 6 die Antwort darauf. Stark würde der Text erst mit einem Beleg, etwa wenn die Rad-AG zählt, wie viele im Keller schon gestolpert sind oder ihr Schloss nicht fanden.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ze-offen](../?via=tutor#ze-offen)
